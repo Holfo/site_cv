@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Titouan Rigal · Étudiant Infirmier</title>
+<title>Titouan Rigal · Étudiant Infirmier (IFSI Agen-Nérac)</title>
 <meta name="description" content="CV dynamique de Titouan Rigal, étudiant infirmier en 3e année à l'IFSI Agen-Nérac.">
 <meta property="og:type" content="profile">
 <meta property="og:locale" content="fr_FR">
@@ -47,8 +47,8 @@
     border-bottom:1px solid rgba(255,255,255,.06);
   }
   nav .logo{font-weight:700;color:var(--accent);font-size:1.1rem;text-decoration:none;letter-spacing:.3px}
-  nav ul{display:flex;gap:1.5rem;list-style:none}
-  nav a{color:var(--text);text-decoration:none;font-size:.95rem;transition:color .2s;position:relative}
+  nav ul{display:flex;gap:1.35rem;list-style:none;align-items:center}
+  nav a{color:var(--text);text-decoration:none;font-size:.93rem;transition:color .2s;position:relative}
   nav a:hover, nav a.active{color:var(--accent)}
   nav ul a.active{font-weight:700}
   nav ul a.active::after{
@@ -126,31 +126,80 @@
   }
   @keyframes grad-shift{to{background-position:200% center}}
   header .tagline{font-size:1.15rem;color:var(--muted);margin-top:.5rem}
-  header .badges{margin-top:1.5rem;display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center}
+
+  .hero-summary{
+    max-width:720px;
+    margin:1.15rem auto 0;
+    padding:.95rem 1.3rem;
+    border-radius:14px;
+    background:rgba(30,41,59,.74);
+    border:1px solid rgba(34,211,238,.25);
+    color:#e2e8f0;
+    font-size:.96rem;
+    line-height:1.58;
+  }
+  .hero-summary strong{color:var(--accent)}
+
+  header .badges{margin-top:1.45rem;display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center}
   .badge{
     background:rgba(14,116,144,.25);border:1px solid rgba(34,211,238,.4);
     padding:.4rem 1rem;border-radius:999px;font-size:.85rem;color:var(--accent);
     transition:transform .2s, background .2s;
   }
   .badge:hover{transform:translateY(-2px);background:rgba(14,116,144,.4)}
-  .contact-links{margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;justify-content:center}
-  .contact-links a{
-    color:var(--text);text-decoration:none;background:var(--card);
-    padding:.65rem 1.25rem;border-radius:10px;
+
+  .contact-links{margin-top:1.85rem;display:flex;gap:.9rem;flex-wrap:wrap;justify-content:center;align-items:center}
+  .contact-item{
+    display:inline-flex;align-items:center;gap:.35rem;
+    background:var(--card);border-radius:10px;
     border:1px solid rgba(255,255,255,.08);
+    padding:.25rem .35rem .25rem .85rem;
+    transition:border-color .2s,box-shadow .2s,transform .2s;
+  }
+  .contact-item:hover{
+    border-color:var(--accent);
+    box-shadow:0 6px 20px rgba(34,211,238,.2);
+    transform:translateY(-2px);
+  }
+  .contact-item > a.contact-main{
+    background:none !important;border:none !important;box-shadow:none !important;
+    transform:none !important;padding:.35rem .45rem .35rem 0;
+    color:var(--text);text-decoration:none;font-size:.95rem;
+  }
+  .contact-item > a.contact-main:hover{color:var(--accent)}
+  .copy-btn{
+    background:rgba(34,211,238,.12);
+    color:var(--accent);
+    border:1px solid rgba(34,211,238,.32);
+    border-radius:8px;
+    padding:.32rem .62rem;
+    font-size:.76rem;font-weight:700;
+    cursor:pointer;
+    transition:all .18s ease;
+  }
+  .copy-btn:hover{background:rgba(34,211,238,.24);color:#fff}
+  .copy-btn.copied{
+    background:#10b981;border-color:#10b981;color:#06281e;
+  }
+  .pdf-btn{
+    display:inline-flex;align-items:center;gap:.4rem;
+    color:var(--text);text-decoration:none;background:var(--card);
+    padding:.62rem 1.18rem;border-radius:10px;
+    border:1px solid rgba(255,255,255,.08);
+    font-size:.95rem;font-family:inherit;cursor:pointer;
     transition:transform .2s,border-color .2s,box-shadow .2s;
   }
-  .contact-links a:hover{
-    transform:translateY(-3px);border-color:var(--accent);
+  .pdf-btn:hover{
+    transform:translateY(-2px);border-color:var(--accent);
     box-shadow:0 6px 20px rgba(34,211,238,.2);
   }
-  .scroll-hint{margin-top:3rem;color:var(--muted);font-size:1.5rem;animation:bounce 2s infinite;text-decoration:none}
+  .scroll-hint{margin-top:2.6rem;color:var(--muted);font-size:1.5rem;animation:bounce 2s infinite;text-decoration:none}
   @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
 
   /* ================= SECTIONS ================= */
   section, #contact{scroll-margin-top:88px}
-  section{max-width:1020px;margin:0 auto;padding:5rem 1.5rem}
-  .section-title{font-size:1.8rem;margin-bottom:2rem;display:flex;align-items:center;gap:.8rem}
+  section{max-width:1020px;margin:0 auto;padding:4.6rem 1.5rem}
+  .section-title{font-size:1.8rem;margin-bottom:1.9rem;display:flex;align-items:center;gap:.8rem}
   .section-title::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--primary),transparent)}
   .reveal{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}
   .reveal.visible{opacity:1;transform:none}
@@ -159,29 +208,69 @@
   .timeline{position:relative;padding-left:2rem}
   .timeline::before{content:"";position:absolute;left:7px;top:0;bottom:0;width:2px;background:var(--primary)}
   .tl-item{
-    position:relative;margin-bottom:1.6rem;background:var(--card);
+    position:relative;margin-bottom:1.5rem;background:var(--card);
     padding:1.25rem 1.5rem;border-radius:var(--radius);
     border:1px solid rgba(255,255,255,.06);
     transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
     overflow:hidden;
   }
+  .tl-item::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:0;
+    background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%), rgba(34,211,238,.12), transparent 70%);
+    transition:opacity .3s ease;
+  }
+  .tl-item:hover::before{opacity:1}
   .tl-item:hover{
-    transform:translateX(6px);
     border-color:rgba(34,211,238,.35);
     box-shadow:0 8px 30px rgba(14,116,144,.25);
   }
-  .tl-item::before{
-    content:"";position:absolute;left:-2rem;top:1.6rem;width:16px;height:16px;
+  .tl-item .dot-marker{
+    position:absolute;left:-2rem;top:1.6rem;width:16px;height:16px;
     border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent);
   }
   .tl-item .date{color:var(--accent);font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:1px}
   .tl-item h3{margin:.2rem 0;color:#fff}
-  .tl-item .place{color:var(--muted);font-size:.95rem;margin-bottom:.3rem}
-  .tl-item ul{list-style:none;margin-top:.4rem}
-  .tl-item li{padding-left:1.2rem;position:relative;font-size:.95rem}
-  .tl-item li::before{content:"-";position:absolute;left:0;color:var(--accent)}
+  .tl-item .place{color:var(--muted);font-size:.95rem;margin-bottom:.25rem}
 
   /* ================= FRISE CHRONOLOGIQUE VERTICALE INTERACTIVE (STAGES) ================= */
+  .kw-strip{
+    display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;
+    margin-bottom:1.15rem;
+  }
+  .kw-label{
+    font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.7px;
+    color:var(--muted);margin-right:.2rem;
+  }
+  .kw-chip{
+    background:rgba(14,116,144,.22);
+    color:#bae6fd;
+    border:1px solid rgba(34,211,238,.28);
+    border-radius:999px;
+    padding:.28rem .72rem;
+    font-size:.78rem;font-weight:600;
+    cursor:pointer;transition:all .18s ease;
+  }
+  .kw-chip:hover{border-color:var(--accent);color:#fff;transform:translateY(-1px)}
+  .kw-chip.active{
+    background:var(--accent);color:#0f172a;border-color:var(--accent);font-weight:700;
+  }
+  .stage-entry.kw-dim .stage-card,
+  .skill-card.kw-dim{
+    opacity:.38;filter:saturate(.5);
+  }
+  .stage-entry.kw-match .stage-card,
+  .skill-card.kw-match{
+    border-color:var(--accent) !important;
+    box-shadow:0 0 24px rgba(34,211,238,.32);
+  }
+  .stage-takeaway{
+    display:inline-block;margin-top:.5rem;
+    font-size:.78rem;font-weight:600;color:#67e8f9;
+    background:rgba(14,116,144,.28);
+    border:1px solid rgba(34,211,238,.25);
+    border-radius:8px;padding:.2rem .62rem;
+  }
+
   .stages-controls{
     display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
     gap:1rem 1.25rem;
@@ -220,32 +309,19 @@
     padding:.58rem 2.4rem .58rem .9rem;
     font-size:.88rem;font-weight:600;font-family:inherit;
     cursor:pointer;
-    transition:border-color .22s ease, box-shadow .22s ease, background-color .22s ease, transform .22s ease;
+    transition:border-color .22s ease, box-shadow .22s ease, background-color .22s ease;
   }
-  .stage-select option{
-    background:#0f172a;
-    color:#f1f5f9;
-    padding:.4rem;
-  }
+  .stage-select option{background:#0f172a;color:#f1f5f9;padding:.4rem}
   .stage-select:hover{
-    border-color:var(--accent);
-    background-color:#0b1324;
+    border-color:var(--accent);background-color:#0b1324;
     box-shadow:0 4px 16px rgba(34,211,238,.16);
   }
-  .stage-select:focus-visible{
-    outline:3px solid #fde047 !important;
-    outline-offset:2px !important;
-    border-color:var(--accent);
-  }
   .stage-select.is-filtered{
-    border-color:var(--accent);
-    background-color:rgba(14,116,144,.22);
+    border-color:var(--accent);background-color:rgba(14,116,144,.22);
     box-shadow:0 0 18px rgba(34,211,238,.25);
   }
 
-  .stages-toolbar-meta{
-    display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
-  }
+  .stages-toolbar-meta{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
   .stages-counter{
     font-size:.8rem;font-weight:700;color:var(--accent);
     background:rgba(14,116,144,.28);border:1px solid rgba(34,211,238,.38);
@@ -261,9 +337,7 @@
     border-color:var(--accent);color:var(--accent);
     background:rgba(14,116,144,.28);transform:translateY(-1px);
   }
-  .reset-filters-btn:disabled{
-    opacity:.38;cursor:default;
-  }
+  .reset-filters-btn:disabled{opacity:.38;cursor:default}
   .toggle-all-btn{
     background:rgba(14,116,144,.14);color:#bae6fd;
     border:1px dashed rgba(34,211,238,.35);
@@ -285,16 +359,12 @@
     .stages-toolbar-meta{width:100%}
   }
 
-  .stages-timeline{
-    position:relative;
-    padding:1rem 0 1.5rem;
-  }
+  .stages-timeline{position:relative;padding:1rem 0 1.5rem}
   .stages-rail{
     position:absolute;left:50%;top:0;bottom:0;width:3px;
     transform:translateX(-50%);
     background:rgba(14,116,144,.3);
-    border-radius:999px;
-    overflow:hidden;
+    border-radius:999px;overflow:hidden;
   }
   .stages-progress{
     width:100%;height:0%;
@@ -303,23 +373,29 @@
     transition:height .15s linear;
   }
 
+  @keyframes stageEnter{
+    0%{opacity:0;transform:translateY(16px) scale(.97)}
+    100%{opacity:1;transform:translateY(0) scale(1)}
+  }
   .stage-entry{
-    position:relative;
-    width:50%;
+    position:relative;width:50%;
     padding:0 2.5rem 2.2rem 0;
-    transition:opacity .45s ease, transform .45s ease;
+    transition:opacity .38s cubic-bezier(.22,1,.36,1), transform .38s cubic-bezier(.22,1,.36,1);
   }
-  .stage-entry.side-left{
-    left:0;
-    padding:0 2.6rem 2.2rem 0;
+  .stage-entry.is-entering{
+    animation:stageEnter .42s cubic-bezier(.22,1,.36,1) both;
   }
-  .stage-entry.side-right{
-    left:50%;
-    padding:0 0 2.2rem 2.6rem;
+  .stage-entry.is-leaving{
+    opacity:0;
+    transform:translateY(-10px) scale(.97);
+    pointer-events:none;
   }
-  .stage-entry.is-hidden{
-    display:none;
+  .stages-timeline.is-filtering .stages-progress{
+    box-shadow:0 0 22px rgba(34,211,238,.95);
   }
+  .stage-entry.side-left{left:0;padding:0 2.6rem 2.2rem 0}
+  .stage-entry.side-right{left:50%;padding:0 0 2.2rem 2.6rem}
+  .stage-entry.is-hidden{display:none}
 
   .stage-dot{
     position:absolute;top:1.45rem;
@@ -334,8 +410,7 @@
   .stage-entry.side-right .stage-dot{left:-9px}
   .stage-entry:hover .stage-dot,
   .stage-entry.in-focus .stage-dot{
-    background:var(--accent);
-    transform:scale(1.25);
+    background:var(--accent);transform:scale(1.25);
     box-shadow:0 0 0 6px rgba(34,211,238,.22), 0 0 22px rgba(34,211,238,.9);
   }
 
@@ -352,7 +427,6 @@
     border:1px solid rgba(255,255,255,.08);
     border-radius:var(--radius);
     padding:1.3rem 1.45rem;
-    cursor:pointer;
     overflow:hidden;
     transition:transform .28s ease, border-color .28s ease, box-shadow .28s ease, background .28s ease;
   }
@@ -384,12 +458,7 @@
     background:rgba(255,255,255,.06);
     padding:.18rem .58rem;border-radius:999px;
   }
-  .stage-chevron{
-    color:var(--accent);font-size:.95rem;
-    transition:transform .3s ease;
-    flex-shrink:0;
-  }
-  
+  .stage-chevron{color:var(--accent);font-size:.95rem;transition:transform .3s ease;flex-shrink:0}
   .stage-toggle-btn{
     display:inline-flex;align-items:center;gap:.2rem;
     background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.28);
@@ -399,49 +468,52 @@
   }
   .stage-toggle-btn:hover{background:rgba(34,211,238,.22);border-color:var(--accent)}
   .stage-card.collapsed .stage-chevron{transform:rotate(-90deg)}
-  .stage-card{cursor:default}
-
+  .stage-expand-hint{font-size:.75rem;color:#bae6fd;font-weight:600;margin-right:.25rem}
 
   .stage-card h3{color:#fff;font-size:1.08rem;margin:.2rem 0}
   .stage-card .place{color:var(--muted);font-size:.92rem;margin-bottom:.35rem}
 
+  .place-row{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem;margin-bottom:.35rem}
+  .place-row .place{margin-bottom:0}
+  .learn-more-btn{
+    display:inline-flex;align-items:center;gap:.25rem;
+    background:rgba(14,116,144,.16);color:#67e8f9;
+    border:1px solid rgba(34,211,238,.32);
+    border-radius:999px;padding:.14rem .62rem;
+    font-size:.73rem;font-weight:700;cursor:pointer;
+    transition:all .18s ease;line-height:1.35;
+  }
+  .learn-more-btn:hover{background:rgba(34,211,238,.22);border-color:var(--accent);color:#fff;transform:translateY(-1px)}
+  .learn-more-btn[aria-expanded="true"]{background:var(--accent);border-color:var(--accent);color:#0f172a}
+  .stage-place-info{
+    margin:.45rem 0 .25rem;padding:.72rem .9rem;border-radius:10px;
+    background:rgba(15,23,42,.55);border-left:3px solid var(--accent);
+    border-top:1px solid rgba(255,255,255,.06);
+    border-right:1px solid rgba(255,255,255,.06);
+    border-bottom:1px solid rgba(255,255,255,.06);
+    color:#e2e8f0;font-size:.88rem;line-height:1.5;
+  }
+  .stage-place-info strong{color:var(--accent)}
+
   .stage-details{
-    max-height:420px;
-    opacity:1;
-    overflow:hidden;
+    max-height:420px;opacity:1;overflow:hidden;
     transition:max-height .38s ease, opacity .3s ease, margin-top .3s ease;
     margin-top:.5rem;
   }
-  .stage-card.collapsed .stage-details{
-    max-height:0;
-    opacity:0;
-    margin-top:0;
-  }
-  .stage-details ul{
-    list-style:none;
-    padding-top:.55rem;
-    border-top:1px dashed rgba(255,255,255,.1);
-  }
-  .stage-details li{
-    position:relative;padding-left:1.15rem;margin:.32rem 0;
-    font-size:.93rem;color:#e2e8f0;
-  }
-  .stage-details li::before{
-    content:"-";position:absolute;left:0;color:var(--accent);font-weight:700;
-  }
+  .stage-card.collapsed .stage-details{max-height:0;opacity:0;margin-top:0}
+  .stage-details ul{list-style:none;padding-top:.55rem;border-top:1px dashed rgba(255,255,255,.1)}
+  .stage-details li{position:relative;padding-left:1.15rem;margin:.32rem 0;font-size:.93rem;color:#e2e8f0}
+  .stage-details li::before{content:"-";position:absolute;left:0;color:var(--accent);font-weight:700}
 
   @media (max-width:780px){
     .stages-rail{left:14px;transform:none}
     .stage-entry,
     .stage-entry.side-left,
     .stage-entry.side-right{
-      width:100%;left:0;
-      padding:0 0 1.6rem 2.6rem;
+      width:100%;left:0;padding:0 0 1.6rem 2.6rem;
     }
     .stage-entry.side-left .stage-dot,
-    .stage-entry.side-right .stage-dot{
-      left:6px;right:auto;
-    }
+    .stage-entry.side-right .stage-dot{left:6px;right:auto}
     .stage-entry.side-left::after,
     .stage-entry.side-right::after{
       left:24px;right:auto;width:1.1rem;
@@ -449,7 +521,7 @@
     }
   }
 
-  /* ================= COMPÉTENCES INFIRMIÈRES · GRILLE CARRÉE 2 × 2 ================= */
+  /* ================= COMPÉTENCES INFIRMIÈRES · GRILLE 2 × 2 ================= */
   .skills-grid{
     display:grid;
     grid-template-columns:repeat(2, minmax(0, 1fr));
@@ -475,9 +547,7 @@
     border-color:rgba(34,211,238,.45);
     box-shadow:0 12px 30px rgba(14,116,144,.26);
   }
-  .skill-card-head{
-    display:flex;align-items:center;gap:.75rem;margin-bottom:1rem;
-  }
+  .skill-card-head{display:flex;align-items:center;gap:.75rem;margin-bottom:1rem}
   .skill-icon{
     width:38px;height:38px;border-radius:10px;
     background:rgba(34,211,238,.12);border:1px solid rgba(34,211,238,.3);
@@ -485,35 +555,66 @@
     font-size:1.15rem;flex-shrink:0;
     transition:transform .25s ease, background .25s ease;
   }
-  .skill-card:hover .skill-icon{
-    transform:scale(1.08) rotate(-4deg);
-    background:rgba(34,211,238,.22);
-  }
+  .skill-card:hover .skill-icon{transform:scale(1.08) rotate(-4deg);background:rgba(34,211,238,.22)}
   .skill-card h3{color:var(--accent);font-size:1.08rem;margin:0}
   .skill-card ul{list-style:none}
   .skill-card li{
     padding:.48rem .4rem .48rem 1.25rem;
     border-bottom:1px dashed rgba(255,255,255,.07);
-    font-size:.95rem;position:relative;
-    border-radius:6px;
+    font-size:.95rem;position:relative;border-radius:6px;
     transition:background .2s ease, padding-left .2s ease, color .2s ease;
   }
-  .skill-card li::before{
-    content:"•";position:absolute;left:.35rem;color:var(--accent);font-weight:700;
-  }
-  .skill-card li:hover{
-    background:rgba(34,211,238,.08);
-    padding-left:1.55rem;
-    color:#fff;
-  }
+  .skill-card li::before{content:"•";position:absolute;left:.35rem;color:var(--accent);font-weight:700}
+  .skill-card li:hover{background:rgba(34,211,238,.08);padding-left:1.55rem;color:#fff}
   .skill-card li:last-child{border-bottom:none}
+  @media (max-width:640px){.skills-grid{grid-template-columns:1fr}}
 
-  @media (max-width:640px){
-    .skills-grid{grid-template-columns:1fr}
+  /* ================= CAP 2027 & PROJET PRO ================= */
+  .cap-box{
+    background:linear-gradient(135deg,rgba(14,116,144,.22),rgba(30,41,59,.85));
+    border:1px solid rgba(34,211,238,.3);
+    border-radius:var(--radius);
+    padding:1.35rem 1.5rem;
   }
+  .cap-grid{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:.85rem;
+  }
+  .cap-item{
+    background:rgba(15,23,42,.55);
+    border:1px solid rgba(255,255,255,.07);
+    border-radius:12px;padding:.95rem 1.05rem;
+  }
+  .cap-status{
+    display:inline-block;font-size:.72rem;font-weight:700;text-transform:uppercase;
+    letter-spacing:.7px;padding:.15rem .55rem;border-radius:999px;margin-bottom:.35rem;
+    background:rgba(34,211,238,.14);color:var(--accent);border:1px solid rgba(34,211,238,.32);
+  }
+  .cap-status.done{
+    background:rgba(16,185,129,.18);color:#6ee7b7;border-color:rgba(16,185,129,.35);
+  }
+  .cap-item h3{font-size:.98rem;color:#fff;margin-bottom:.25rem}
+  .cap-item p{font-size:.86rem;color:var(--muted);line-height:1.5}
+  .cap-item .tfe-meta{margin-top:.45rem;font-size:.79rem;color:#94a3b8}
+  @media (max-width:720px){.cap-grid{grid-template-columns:1fr}}
 
-  /* ================= LOISIRS & PASSIONS ================= */
-  .qualities{display:flex;flex-wrap:wrap;gap:1rem}
+  .project-box{
+    display:grid;
+    grid-template-columns:repeat(2, minmax(0,1fr));
+    gap:1rem;
+    margin-top:1.15rem;
+  }
+  .project-card{
+    background:rgba(15,23,42,.55);
+    border:1px solid rgba(34,211,238,.22);
+    border-radius:12px;
+    padding:.95rem 1.1rem;
+  }
+  .project-card h3{font-size:.95rem;color:var(--accent);margin-bottom:.25rem}
+  .project-card p{font-size:.86rem;color:#e2e8f0;line-height:1.5}
+  @media (max-width:720px){.project-box{grid-template-columns:1fr}}
+
+  /* ================= LOISIRS & PASSIONS ANIMÉS ================= */
+  .qualities{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;}
   .quality{
     background:linear-gradient(135deg,rgba(14,116,144,.3),rgba(34,211,238,.1));
     border:1px solid rgba(34,211,238,.3);
@@ -649,43 +750,20 @@
   }
   footer a{color:var(--accent);text-decoration:none}
 
-  @media (max-width:700px){
-    nav ul{
-      display:none;position:absolute;top:100%;left:0;right:0;
-      background:var(--bg);flex-direction:column;padding:1rem 5%;gap:1rem;
-      border-bottom:1px solid rgba(255,255,255,.08);
-    }
-    nav ul.open{display:flex}
-    .burger{display:block}
-  }
-
-  @media (prefers-reduced-motion:reduce){
-    *, *::before, *::after{animation:none !important;transition:none !important}
-  }
-
-
-
-  /* ================= ACCESSIBILITÉ GRAND PUBLIC / PEU À L'AISE ================= */
   .a11y-bar{
     display:inline-flex;align-items:center;gap:.35rem;
     background:rgba(30,41,59,.9);
     border:1px solid rgba(34,211,238,.35);
-    border-radius:999px;
-    padding:.22rem .55rem;
+    border-radius:999px;padding:.22rem .55rem;
   }
   .a11y-btn{
-    background:rgba(15,23,42,.8);
-    color:#f8fafc;
+    background:rgba(15,23,42,.8);color:#f8fafc;
     border:1px solid rgba(255,255,255,.18);
-    border-radius:999px;
-    padding:.22rem .58rem;
-    font-size:.78rem;font-weight:700;
-    cursor:pointer;
+    border-radius:999px;padding:.22rem .58rem;
+    font-size:.78rem;font-weight:700;cursor:pointer;
     transition:all .18s ease;
   }
-  .a11y-btn:hover, .a11y-btn.active{
-    background:var(--accent);color:#0f172a;border-color:var(--accent);
-  }
+  .a11y-btn:hover, .a11y-btn.active{background:var(--accent);color:#0f172a;border-color:var(--accent)}
   html.large-text{font-size:115%}
   html.light-theme{
     --primary:#0c4a6e;
@@ -704,24 +782,11 @@
   }
   html.light-theme nav .logo{color:#0c4a6e;font-weight:800}
   html.light-theme nav a{color:#0b1324;font-weight:500}
-  html.light-theme nav a:hover,
-  html.light-theme nav a.active{color:#0369a1}
+  html.light-theme nav a:hover, html.light-theme nav a.active{color:#0369a1}
   html.light-theme .burger{color:#0b1324}
-  html.light-theme .a11y-bar{
-    background:#eef4f8;
-    border-color:rgba(12,74,110,.32);
-  }
-  html.light-theme .a11y-btn{
-    background:#ffffff;
-    color:#0b1324;
-    border-color:rgba(12,74,110,.25);
-  }
-  html.light-theme .a11y-btn:hover,
-  html.light-theme .a11y-btn.active{
-    background:#0c4a6e;
-    color:#ffffff;
-    border-color:#0c4a6e;
-  }
+  html.light-theme .a11y-bar{background:#eef4f8;border-color:rgba(12,74,110,.32)}
+  html.light-theme .a11y-btn{background:#ffffff;color:#0b1324;border-color:rgba(12,74,110,.25)}
+  html.light-theme .a11y-btn:hover, html.light-theme .a11y-btn.active{background:#0c4a6e;color:#ffffff;border-color:#0c4a6e}
   html.light-theme header{
     background:
       radial-gradient(ellipse at 18% 18%, rgba(3,105,161,.18), transparent 55%),
@@ -732,876 +797,257 @@
     background:linear-gradient(90deg,#082f49,#0c4a6e,#0369a1);
     -webkit-background-clip:text;background-clip:text;color:transparent;
   }
-  html.light-theme .hero-summary{
-    background:#ffffff;
-    border:1.5px solid rgba(12,74,110,.28);
-    box-shadow:0 6px 20px rgba(11,19,36,.07);
-    color:#0f172a;
+  html.light-theme .hero-summary, html.light-theme .project-card{
+    background:#ffffff;border:1.5px solid rgba(12,74,110,.26);
+    box-shadow:0 6px 20px rgba(11,19,36,.07);color:#0f172a;
   }
-  html.light-theme .hero-summary strong{color:#0c4a6e}
+  html.light-theme .hero-summary strong, html.light-theme .project-card h3{color:#0c4a6e}
   html.light-theme .badge{
-    background:#ffffff;
-    border:1.5px solid rgba(12,74,110,.35);
-    color:#082f49;
-    font-weight:700;
-    box-shadow:0 2px 8px rgba(11,19,36,.05);
+    background:#ffffff;border:1.5px solid rgba(12,74,110,.35);color:#082f49;font-weight:700;
   }
-  html.light-theme .badge:hover{
-    background:#e0f2fe;
-    border-color:#0369a1;
-  }
-  html.light-theme .contact-item,
-  html.light-theme .contact-links a,
-  html.light-theme .pdf-btn{
-    background:#ffffff;
-    border:1.5px solid rgba(12,74,110,.24);
-    color:#0b1324;
-    font-weight:600;
-    box-shadow:0 3px 10px rgba(11,19,36,.06);
+  html.light-theme .contact-item, html.light-theme .contact-links a, html.light-theme .pdf-btn{
+    background:#ffffff;border:1.5px solid rgba(12,74,110,.24);color:#0b1324;font-weight:600;
   }
   html.light-theme .contact-item > a.contact-main{
     background:none !important;border:none !important;box-shadow:none !important;
     color:#0b1324;font-weight:600;
   }
-  html.light-theme .contact-item > a.contact-main:hover{color:#0369a1}
-  html.light-theme .copy-btn{
-    background:#e0f2fe;
-    color:#082f49;
-    border:1px solid rgba(12,74,110,.32);
-  }
-  html.light-theme .copy-btn:hover{background:#bae6fd;color:#082f49}
+  html.light-theme .copy-btn{background:#e0f2fe;color:#082f49;border:1px solid rgba(12,74,110,.32)}
   html.light-theme .section-title{color:#082f49}
-  html.light-theme .section-title::after{
-    background:linear-gradient(90deg,#0369a1,rgba(3,105,161,.18),transparent);
-  }
-  html.light-theme .timeline::before{background:#0369a1}
-  html.light-theme .tl-item::before{
-    background:#0369a1;
-    box-shadow:0 0 0 3px #ffffff, 0 0 10px rgba(3,105,161,.45);
-  }
+  html.light-theme .tl-item .dot-marker{background:#0369a1;box-shadow:0 0 0 3px #ffffff, 0 0 10px rgba(3,105,161,.45)}
   html.light-theme .tl-item .date{color:#0369a1;font-weight:800}
-  html.light-theme .tl-item .place{color:#2b3a4a}
-  html.light-theme .tl-item,
-  html.light-theme .stage-card,
-  html.light-theme .skill-card{
-    border:1.5px solid rgba(12,74,110,.16);
-    box-shadow:0 6px 20px rgba(11,19,36,.07);
+  html.light-theme .tl-item, html.light-theme .stage-card, html.light-theme .skill-card{
+    border:1.5px solid rgba(12,74,110,.16);box-shadow:0 6px 20px rgba(11,19,36,.07);
   }
-  html.light-theme .tl-item:hover,
-  html.light-theme .stage-card:hover,
-  html.light-theme .skill-card:hover{
-    border-color:#0369a1;
-    box-shadow:0 10px 26px rgba(3,105,161,.16);
-  }
-  html.light-theme .tl-item h3,
-  html.light-theme .stage-card h3{color:#082f49}
-  html.light-theme .stage-card .place{color:#2b3a4a;font-weight:500}
+  html.light-theme .tl-item h3, html.light-theme .stage-card h3{color:#082f49}
   html.light-theme .skill-card h3{color:#0c4a6e;font-weight:800}
-  html.light-theme .stage-details ul{border-top-color:rgba(12,74,110,.16)}
-  html.light-theme .stage-details li{color:#0f172a}
-  html.light-theme .stage-details li::before{color:#0369a1}
-  html.light-theme .stage-date{
-    color:#ffffff;
-    background:#0c4a6e;
-    border-color:#0c4a6e;
-  }
-  html.light-theme .stage-tag{
-    color:#082f49;
-    background:#e0f2fe;
-    border:1px solid rgba(3,105,161,.28);
-    font-weight:700;
-  }
-  html.light-theme .stage-toggle-btn,
-  html.light-theme .stage-expand-hint{color:#082f49}
-  html.light-theme .stage-toggle-btn{
-    background:#e0f2fe;
-    border:1px solid rgba(3,105,161,.35);
-  }
-  html.light-theme .stage-toggle-btn:hover{background:#bae6fd}
-  html.light-theme .stages-rail{background:rgba(3,105,161,.24)}
-  html.light-theme .stages-progress{
-    background:linear-gradient(180deg,#0369a1,#0d9488,#0c4a6e);
-    box-shadow:none;
-  }
-  html.light-theme .stage-dot{
-    background:#ffffff;
-    border-color:#0369a1;
-    box-shadow:0 0 0 3px rgba(3,105,161,.18);
-  }
-  html.light-theme .stage-entry:hover .stage-dot,
-  html.light-theme .stage-entry.in-focus .stage-dot{
-    background:#0369a1;
-    box-shadow:0 0 0 5px rgba(3,105,161,.24);
-  }
-  html.light-theme .stage-entry::after{
-    background:linear-gradient(90deg,rgba(3,105,161,.55),rgba(12,74,110,.2));
-  }
-  html.light-theme .stage-entry.side-right::after{
-    background:linear-gradient(270deg,rgba(3,105,161,.55),rgba(12,74,110,.2));
-  }
-  html.light-theme .skill-card li{
-    border-bottom-color:rgba(12,74,110,.12);
-    color:#0f172a;
-  }
-  html.light-theme .skill-card li::before{color:#0369a1}
-  html.light-theme .skill-card li:hover{background:#e0f2fe;color:#082f49}
-  html.light-theme .skill-icon{
-    background:#e0f2fe;
-    border:1px solid rgba(3,105,161,.32);
-  }
-  html.light-theme .stages-controls{
-    background:#ffffff;
-    border:1.5px solid rgba(12,74,110,.24);
-    box-shadow:0 6px 20px rgba(11,19,36,.07);
-  }
+  html.light-theme .stage-details li, html.light-theme .skill-card li{color:#0f172a}
+  html.light-theme .stage-date{color:#ffffff;background:#0c4a6e;border-color:#0c4a6e}
+  html.light-theme .stage-tag{color:#082f49;background:#e0f2fe;border:1px solid rgba(3,105,161,.28);font-weight:700}
+  html.light-theme .stage-toggle-btn, html.light-theme .stage-expand-hint{color:#082f49}
+  html.light-theme .stage-toggle-btn{background:#e0f2fe;border:1px solid rgba(3,105,161,.35)}
+  html.light-theme .stages-controls{background:#ffffff;border:1.5px solid rgba(12,74,110,.24)}
   html.light-theme .select-field label{color:#082f49;font-weight:800}
   html.light-theme .stage-select{
-    background-color:#f8fafc;
+    background-color:#f8fafc;color:#0b1324;border:1.5px solid rgba(12,74,110,.3);
     background-image:
       linear-gradient(180deg,rgba(3,105,161,.05),transparent),
       url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='15' height='15' viewBox='0 0 24 24' fill='none' stroke='%23082f49' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
-    color:#0b1324;
-    border:1.5px solid rgba(12,74,110,.3);
   }
   html.light-theme .stage-select option{background:#ffffff;color:#0b1324}
-  html.light-theme .stage-select.is-filtered{
-    background-color:#e0f2fe;
-    border-color:#0369a1;
-  }
-  html.light-theme .stages-counter{
-    color:#ffffff;
-    background:#0c4a6e;
-    border-color:#0c4a6e;
-  }
-  html.light-theme .reset-filters-btn{
-    background:#f8fafc;
-    color:#0b1324;
-    border:1.5px solid rgba(12,74,110,.28);
-  }
-  html.light-theme .reset-filters-btn:hover:not(:disabled){
-    background:#e0f2fe;border-color:#0369a1;color:#082f49;
-  }
-  html.light-theme .toggle-all-btn{
-    background:#e0f2fe;
-    color:#082f49;
-    border:1.5px dashed rgba(3,105,161,.45);
-    font-weight:700;
-  }
-  html.light-theme .toggle-all-btn:hover{
-    background:#bae6fd;border-style:solid;border-color:#0369a1;
-  }
-  html.light-theme .kw-label{color:#2b3a4a;font-weight:800}
-  html.light-theme .kw-chip{
-    background:#ffffff;
-    color:#082f49;
-    border:1.5px solid rgba(12,74,110,.3);
-    font-weight:700;
-  }
-  html.light-theme .kw-chip:hover{background:#e0f2fe;color:#082f49;border-color:#0369a1}
+  html.light-theme .stages-counter{color:#ffffff;background:#0c4a6e;border-color:#0c4a6e}
+  html.light-theme .reset-filters-btn{background:#f8fafc;color:#0b1324;border:1.5px solid rgba(12,74,110,.28)}
+  html.light-theme .toggle-all-btn{background:#e0f2fe;color:#082f49;border:1.5px dashed rgba(3,105,161,.45)}
+  html.light-theme .kw-chip{background:#ffffff;color:#082f49;border:1.5px solid rgba(12,74,110,.3)}
   html.light-theme .kw-chip.active{background:#0c4a6e;color:#ffffff;border-color:#0c4a6e}
-  html.light-theme .stage-takeaway{
-    color:#082f49;
-    background:#e0f2fe;
-    border:1px solid rgba(3,105,161,.32);
-    font-weight:700;
-  }
-  html.light-theme .quality{
-    background:#ffffff;
-    border:1.5px solid rgba(12,74,110,.26);
-    color:#082f49;
-    font-weight:700;
-    box-shadow:0 4px 14px rgba(11,19,36,.06);
-  }
-  html.light-theme .quality:hover,
-  html.light-theme .quality.active-anim{
-    background:#e0f2fe;
-    border-color:#0369a1;
-    box-shadow:0 6px 18px rgba(3,105,161,.16);
-  }
-  html.light-theme .cap-box{
-    background:#ffffff;
-    border:1.5px solid rgba(12,74,110,.25);
-    box-shadow:0 6px 20px rgba(11,19,36,.07);
-  }
-  html.light-theme .cap-box > p{color:#0f172a !important;font-weight:500}
-  html.light-theme .cap-item{
-    background:#f4f9fc;
-    border:1.5px solid rgba(12,74,110,.16);
-  }
+  html.light-theme .stage-takeaway{color:#082f49;background:#e0f2fe;border:1px solid rgba(3,105,161,.32)}
+  html.light-theme .learn-more-btn{background:#e0f2fe;color:#082f49;border:1px solid rgba(3,105,161,.35)}
+  html.light-theme .learn-more-btn[aria-expanded="true"]{background:#0c4a6e;color:#ffffff}
+  html.light-theme .stage-place-info{background:#f0f9ff;border-left:3.5px solid #0369a1;color:#0f172a}
+  html.light-theme .stage-place-info strong{color:#082f49}
+  html.light-theme .skill-icon{background:#e0f2fe;border:1px solid rgba(3,105,161,.32)}
+  html.light-theme .quality{background:#ffffff;border:1.5px solid rgba(12,74,110,.26);color:#082f49}
+  html.light-theme .cap-box{background:#ffffff;border:1.5px solid rgba(12,74,110,.25)}
+  html.light-theme .cap-box > p{color:#0f172a !important}
+  html.light-theme .cap-item{background:#f4f9fc;border:1.5px solid rgba(12,74,110,.16)}
   html.light-theme .cap-item h3{color:#082f49}
   html.light-theme .cap-item p{color:#2b3a4a}
-  html.light-theme .cap-status{
-    background:#e0f2fe;
-    color:#082f49;
-    border:1px solid rgba(3,105,161,.35);
-  }
-  html.light-theme .cap-status.done{
-    background:#d1fae5;
-    color:#064e3b;
-    border:1px solid rgba(5,150,105,.4);
-  }
-  html.light-theme footer{
-    background:#ffffff;
-    color:#2b3a4a;
-    border-top:1px solid rgba(12,74,110,.16);
-  }
+  html.light-theme .cap-status{background:#e0f2fe;color:#082f49;border:1px solid rgba(3,105,161,.35)}
+  html.light-theme .cap-status.done{background:#d1fae5;color:#064e3b;border:1px solid rgba(5,150,105,.4)}
+  html.light-theme footer{background:#ffffff;color:#2b3a4a;border-top:1px solid rgba(12,74,110,.16)}
   html.light-theme footer a{color:#082f49;font-weight:700}
-  .stage-expand-hint{
-    font-size:.75rem;
-    color:#bae6fd;
-    font-weight:600;
-    margin-right:.25rem;
-  }
-  button:focus-visible, a:focus-visible, .stage-card:focus-visible, .quality:focus-visible{
-    outline:3px solid #fde047 !important;
-    outline-offset:2px !important;
-  }
-
-  /* ================= PROJET PRO & COPIE RAPIDE ================= */
-  .hero-summary{
-    max-width:680px;
-    margin:1.15rem auto 0;
-    padding:.9rem 1.25rem;
-    border-radius:14px;
-    background:rgba(30,41,59,.72);
-    border:1px solid rgba(34,211,238,.25);
-    color:#e2e8f0;
-    font-size:.96rem;
-    line-height:1.55;
-  }
-  .hero-summary strong{color:var(--accent)}
-
-  .contact-item{
-    display:inline-flex;align-items:center;gap:.35rem;
-    background:var(--card);border-radius:10px;
-    border:1px solid rgba(255,255,255,.08);
-    padding:.25rem .35rem .25rem .85rem;
-    transition:border-color .2s,box-shadow .2s,transform .2s;
-  }
-  .contact-item:hover{
-    border-color:var(--accent);
-    box-shadow:0 6px 20px rgba(34,211,238,.18);
-    transform:translateY(-2px);
-  }
-  .contact-item > a.contact-main{
-    background:none !important;border:none !important;box-shadow:none !important;
-    transform:none !important;padding:.35rem .45rem .35rem 0;
-    color:var(--text);text-decoration:none;font-size:.94rem;
-  }
-  .contact-item > a.contact-main:hover{color:var(--accent)}
-  .copy-btn{
-    background:rgba(34,211,238,.12);
-    color:var(--accent);
-    border:1px solid rgba(34,211,238,.32);
-    border-radius:8px;
-    padding:.32rem .6rem;
-    font-size:.76rem;font-weight:700;
-    cursor:pointer;
-    transition:all .18s ease;
-  }
-  .copy-btn:hover{background:rgba(34,211,238,.24);color:#fff}
-  .copy-btn.copied{
-    background:#10b981;border-color:#10b981;color:#06281e;
-  }
-  .pdf-btn{
-    display:inline-flex;align-items:center;gap:.4rem;
-    color:var(--text);text-decoration:none;background:var(--card);
-    padding:.62rem 1.15rem;border-radius:10px;
-    border:1px solid rgba(255,255,255,.08);
-    font-size:.94rem;
-    transition:transform .2s,border-color .2s,box-shadow .2s;
-  }
-  .pdf-btn:hover{
-    transform:translateY(-2px);border-color:var(--accent);
-    box-shadow:0 6px 20px rgba(34,211,238,.18);
-  }
-
-  /* ================= MOTS-CLÉS COMPÉTENCES / STAGES ================= */
-  .kw-strip{
-    display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;
-    margin-bottom:1.4rem;
-  }
-  .kw-label{
-    font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.7px;
-    color:var(--muted);margin-right:.2rem;
-  }
-  .kw-chip{
-    background:rgba(14,116,144,.22);
-    color:#bae6fd;
-    border:1px solid rgba(34,211,238,.28);
-    border-radius:999px;
-    padding:.26rem .68rem;
-    font-size:.78rem;font-weight:600;
-    cursor:pointer;transition:all .18s ease;
-  }
-  .kw-chip:hover{border-color:var(--accent);color:#fff;transform:translateY(-1px)}
-  .kw-chip.active{
-    background:var(--accent);color:#0f172a;border-color:var(--accent);font-weight:700;
-  }
-  .stage-entry.kw-dim .stage-card,
-  .skill-card.kw-dim{
-    opacity:.38;filter:saturate(.5);
-  }
-  .stage-entry.kw-match .stage-card,
-  .skill-card.kw-match{
-    border-color:var(--accent) !important;
-    box-shadow:0 0 24px rgba(34,211,238,.32);
-  }
-  .stage-takeaway{
-    display:inline-block;margin-top:.45rem;
-    font-size:.78rem;font-weight:600;color:#67e8f9;
-    background:rgba(14,116,144,.28);
-    border:1px solid rgba(34,211,238,.25);
-    border-radius:8px;padding:.2rem .6rem;
-  }
-
-  /* ================= CAP 2027 (S6 / TFE / DE) ================= */
-  .cap-box{
-    background:linear-gradient(135deg,rgba(14,116,144,.22),rgba(30,41,59,.85));
-    border:1px solid rgba(34,211,238,.3);
-    border-radius:var(--radius);
-    padding:1.35rem 1.5rem;
-  }
-  .cap-grid{
-    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:.85rem;
-  }
-  .cap-item{
-    background:rgba(15,23,42,.55);
-    border:1px solid rgba(255,255,255,.07);
-    border-radius:12px;padding:.9rem 1rem;
-  }
-  .cap-status{
-    display:inline-block;font-size:.72rem;font-weight:700;text-transform:uppercase;
-    letter-spacing:.7px;padding:.15rem .55rem;border-radius:999px;margin-bottom:.35rem;
-    background:rgba(34,211,238,.14);color:var(--accent);border:1px solid rgba(34,211,238,.32);
-  }
-  .cap-status.done{
-    background:rgba(16,185,129,.18);color:#6ee7b7;border-color:rgba(16,185,129,.35);
-  }
-  .cap-item h3{font-size:.98rem;color:#fff;margin-bottom:.2rem}
-  .cap-item p{font-size:.86rem;color:var(--muted)}
-  @media (max-width:720px){
-    .cap-grid{grid-template-columns:1fr}
-  }
 
   .print-label{display:none}
+  button:focus-visible, a:focus-visible, .stage-select:focus-visible, .quality:focus-visible{
+    outline:3px solid #fde047 !important;outline-offset:2px !important;
+  }
 
+  @media (max-width:760px){
+    nav ul{
+      display:none;position:absolute;top:100%;left:0;right:0;
+      background:var(--bg);flex-direction:column;padding:1rem 5%;gap:1rem;
+      border-bottom:1px solid rgba(255,255,255,.08);align-items:flex-start;
+    }
+    nav ul.open{display:flex}
+    .burger{display:block}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *, *::before, *::after{animation:none !important;transition:none !important}
+  }
 
-  /* ================= EN SAVOIR PLUS SUR LE LIEU & PRISE EN CHARGE ================= */
-  .place-row{
-    display:flex;align-items:center;flex-wrap:wrap;gap:.45rem;
-    margin-bottom:.35rem;
-  }
-  .place-row .place{margin-bottom:0}
-  .learn-more-btn{
-    display:inline-flex;align-items:center;gap:.25rem;
-    background:rgba(14,116,144,.16);
-    color:#67e8f9;
-    border:1px solid rgba(34,211,238,.32);
-    border-radius:999px;
-    padding:.14rem .62rem;
-    font-size:.73rem;font-weight:700;
-    cursor:pointer;
-    transition:all .18s ease;
-    line-height:1.35;
-  }
-  .learn-more-btn:hover{
-    background:rgba(34,211,238,.22);
-    border-color:var(--accent);
-    color:#ffffff;
-    transform:translateY(-1px);
-  }
-  .learn-more-btn[aria-expanded="true"]{
-    background:var(--accent);
-    border-color:var(--accent);
-    color:#0f172a;
-  }
-  .stage-place-info{
-    margin:.45rem 0 .25rem;
-    padding:.72rem .9rem;
-    border-radius:10px;
-    background:rgba(15,23,42,.55);
-    border-left:3px solid var(--accent);
-    border-top:1px solid rgba(255,255,255,.06);
-    border-right:1px solid rgba(255,255,255,.06);
-    border-bottom:1px solid rgba(255,255,255,.06);
-    color:#e2e8f0;
-    font-size:.88rem;
-    line-height:1.5;
-  }
-  .stage-place-info strong{color:var(--accent)}
-
-  html.light-theme .learn-more-btn{
-    background:#e0f2fe;
-    color:#082f49;
-    border:1px solid rgba(3,105,161,.35);
-  }
-  html.light-theme .learn-more-btn:hover{
-    background:#bae6fd;
-    border-color:#0369a1;
-    color:#082f49;
-  }
-  html.light-theme .learn-more-btn[aria-expanded="true"]{
-    background:#0c4a6e;
-    border-color:#0c4a6e;
-    color:#ffffff;
-  }
-  html.light-theme .stage-place-info{
-    background:#f0f9ff;
-    border-left:3.5px solid #0369a1;
-    border-top:1px solid rgba(12,74,110,.15);
-    border-right:1px solid rgba(12,74,110,.15);
-    border-bottom:1px solid rgba(12,74,110,.15);
-    color:#0f172a;
-  }
-  html.light-theme .stage-place-info strong{color:#082f49}
-
-  /* ================= PRINT · CV PDF 1 PAGE A4 RECRUTEUR SANTÉ ================= */
+  /* ================= PRINT ================= */
   @media print{
     @page{
       size:A4 portrait;
       margin:0;
+      @top-left{content:none}
+      @top-center{content:none}
+      @top-right{content:none}
+      @bottom-left{content:none}
+      @bottom-center{content:none}
+      @bottom-right{content:none}
     }
     *{
       animation:none !important;transition:none !important;box-shadow:none !important;
       -webkit-print-color-adjust:exact;print-color-adjust:exact;
     }
     html{
-      background:#ffffff !important;
-      width:210mm !important;
-      margin:0 !important;
-      padding:0 !important;
-      font-size:100% !important;
+      background:#ffffff !important;color:#0f172a !important;
+      margin:0 !important;padding:0 !important;overflow:visible !important;
+      height:auto !important;
     }
     body{
-      background:#ffffff !important;
-      color:#0f172a !important;
-      width:210mm !important;
-      min-height:auto !important;
-      overflow:visible !important;
-      margin:0 !important;
-      padding:7.5mm 8.5mm !important;
-      font-size:8pt !important;
-      line-height:1.22 !important;
-      display:grid !important;
-      grid-template-columns:34.5% 1fr !important;
-      grid-template-rows:auto auto auto auto 1fr !important;
-      grid-template-areas:
-        "head   head"
-        "form   stages"
-        "comp   stages"
-        "exp    stages"
-        "lois   cap" !important;
-      column-gap:4.5mm !important;
-      row-gap:0 !important;
+      background:#ffffff !important;color:#0f172a !important;
+      font-size:9pt !important;line-height:1.36 !important;
+      margin:0 !important;padding:10mm 11mm !important;overflow:visible !important;
+      height:auto !important;
     }
-    ul{list-style:none}
     nav,.scroll-hint,.burger,footer,.print-only-btn,.stages-controls,.kw-strip,.copy-btn,
-    #scrollProgress,#toTop,#particles,.stage-chevron,.stage-takeaway,.stage-toggle-btn,.learn-more-btn,.stage-place-info,
-    .binary,.cursor,.flash,.gear,.plane,.bubbles,.skill-icon,.screen-emoji,.q-emoji{
+    #scrollProgress,#toTop,#particles,.stage-chevron,.stage-toggle-btn,.learn-more-btn,
+    .stage-place-info,.stage-details,.stage-takeaway,.binary,.cursor,.flash,.gear,.plane,.bubbles,.skill-icon,.screen-emoji,.q-emoji{
       display:none !important;
     }
     .print-label{display:inline !important}
-    .reveal{
-      opacity:1 !important;
-      transform:none !important;
-    }
-    /* Garantit que tous les stages et compétences s'impriment même si un filtre était actif à l'écran */
+    .reveal{opacity:1 !important;transform:none !important}
     .stage-entry.is-hidden{display:block !important}
-    .stage-entry.kw-dim .stage-card,
-    .skill-card.kw-dim{opacity:1 !important;filter:none !important}
+    .stage-entry.kw-dim .stage-card, .skill-card.kw-dim{opacity:1 !important;filter:none !important}
     #stagesEmptyMsg{display:none !important}
 
-    header{grid-area:head}
-    #formation{grid-area:form}
-    #competences{grid-area:comp}
-    #exp{grid-area:exp}
-    #loisirs{grid-area:lois}
-    #stages{grid-area:stages}
-    #cap2027{grid-area:cap}
-
-    /* ---------- EN-TÊTE INSTITUTIONNEL ---------- */
+    /* En-tête lumineux et coloré */
     header{
-      min-height:0 !important;
-      height:auto !important;
-      overflow:visible !important;
-      padding:3.4mm 4.6mm !important;
-      margin-bottom:3.2mm !important;
-      background:linear-gradient(135deg,#0c4a6e 0%,#0e7490 100%) !important;
-      border-radius:2mm;
-      display:flex !important;
-      flex-direction:row !important;
-      align-items:center !important;
-      justify-content:flex-start !important;
-      gap:3.8mm;
-      text-align:left !important;
-      break-inside:avoid;
+      min-height:0 !important;padding:5mm 6mm !important;margin-bottom:5mm !important;
+      background:linear-gradient(135deg,#083344 0%,#0e7490 55%,#0284c7 100%) !important;
+      border-radius:3mm;text-align:left !important;
+      display:flex !important;flex-direction:row !important;align-items:center !important;gap:5mm;
+      break-inside:avoid;page-break-inside:avoid;
     }
-    .avatar{
-      width:44px !important;height:44px !important;
-      margin:0 !important;
-      flex-shrink:0;
-    }
+    .hero-text{flex:1 1 auto;min-width:0}
+    .avatar{width:52px !important;height:52px !important;margin:0 !important;flex-shrink:0}
     .ecg-trace{stroke-dasharray:none;stroke-dashoffset:0;opacity:1 !important}
-    .hero-text{
-      flex:1;
-      display:flex;
-      flex-direction:column;
-      align-items:flex-start;
-      text-align:left;
-    }
-    header h1{
-      font-size:15.5pt !important;
-      font-weight:800;
-      letter-spacing:.35px;
-      text-transform:uppercase;
-      background:none !important;
-      color:#ffffff !important;
-      -webkit-text-fill-color:#ffffff !important;
-      line-height:1.08;
-      margin-bottom:.4mm;
-    }
-    header .tagline{
-      color:#e0f2fe !important;
-      font-size:8.4pt !important;
-      font-weight:600;
-      margin-top:0;
-    }
+    header h1{font-size:16.5pt !important;line-height:1.15 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;background:none !important}
+    header .tagline{color:#bae6fd !important;font-size:8.8pt !important;margin-top:.7mm !important;font-weight:600}
     .hero-summary{
-      background:rgba(255,255,255,.12) !important;
-      border:none !important;
-      border-left:1.5px solid #67e8f9 !important;
-      border-radius:0 1.2mm 1.2mm 0 !important;
-      color:#f8fafc !important;
-      font-size:7.35pt !important;
-      line-height:1.24 !important;
-      padding:1.1mm 2.6mm !important;
-      margin:1.3mm 0 0 !important;
-      max-width:100% !important;
+      background:rgba(255,255,255,.15) !important;border:none !important;
+      border-left:1.5mm solid #22d3ee !important;color:#f8fafc !important;
+      font-size:8.3pt !important;line-height:1.35 !important;
+      padding:2mm 3.4mm !important;margin:2mm 0 0 !important;max-width:100% !important;
+      border-radius:1.5mm;
     }
-    .hero-summary strong{color:#ffffff !important;font-weight:700}
-    .badges{
-      display:flex !important;
-      flex-wrap:wrap !important;
-      margin-top:1.3mm !important;
-      justify-content:flex-start !important;
-      gap:1.6mm !important;
-    }
-    .badge{
-      background:rgba(255,255,255,.16) !important;
-      border:.25mm solid rgba(255,255,255,.45) !important;
-      color:#ffffff !important;
-      font-size:7pt !important;
-      font-weight:600;
-      padding:.35mm 2mm !important;
-      border-radius:1mm !important;
-    }
-    .contact-links{
-      display:flex !important;
-      margin-top:1.1mm !important;
-      justify-content:flex-start !important;
-      gap:0 !important;
-    }
-    .contact-item{
-      background:none !important;border:none !important;padding:0 !important;
-      transform:none !important;
-    }
-    .contact-links a{
-      background:none !important;
-      border:none !important;
-      padding:0 !important;
-      color:#ffffff !important;
-      font-size:8pt !important;
-      font-weight:700;
-      letter-spacing:.15px;
-    }
-    .contact-links .contact-item:first-of-type::after{
-      content:"   |   ";
-      color:#7dd3fc;
-      font-weight:400;
-    }
+    .hero-summary strong{color:#a5f3fc !important}
+    .badges{justify-content:flex-start !important;margin-top:2mm !important;gap:1.6mm !important}
+    .badge{background:#ecfeff !important;border:.25mm solid #67e8f9 !important;color:#083344 !important;font-size:7.5pt !important;font-weight:700;padding:.5mm 2.2mm !important}
+    .contact-links{justify-content:flex-start !important;margin-top:1.8mm !important;gap:4.5mm !important}
+    .contact-item{background:none !important;border:none !important;padding:0 !important}
+    .contact-links a{color:#fff !important;font-size:8.4pt !important;font-weight:700;padding:0 !important}
+    .contact-links .contact-item:first-child > a::after{content:"  ·";margin-left:3.5mm;color:#67e8f9}
 
-    /* ---------- STRUCTURE DES SECTIONS ---------- */
-    section{
-      max-width:none !important;
-      width:100% !important;
-      padding:0 0 2mm !important;
-      margin:0 !important;
-      overflow:visible !important;
-    }
-    /* Colonne gauche : habillage léger type CV hospitalier */
-    #formation,#competences,#exp,#loisirs{
-      background:#f8fafc !important;
-      padding:2mm 2.8mm 1.8mm !important;
-      border-left:.6mm solid #0e7490 !important;
-    }
-    #formation{border-radius:1.5mm 1.5mm 0 0 !important;padding-top:2.4mm !important}
-    #loisirs{border-radius:0 0 1.5mm 1.5mm !important;padding-bottom:2.2mm !important}
-
+    /* Sections avec titres colorés et transition fluide entre les 2 pages */
+    section{max-width:none !important;padding:0 0 4.5mm !important;margin:0 !important}
     .section-title{
-      font-size:8.6pt !important;
-      font-weight:800 !important;
-      text-transform:uppercase;
-      letter-spacing:.55px;
-      color:#0c4a6e !important;
-      margin-bottom:1.3mm !important;
-      padding-bottom:.55mm !important;
-      border-bottom:.35mm solid #0e7490 !important;
-      gap:0 !important;
-      break-after:avoid;
+      font-size:10.2pt !important;font-weight:800 !important;text-transform:uppercase;letter-spacing:.4px;
+      color:#0c4a6e !important;margin-bottom:2.5mm !important;padding:1mm 2.5mm !important;
+      background:linear-gradient(90deg,#e0f2fe 0%,#f0f9ff 100%) !important;
+      border-left:1.4mm solid #0284c7 !important;
+      border-bottom:.3mm solid #7dd3fc !important;
+      border-radius:1.2mm;
+      break-after:avoid;page-break-after:avoid;
     }
     .section-title::after{display:none !important}
-    .section-sub{
-      font-size:7.2pt !important;
-      font-weight:600 !important;
-      text-transform:none !important;
-      letter-spacing:0 !important;
-      color:#475569 !important;
-      margin-left:1.5mm;
-    }
+    .section-title .section-sub{color:#0369a1 !important}
 
-    /* ---------- COLONNE GAUCHE : FORMATION & EXPÉRIENCE ---------- */
+    /* Formation & Expérience */
     .timeline{padding-left:0 !important}
-    .timeline::before{display:none !important}
+    .timeline::before, .tl-item .dot-marker{display:none !important}
     .tl-item{
-      background:transparent !important;
-      border:none !important;
-      border-bottom:.2mm solid #e2e8f0 !important;
-      border-radius:0 !important;
-      padding:0 0 1.2mm 0 !important;
-      margin-bottom:1.2mm !important;
-      transform:none !important;
-      break-inside:avoid;
-    }
-    .tl-item:last-child{border-bottom:none !important;margin-bottom:0 !important;padding-bottom:0 !important}
-    .tl-item::before{display:none !important}
-    .tl-item .date{
-      color:#0e7490 !important;
-      font-size:6.8pt !important;
-      font-weight:700 !important;
-      letter-spacing:.4px;
-    }
-    .tl-item h3{
-      font-size:7.8pt !important;
-      font-weight:700 !important;
-      color:#0f172a !important;
-      margin:.15mm 0 !important;
-      line-height:1.18;
-    }
-    .tl-item .place{
-      color:#475569 !important;
-      font-size:7pt !important;
-      line-height:1.18;
-      margin-bottom:0 !important;
-    }
-
-    /* ---------- COLONNE GAUCHE : COMPÉTENCES ---------- */
-    .skills-grid{
-      display:grid !important;
-      grid-template-columns:1fr !important;
-      gap:1.3mm !important;
-    }
-    .skill-card{
-      background:transparent !important;
-      border:none !important;
-      border-bottom:.2mm dashed #cbd5e1 !important;
-      padding:0 0 1mm 0 !important;
-      border-radius:0 !important;
-      transform:none !important;
-      break-inside:avoid;
-    }
-    .skill-card:last-child{border-bottom:none !important;padding-bottom:0 !important}
-    .skill-card-head{margin-bottom:.35mm !important;gap:0 !important}
-    .skill-card h3{
-      font-size:7.7pt !important;
-      font-weight:700 !important;
-      color:#0e7490 !important;
-    }
-    .skill-card li{
-      font-size:7.1pt !important;
-      line-height:1.2 !important;
-      padding:.1mm 0 .1mm 2.2mm !important;
-      border-bottom:none !important;
-      color:#1e293b !important;
-    }
-    .skill-card li::before{
-      content:"▪" !important;
-      left:0 !important;
-      color:#0e7490 !important;
-      font-size:6pt;
-    }
-
-    /* ---------- COLONNE GAUCHE : LOISIRS & PASSIONS ---------- */
-    .qualities{
-      display:flex !important;
-      flex-wrap:wrap !important;
-      gap:1mm !important;
-    }
-    .quality{
-      background:#ffffff !important;
+      background:#f8fafc !important;
       border:.25mm solid #bae6fd !important;
-      padding:.45mm 1.8mm !important;
-      font-size:6.95pt !important;
-      font-weight:600 !important;
-      line-height:1.18 !important;
-      color:#0c4a6e !important;
-      border-radius:1mm !important;
-      font-family:inherit !important;
-      transform:none !important;
-      break-inside:avoid;
+      border-left:1.2mm solid #0284c7 !important;
+      padding:2.2mm 3.2mm !important;margin-bottom:2mm !important;border-radius:1.8mm !important;
+      break-inside:avoid;page-break-inside:avoid;
     }
+    .tl-item .date{color:#0369a1 !important;font-size:7.6pt !important;font-weight:800;letter-spacing:.5px !important}
+    .tl-item h3{color:#082f49 !important;font-size:9.3pt !important;margin:.3mm 0 !important}
+    .tl-item .place{color:#334155 !important;font-size:8.3pt !important;line-height:1.32 !important}
 
-    /* ---------- COLONNE DROITE : STAGES CLINIQUES ---------- */
-    .stages-timeline{padding:0 0 0 3mm !important;overflow:visible !important}
-    .stages-rail{left:0.6mm !important;transform:none !important;width:.35mm !important;background:#bae6fd !important}
-    .stages-progress{display:none !important}
-    .stage-entry,
-    .stage-entry.side-left,
-    .stage-entry.side-right{
-      display:block !important;
-      width:100% !important;
-      left:0 !important;
-      padding:0 0 1.45mm 0 !important;
-      opacity:1 !important;
-      transform:none !important;
-      break-inside:avoid;
+    /* Stages épurés : titre, lieu, semestre, durée en grille 2 colonnes colorée */
+    .stages-timeline{
+      padding:0 !important;
+      display:grid !important;
+      grid-template-columns:repeat(2, minmax(0, 1fr)) !important;
+      align-items:start !important;
+      gap:2.5mm !important;
     }
-    .stage-entry:last-child{padding-bottom:0 !important}
-    .stage-entry::after{display:none !important}
-    .stage-dot{
-      left:-3.05mm !important;right:auto !important;top:1.7mm !important;
-      width:5px !important;height:5px !important;border:.4mm solid #ffffff !important;
-      background:#0e7490 !important;box-shadow:none !important;
+    .stages-rail, .stage-dot, .stage-entry::after{display:none !important}
+    .stage-entry, .stage-entry.side-left, .stage-entry.side-right{
+      width:100% !important;left:0 !important;padding:0 !important;margin:0 !important;
+      break-inside:avoid;page-break-inside:avoid;
     }
     .stage-card{
       background:#ffffff !important;
-      border:none !important;
-      border-bottom:.2mm solid #e2e8f0 !important;
-      border-radius:0 !important;
-      padding:0 0 1.2mm 0 !important;
-      transform:none !important;
-    }
-    .stage-entry:last-child .stage-card{border-bottom:none !important;padding-bottom:0 !important}
-    .stage-head{
-      display:flex !important;
-      align-items:center !important;
-      justify-content:space-between !important;
-      margin-bottom:.25mm !important;
-    }
-    .stage-meta{
-      width:100% !important;
-      display:flex !important;
-      flex-direction:row-reverse !important;
-      justify-content:space-between !important;
-      align-items:center !important;
-      gap:2mm !important;
-    }
-    .stage-date{
-      background:none !important;border:none !important;padding:0 !important;
-      color:#0e7490 !important;font-size:7pt !important;font-weight:700 !important;
-      letter-spacing:.3px;
-    }
-    .stage-tag{
-      display:inline-block !important;
-      background:#f0f9ff !important;
       border:.25mm solid #bae6fd !important;
-      color:#0369a1 !important;
-      font-size:6.4pt !important;
-      font-weight:700 !important;
-      text-transform:uppercase;
-      letter-spacing:.35px;
-      padding:.15mm 1.5mm !important;
-      border-radius:.8mm !important;
+      border-top:.9mm solid #0284c7 !important;
+      padding:2.4mm 3.2mm !important;border-radius:1.8mm !important;height:auto;
     }
-    .stage-card h3{
-      font-size:8.3pt !important;
-      font-weight:700 !important;
-      color:#0f172a !important;
-      margin:0 !important;
-      line-height:1.18;
-      display:inline !important;
-    }
-    .stage-card .place{
-      display:inline !important;
-      color:#475569 !important;
-      font-size:7.4pt !important;
-      font-weight:500 !important;
-      margin-left:1.5mm !important;
-      margin-bottom:0 !important;
-    }
-    .stage-card .place::before{
-      content:"— ";
-      color:#94a3b8;
-    }
-    .stage-details{
-      max-height:none !important;
-      height:auto !important;
-      opacity:1 !important;
-      overflow:visible !important;
-      margin-top:.4mm !important;
-    }
-    .stage-details ul{
-      border-top:none !important;
-      padding-top:0 !important;
-    }
-    .stage-details li{
-      font-size:7.25pt !important;
-      line-height:1.2 !important;
-      color:#1e293b !important;
-      padding-left:2.4mm !important;
-      margin:.12mm 0 !important;
-    }
-    .stage-details li::before{
-      content:"–" !important;
-      left:0 !important;
-      color:#0e7490 !important;
-    }
+    .stage-head{margin-bottom:.7mm !important}
+    .stage-date{background:#0284c7 !important;color:#ffffff !important;border:none !important;font-size:7.4pt !important;font-weight:700;padding:.35mm 2mm !important}
+    .stage-tag{background:#e0f2fe !important;color:#0c4a6e !important;border:.2mm solid #7dd3fc !important;font-size:7.3pt !important;font-weight:700;padding:.35mm 2mm !important}
+    .stage-card h3{color:#082f49 !important;font-size:9.2pt !important;margin:.35mm 0 !important}
+    .stage-card .place{color:#0369a1 !important;font-size:8.2pt !important;font-weight:600}
 
-    /* ---------- COLONNE DROITE (BAS) : CAP 2027 ---------- */
-    #cap2027{
-      padding:1.2mm 0 0 !important;
-      align-self:end;
-    }
-    #cap2027 .cap-box{
-      background:#f0f9ff !important;
+    /* Compétences 2x2 */
+    .skills-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;align-items:start !important;gap:2.5mm !important}
+    .skill-card{
+      background:#f8fafc !important;
       border:.25mm solid #bae6fd !important;
-      border-radius:1.5mm !important;
-      padding:1.6mm 2.2mm !important;
+      border-top:.9mm solid #0e7490 !important;
+      padding:2.4mm 3.2mm !important;border-radius:1.8mm !important;
+      break-inside:avoid;page-break-inside:avoid;
     }
-    #cap2027 .cap-box > p{display:none !important}
-    #cap2027 .cap-grid{
-      display:grid !important;
-      grid-template-columns:repeat(3,minmax(0,1fr)) !important;
-      gap:1.8mm !important;
-      margin-top:0 !important;
+    .skill-card-head{margin-bottom:1mm !important}
+    .skill-card h3{color:#0c4a6e !important;font-size:9.1pt !important;font-weight:800}
+    .skill-card li{color:#1e293b !important;font-size:8.2pt !important;line-height:1.32 !important;border-bottom:none !important;padding:.35mm 0 .35mm 2.8mm !important}
+    .skill-card li::before{left:.25mm !important;color:#0284c7 !important}
+
+    /* Cap 2027 coloré et aéré */
+    .cap-box{
+      background:linear-gradient(180deg,#f0f9ff 0%,#e0f2fe 100%) !important;
+      border:.3mm solid #7dd3fc !important;
+      padding:3mm 3.6mm !important;border-radius:2mm !important;
+      break-inside:avoid;page-break-inside:avoid;
     }
-    #cap2027 .cap-item{
-      background:#ffffff !important;
-      border:.2mm solid #e0f2fe !important;
-      border-radius:1mm !important;
-      padding:1.1mm 1.5mm !important;
+    .cap-box > p{color:#0f172a !important;font-size:8.3pt !important;line-height:1.32 !important;margin-bottom:1.4mm !important}
+    .cap-grid{grid-template-columns:repeat(3,minmax(0,1fr)) !important;align-items:start !important;gap:2.4mm !important;margin-top:1.4mm !important}
+    .cap-item{
+      background:#ffffff !important;border:.25mm solid #bae6fd !important;
+      padding:2.3mm 2.8mm !important;border-radius:1.6mm !important;
+      display:flex;flex-direction:column;gap:.5mm;
+      break-inside:avoid;page-break-inside:avoid;
     }
-    #cap2027 .cap-status{
-      font-size:6.1pt !important;
-      padding:.1mm 1.2mm !important;
-      margin-bottom:.3mm !important;
-      background:#e0f2fe !important;
-      color:#0369a1 !important;
-      border:none !important;
+    .cap-status{
+      align-self:flex-start;background:#0284c7 !important;color:#ffffff !important;
+      border:none !important;font-size:7pt !important;font-weight:700;padding:.3mm 1.7mm !important;margin-bottom:.3mm !important;
     }
-    #cap2027 .cap-status.done{
-      background:#dcfce7 !important;
-      color:#166534 !important;
+    .cap-status.done{background:#0d9488 !important;color:#ffffff !important}
+    .cap-item h3{color:#082f49 !important;font-size:8.8pt !important;margin-bottom:.2mm !important}
+    .cap-item p{color:#334155 !important;font-size:8pt !important;line-height:1.3 !important}
+    .cap-item .tfe-meta{font-size:7.5pt !important;margin-top:.4mm !important;color:#0369a1 !important;font-weight:600}
+    .project-box{grid-template-columns:repeat(2,minmax(0,1fr)) !important;align-items:start !important;gap:2.4mm !important;margin-top:2.2mm !important}
+    .project-card{
+      background:#ffffff !important;border:.25mm solid #bae6fd !important;
+      border-left:1mm solid #0e7490 !important;
+      padding:2.3mm 2.8mm !important;border-radius:1.6mm !important;
+      break-inside:avoid;page-break-inside:avoid;
     }
-    #cap2027 .cap-item h3{
-      font-size:7.2pt !important;
-      color:#0f172a !important;
-      margin-bottom:.15mm !important;
-    }
-    #cap2027 .cap-item p{
-      font-size:6.45pt !important;
-      line-height:1.16 !important;
-      color:#475569 !important;
+    .project-card h3{color:#0c4a6e !important;font-size:8.8pt !important;margin-bottom:.35mm !important}
+    .project-card p{color:#1e293b !important;font-size:8.1pt !important;line-height:1.3 !important}
+
+    /* Loisirs */
+    .qualities{gap:2mm !important;justify-content:flex-start !important;flex-wrap:wrap !important}
+    .quality{
+      background:linear-gradient(135deg,#f0f9ff,#e0f2fe) !important;
+      border:.25mm solid #38bdf8 !important;color:#082f49 !important;font-weight:700;
+      font-size:8.2pt !important;padding:1.1mm 2.8mm !important;border-radius:1.6mm !important;
+      break-inside:avoid;page-break-inside:avoid;
     }
   }
 </style>
@@ -1616,6 +1062,7 @@
     <li><a href="#stages">Stages</a></li>
     <li><a href="#competences">Compétences</a></li>
     <li><a href="#exp">Expérience</a></li>
+    <li><a href="#cap2027">Cap 2027</a></li>
     <li><a href="#contact">Contact</a></li>
     <li>
       <div class="a11y-bar" role="group" aria-label="Options de confort de lecture">
@@ -1643,17 +1090,10 @@
           </feMerge>
         </filter>
       </defs>
-
-      <!-- Sphère principale -->
       <circle cx="70" cy="70" r="68" fill="url(#sphereGrad)" stroke="rgba(255,255,255,0.28)" stroke-width="2"/>
-      <!-- Anneau rotatif discret -->
       <circle class="orbit-ring" cx="70" cy="70" r="59" fill="none" stroke="rgba(165,243,252,0.45)" stroke-width="1.5" stroke-dasharray="8 6"/>
-
-      <!-- Croix infirmière parfaitement centrée sur (70, 70) -->
       <rect x="57" y="34" width="26" height="72" rx="7" fill="#ffffff"/>
       <rect x="34" y="57" width="72" height="26" rx="7" fill="#ffffff"/>
-
-      <!-- Tracé ECG centré dans la croix -->
       <path d="M 22 70 L 47 70 L 54 55 L 63 86 L 72 52 L 80 77 L 86 70 L 118 70"
             fill="none" stroke="#0f172a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
       <path class="ecg-trace" d="M 22 70 L 47 70 L 54 55 L 63 86 L 72 52 L 80 77 L 86 70 L 118 70"
@@ -1665,7 +1105,7 @@
     <h1>Titouan Rigal</h1>
     <p class="tagline">Étudiant infirmier · 3<sup>e</sup> année (S5·S6) • IFSI Agen-Nérac • Promotion 2024–2027</p>
     <p class="hero-summary">
-      En <strong>3<sup>e</sup> année d'études infirmières</strong> (2 100 h de stages cliniques sur le parcours DE), je prépare mon <strong>semestre 6</strong> et recherche un poste d'<strong>IDE dès l'obtention du diplôme en 2027</strong>. Forte appétence pour le <strong>suivi des pathologies chroniques (ETP)</strong>, la <strong>relation d'aide</strong> et l'<strong>accompagnement global des patients</strong>, avec une rigueur méthodologique et une aisance numérique issue de mon bac <strong>Maths &amp; NSI</strong>.
+      En <strong>3<sup>e</sup> année d'études infirmières</strong>, je consolide mon autonomie clinique en vue d'une <strong>prise de poste IDE en juillet 2027</strong> (ouvert au <strong>CAE</strong> et aux entretiens anticipés). Mon parcours articule soins techniques, <strong>suivi des pathologies chroniques (ETP)</strong> et <strong>relation d'aide</strong>, avec la rigueur et l'aisance numérique issues de mon bac <strong>Maths &amp; NSI</strong>.
     </p>
     <div class="badges">
       <span class="badge"><span class="screen-emoji" aria-hidden="true">📍 </span>47480 Bajamont</span>
@@ -1694,16 +1134,19 @@
   <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">🎓 </span>Formation &amp; Attestations</h2>
   <div class="timeline">
     <div class="tl-item reveal">
-      <div class="date">2024 – 2027</div>
+      <span class="dot-marker" aria-hidden="true"></span>
+      <div class="date">2024 – Juillet 2027</div>
       <h3>Diplôme d'État Infirmier (3<sup>e</sup> année en cours)</h3>
       <div class="place">IFSI Nouvelle-Aquitaine · site Agen-Nérac • Équivalence Aide-Soignant validée (1<sup>re</sup> année)</div>
     </div>
     <div class="tl-item reveal">
+      <span class="dot-marker" aria-hidden="true"></span>
       <div class="date">Cursus IFSI</div>
       <h3>AFGSU Niveau 2 (Attestation de Formation aux Gestes et Soins d'Urgence)</h3>
       <div class="place">Prise en charge des urgences vitales et potentielles en milieu de soins</div>
     </div>
     <div class="tl-item reveal">
+      <span class="dot-marker" aria-hidden="true"></span>
       <div class="date">2024</div>
       <h3>Bac Général · Mathématiques &amp; NSI (Numérique et Sciences Informatiques)</h3>
       <div class="place">Lycée Jean-Baptiste de Baudre, Agen • Rigueur de calcul, traçabilité &amp; outils numériques</div>
@@ -1714,16 +1157,8 @@
 <section id="stages">
   <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">🏥 </span>Stages Cliniques <span class="section-sub" style="font-size:.9rem;font-weight:600;color:var(--muted)">(S1 à S6 • 8 stages)</span></h2>
 
-  <div class="kw-strip reveal" role="group" aria-label="Mettre en évidence par mot-clé clinique">
-    <span class="kw-label">Repères :</span>
-    <button class="kw-chip" type="button" data-kw="etp">ETP &amp; glycémie</button>
-    <button class="kw-chip" type="button" data-kw="pansements">Pansements &amp; injections</button>
-    <button class="kw-chip" type="button" data-kw="relation">Relation d'aide &amp; handicap</button>
-    <button class="kw-chip" type="button" data-kw="pluri">Travail pluridisciplinaire</button>
-    <button class="kw-chip" type="button" data-kw="postop">Pré/post-op &amp; surveillance</button>
-  </div>
 
-    <div class="stages-controls reveal visible" aria-label="Filtrer les stages par année et typologie">
+  <div class="stages-controls reveal visible" aria-label="Filtrer les stages par année et typologie">
     <div class="select-filters">
       <div class="select-field">
         <label for="yearFilterSelect">Année de stage</label>
@@ -1758,7 +1193,6 @@
     </div>
   </div>
 
-  <!-- Frise chronologique verticale : du plus récent au plus ancien -->
   <div class="stages-timeline" id="stagesTimeline">
     <div class="stages-rail"><div class="stages-progress" id="stagesProgress"></div></div>
 
@@ -1766,81 +1200,87 @@
       <span class="stage-dot" aria-hidden="true"></span>
       <div class="stage-card">
         <div class="stage-head">
-          <div class="stage-meta"><span class="stage-date">2027 · S6 · 5 sem. · À venir</span>
-            <span class="stage-tag">Pédiatrie</span></div>
+          <div class="stage-meta">
+            <span class="stage-date">2027 · S6 · 5 sem. · À venir</span>
+            <span class="stage-tag">Pédiatrie</span>
+          </div>
           <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
         </div>
-        <h3>Pédiatrie (Stage programmé)</h3>
+        <h3>Pédiatrie (Stage pré-professionnel S6)</h3>
         <div class="place-row"><div class="place">CH Agen-Nérac (CHAN)</div><button type="button" class="learn-more-btn" aria-expanded="false">En savoir plus</button></div>
-        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Service hospitalier pédiatrique du Centre Hospitalier d'Agen-Nérac (CHAN), accueillant des nourrissons, enfants et adolescents en hospitalisation. Objectifs ciblés : surveillance clinique pédiatrique, évaluation de la douleur et accompagnement des parents.</div>
+        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Service hospitalier pédiatrique du Centre Hospitalier d'Agen-Nérac (CHAN), accueillant nourrissons, enfants et adolescents en hospitalisation.</div>
         <div class="stage-details">
           <ul>
-            <li>Objectif : consolidation des soins pédiatriques et de la surveillance clinique</li>
-            <li>Objectif : adaptation de la communication et de la gestion de la douleur à l'enfant</li>
-            <li>Objectif : accueil et soutien de l'enfant et de sa famille en équipe soignante</li>
+            <li>Surveillance clinique pédiatrique et consolidation de l'autonomie sur un secteur</li>
+            <li>Évaluation et prise en charge de la douleur adaptées à l'âge de l'enfant</li>
+            <li>Communication triangulaire avec l'enfant et ses parents en équipe soignante</li>
           </ul>
-          <span class="stage-takeaway">Stage à venir (S6) : soins pédiatriques, douleur &amp; accompagnement familial</span>
+          <span class="stage-takeaway">Axes S6 : soins pédiatriques, douleur &amp; accompagnement familial</span>
         </div>
       </div>
     </article>
 
-    <article class="stage-entry side-left reveal" data-year="2026" data-type="liberal" data-kw="pansements etp pluri">
+    <article class="stage-entry side-right reveal" data-year="2026" data-type="liberal" data-kw="pansements etp pluri">
       <span class="stage-dot" aria-hidden="true"></span>
       <div class="stage-card">
         <div class="stage-head">
-          <div class="stage-meta"><span class="stage-date">2026 · S5 · 10 sem.</span>
-            <span class="stage-tag">Libéral</span></div>
+          <div class="stage-meta">
+            <span class="stage-date">2026 · S5 · 10 sem.</span>
+            <span class="stage-tag">Libéral</span>
+          </div>
           <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
         </div>
         <h3>Cabinet infirmier libéral</h3>
         <div class="place-row"><div class="place">Montaigu-de-Quercy (82)</div><button type="button" class="learn-more-btn" aria-expanded="false">En savoir plus</button></div>
-        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Cabinet infirmier libéral de proximité à Montaigu-de-Quercy (82), au cœur d'un bassin de vie rural. La prise en charge s'inscrit dans un suivi au long cours des patients, avec une forte dimension de prévention, d'éducation thérapeutique, d'autonomie et de lien avec les médecins traitants.</div>
+        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Cabinet infirmier libéral de proximité en bassin rural : suivi au long cours au cabinet et à domicile, prévention, éducation thérapeutique et lien avec les médecins traitants.</div>
         <div class="stage-details">
           <ul>
-            <li>Soins en cabinet : consultations de soins, pansements simples et complexes, injections</li>
+            <li>Soins au cabinet et à domicile : pansements simples et complexes, injections</li>
             <li>Organisation de tournée, autonomie progressive et relation éducative au domicile</li>
-            <li>Éducation thérapeutique et prévention auprès de patients chroniques</li>
-            <li>Coordination avec les médecins traitants et les acteurs du soin de ville</li>
+            <li>Éducation thérapeutique, prévention et coordination avec les acteurs du soin de ville</li>
           </ul>
           <span class="stage-takeaway">Acquis clés : autonomie, pansements, injections &amp; coordination</span>
         </div>
       </div>
     </article>
 
-    <article class="stage-entry side-right reveal" data-year="2026" data-type="medecine" data-kw="etp pluri">
+    <article class="stage-entry side-left reveal" data-year="2026" data-type="medecine" data-kw="etp pluri">
       <span class="stage-dot" aria-hidden="true"></span>
       <div class="stage-card">
         <div class="stage-head">
-          <div class="stage-meta"><span class="stage-date">2026 · S4 · 10 sem.</span>
-            <span class="stage-tag">Médecine</span></div>
+          <div class="stage-meta">
+            <span class="stage-date">2026 · S4 · 10 sem.</span>
+            <span class="stage-tag">Médecine</span>
+          </div>
           <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
         </div>
         <h3>Endocrinologie</h3>
         <div class="place-row"><div class="place">CH Agen-Nérac (CHAN)</div><button type="button" class="learn-more-btn" aria-expanded="false">En savoir plus</button></div>
-        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Service de médecine spécialisée en endocrinologie et maladies métaboliques au CH Agen-Nérac (CHAN), accueillant des patients atteints de diabète, de troubles thyroïdiens ou d'obésité. La prise en charge associe surveillance clinique rigoureuse, prévention des hypoglycémies et éducation thérapeutique du patient (ETP).</div>
+        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Service de médecine spécialisée en endocrinologie et maladies métaboliques (diabète, thyroïde, obésité), mêlant surveillance clinique et éducation thérapeutique du patient (ETP).</div>
         <div class="stage-details">
           <ul>
             <li>Suivi de patients diabétiques, obèses et thyroïdiens avec adaptation de surveillance</li>
-            <li>Participation à l'éducation thérapeutique du patient (ETP) et utilisation de stylos / pompes à insuline</li>
-            <li>Prévention et prise en charge des hypoglycémies, bilans glycémiques et constantes</li>
-            <li>Coordination avec médecins, diététiciens et équipe soignante</li>
+            <li>Éducation thérapeutique du patient (ETP) et manipulation de stylos / pompes à insuline</li>
+            <li>Prévention des hypoglycémies, bilans glycémiques et coordination pluri-professionnelle</li>
           </ul>
           <span class="stage-takeaway">Acquis clés : suivi glycémique, hypoglycémies &amp; ETP</span>
         </div>
       </div>
     </article>
 
-    <article class="stage-entry side-left reveal" data-year="2025" data-type="psychiatrie" data-kw="relation pluri">
+    <article class="stage-entry side-right reveal" data-year="2025" data-type="psychiatrie" data-kw="relation pluri">
       <span class="stage-dot" aria-hidden="true"></span>
       <div class="stage-card">
         <div class="stage-head">
-          <div class="stage-meta"><span class="stage-date">2025 · S3 · 5 sem.</span>
-            <span class="stage-tag">Psychiatrie</span></div>
+          <div class="stage-meta">
+            <span class="stage-date">2025 · S3 · 5 sem.</span>
+            <span class="stage-tag">Psychiatrie</span>
+          </div>
           <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
         </div>
         <h3>Psychiatrie infanto-juvénile</h3>
         <div class="place-row"><div class="place">CADS de la Candélie, Agen</div><button type="button" class="learn-more-btn" aria-expanded="false">En savoir plus</button></div>
-        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Unité d'hospitalisation temps plein de psychiatrie infanto-juvénile rattachée au CADS de la Candélie à Agen. La prise en charge privilégie la relation thérapeutique, l'observation clinique, la sécurité et l'accompagnement de l'enfant et de sa famille en équipe pluri-professionnelle.</div>
+        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Unité d'hospitalisation temps plein de psychiatrie infanto-juvénile, centrée sur la relation thérapeutique, l'observation clinique et l'accompagnement de l'enfant et de sa famille.</div>
         <div class="stage-details">
           <ul>
             <li>Accompagnement d'enfants en unité d'hospitalisation temps plein</li>
@@ -1852,17 +1292,19 @@
       </div>
     </article>
 
-    <article class="stage-entry side-right reveal" data-year="2025" data-type="handicap" data-kw="relation">
+    <article class="stage-entry side-left reveal" data-year="2025" data-type="handicap" data-kw="relation">
       <span class="stage-dot" aria-hidden="true"></span>
       <div class="stage-card">
         <div class="stage-head">
-          <div class="stage-meta"><span class="stage-date">2025 · S3 · 5 sem.</span>
-            <span class="stage-tag">Handicap</span></div>
+          <div class="stage-meta">
+            <span class="stage-date">2025 · S3 · 5 sem.</span>
+            <span class="stage-tag">Handicap</span>
+          </div>
           <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
         </div>
         <h3>SESSAD · Foyer de la Couronne</h3>
         <div class="place-row"><div class="place">Boé (47)</div><button type="button" class="learn-more-btn" aria-expanded="false">En savoir plus</button></div>
-        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Établissement et service médico-social d'accompagnement du handicap à Boé (47), tourné vers l'inclusion et le soutien au quotidien. La prise en charge met l'accent sur l'autonomie, l'adaptation à l'environnement et le respect du rythme et du projet de chaque personne accompagnée.</div>
+        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Structure médico-sociale d'accompagnement du handicap tournée vers l'inclusion, l'autonomie et le respect du projet de vie.</div>
         <div class="stage-details">
           <ul>
             <li>Accompagnement de personnes en situation de handicap dans leur projet de vie</li>
@@ -1873,17 +1315,19 @@
       </div>
     </article>
 
-    <article class="stage-entry side-left reveal" data-year="2024" data-type="geriatrie" data-kw="relation pansements">
+    <article class="stage-entry side-right reveal" data-year="2024" data-type="geriatrie" data-kw="relation pansements">
       <span class="stage-dot" aria-hidden="true"></span>
       <div class="stage-card">
         <div class="stage-head">
-          <div class="stage-meta"><span class="stage-date">2024 · S2 · 5 sem.</span>
-            <span class="stage-tag">Gériatrie</span></div>
+          <div class="stage-meta">
+            <span class="stage-date">2024 · S2 · 5 sem.</span>
+            <span class="stage-tag">Gériatrie</span>
+          </div>
           <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
         </div>
         <h3>EHPAD</h3>
         <div class="place-row"><div class="place">Port-Sainte-Marie (47)</div><button type="button" class="learn-more-btn" aria-expanded="false">En savoir plus</button></div>
-        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Établissement d'Hébergement pour Personnes Âgées Dépendantes à Port-Sainte-Marie (47), lieu de vie collectif de personnes âgées en perte d'autonomie. La prise en charge repose sur les soins d'hygiène et de confort, la préservation de l'autonomie résiduelle et une relation d'aide attentive.</div>
+        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> EHPAD accueillant des personnes âgées en perte d'autonomie : soins d'hygiène et de confort, prévention des escarres et écoute attentive.</div>
         <div class="stage-details">
           <ul>
             <li>Soins de nursing, hygiène, confort et prévention des escarres</li>
@@ -1894,17 +1338,19 @@
       </div>
     </article>
 
-    <article class="stage-entry side-right reveal" data-year="2024" data-type="chirurgie" data-kw="postop pluri">
+    <article class="stage-entry side-left reveal" data-year="2024" data-type="chirurgie" data-kw="postop pluri">
       <span class="stage-dot" aria-hidden="true"></span>
       <div class="stage-card">
         <div class="stage-head">
-          <div class="stage-meta"><span class="stage-date">2024 · S2 · 5 sem.</span>
-            <span class="stage-tag">Chirurgie</span></div>
+          <div class="stage-meta">
+            <span class="stage-date">2024 · S2 · 5 sem.</span>
+            <span class="stage-tag">Chirurgie</span>
+          </div>
           <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
         </div>
         <h3>Chirurgie orthopédique</h3>
         <div class="place-row"><div class="place">CH Agen-Nérac (CHAN)</div><button type="button" class="learn-more-btn" aria-expanded="false">En savoir plus</button></div>
-        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Service de chirurgie orthopédique et traumatologique du CH Agen-Nérac (CHAN), accueillant des patients avant et après intervention chirurgicale ou traumatisme. La prise en charge s'articule autour de la préparation opératoire, de la surveillance post-opératoire, du contrôle de la douleur et de la reprise de la mobilité.</div>
+        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Service de chirurgie orthopédique et traumatologique du CH Agen-Nérac (CHAN) : préparation opératoire, surveillance post-opératoire, antalgie et reprise de mobilité.</div>
         <div class="stage-details">
           <ul>
             <li>Préparation pré-opératoire et surveillance post-opératoire (constantes, pansements, drains)</li>
@@ -1915,17 +1361,19 @@
       </div>
     </article>
 
-    <article class="stage-entry side-left reveal" data-year="2024" data-type="geriatrie" data-kw="relation">
+    <article class="stage-entry side-right reveal" data-year="2024" data-type="geriatrie" data-kw="relation">
       <span class="stage-dot" aria-hidden="true"></span>
       <div class="stage-card">
         <div class="stage-head">
-          <div class="stage-meta"><span class="stage-date">2024 · S1 · 5 sem.</span>
-            <span class="stage-tag">Gériatrie</span></div>
+          <div class="stage-meta">
+            <span class="stage-date">2024 · S1 · 5 sem.</span>
+            <span class="stage-tag">Gériatrie</span>
+          </div>
           <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
         </div>
         <h3>EHPAD · Les Remparts</h3>
         <div class="place-row"><div class="place">Agen (47)</div><button type="button" class="learn-more-btn" aria-expanded="false">En savoir plus</button></div>
-        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Établissement d'Hébergement pour Personnes Âgées Dépendantes à Agen (47), accompagnant des résidents vieillissants au quotidien. La prise en charge valorise le maintien des repères, l'aide aux actes de la vie quotidienne et l'écoute dans un cadre de vie durable.</div>
+        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> EHPAD à Agen (47), accompagnement quotidien des résidents dans le maintien des repères et les actes de la vie quotidienne.</div>
         <div class="stage-details">
           <ul>
             <li>Premier contact avec les soins en gériatrie et traçabilité des observations</li>
@@ -1947,7 +1395,7 @@
         <h3>Actes techniques &amp; surveillance</h3>
       </div>
       <ul>
-        <li>Gestion d'un secteur de 4 à 6 patients en autonomie encadrée (stage S4–S5)</li>
+        <li>Gestion d'un secteur de 4 à 6 patients en autonomie encadrée (stages S4–S5)</li>
         <li>Pansements simples et complexes, injections (SC / IM / IV), pose de VVP et bilans sanguins</li>
         <li>Surveillance glycémique, stylos / pompes à insuline, ECG et protocoles d'antalgie</li>
         <li>Soins de nursing, prévention d'escarres et surveillance pré/post-opératoire</li>
@@ -1961,18 +1409,18 @@
       <ul>
         <li>Éducation thérapeutique du patient (diabète, traitements au long cours, prévention)</li>
         <li>Relation d'aide et écoute active en psychiatrie infanto-juvénile, handicap et gériatrie</li>
-        <li>Accompagnement des familles et des aidants (pédiatrie, libéral, EHPAD)</li>
+        <li>Accompagnement des familles et des proches aidants (oncologie ambulatoire, pédiatrie, libéral)</li>
       </ul>
     </div>
     <div class="skill-card reveal" data-kw="pluri postop">
       <div class="skill-card-head">
         <span class="skill-icon" aria-hidden="true">💻</span>
-        <h3>Dossiers patients informatisés (DPI) &amp; coordination</h3>
+        <h3>DPI, transmissions &amp; sécurité</h3>
       </div>
       <ul>
-        <li>Pratique des DPI hospitaliers (DxCare / Easily) et outils de suivi infirmier en stage</li>
+        <li>Pratique des dossiers patients informatisés (DxCare / Easily) et outils de suivi infirmier</li>
         <li>Transmissions ciblées (DAR / SBAR) orales et écrites à l'équipe pluridisciplinaire</li>
-        <li>Application des protocoles d'hygiène, vigilances et calculs de doses (ex-Bac Maths &amp; NSI)</li>
+        <li>Application des protocoles d'hygiène, vigilances et calculs de doses (Bac Maths &amp; NSI)</li>
       </ul>
     </div>
     <div class="skill-card reveal" data-kw="relation pluri">
@@ -1982,7 +1430,7 @@
       </div>
       <ul>
         <li>Ponctualité, rigueur d'exécution et sens des responsabilités</li>
-        <li>Empathie, adaptabilité et esprit d'équipe</li>
+        <li>Empathie, adaptabilité et esprit d'équipe pluridisciplinaire</li>
         <li>Anglais niveau B2 (lecture de protocoles et échanges professionnels)</li>
       </ul>
     </div>
@@ -1990,17 +1438,49 @@
 </section>
 
 <section id="exp">
-  <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">💼 </span>Expérience &amp; Certifications</h2>
+  <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">💼 </span>Expérience Professionnelle</h2>
   <div class="timeline">
     <div class="tl-item reveal">
+      <span class="dot-marker" aria-hidden="true"></span>
       <div class="date">Juil. / Août 2023 &amp; 2024</div>
       <h3>Contrats étudiants — Manutentionnaire</h3>
-      <div class="place">Magasin Etam · Boé (47) • Rigueur logistique, gestion des flux de stock et travail d'équipe en rythme soutenu</div>
+      <div class="place">Magasin Etam · Boé (47) • Rigueur logistique, gestion des flux de stock, tenue du rythme et travail d'équipe</div>
     </div>
-    <div class="tl-item reveal">
-      <div class="date">Attestations &amp; Outils</div>
-      <h3>AFGSU Niveau 2 · Équivalence Aide-Soignant · DPI &amp; Suite Numérique</h3>
-      <div class="place">Maîtrise des dossiers patients informatisés (DxCare / Easily), tableurs et outils numériques (Bac NSI)</div>
+  </div>
+</section>
+
+<section id="cap2027">
+  <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">🎯 </span>Cap 2027 · Mémoire (TFE) &amp; Projet Professionnel</h2>
+  <div class="cap-box reveal">
+    <p style="font-size:.94rem;color:#e2e8f0">Repères d'avancement de ma 3<sup>e</sup> année à l'IFSI Agen-Nérac et perspectives d'intégration en tant qu'IDE :</p>
+    <div class="cap-grid">
+      <div class="cap-item">
+        <span class="cap-status">En cours · S6</span>
+        <h3>Stage pré-professionnel</h3>
+        <p>Consolidation de l'autonomie clinique, de la priorisation des soins et de la posture soignante en pédiatrie.</p>
+      </div>
+      <div class="cap-item">
+        <span class="cap-status">En cours · Mémoire (TFE)</span>
+        <h3>Relation de confiance en oncologie ambulatoire</h3>
+        <p><strong>Question de départ :</strong> « En quoi le soin relationnel et la communication infirmière avec un patient atteint d'un cancer et de son proche aidant favorisent-ils l'instauration d'une relation de confiance en service de médecine ambulatoire ? »</p>
+        <p class="tfe-meta">Travail de groupe · dir. Mme Sandrine Fadda.</p>
+      </div>
+      <div class="cap-item">
+        <span class="cap-status done">Objectif Juillet 2027</span>
+        <h3>Diplôme d'État Infirmier (IDE)</h3>
+        <p>Disponible dès juillet 2027 pour une prise de poste IDE (ouvert au CAE et aux entretiens anticipés).</p>
+      </div>
+    </div>
+
+    <div class="project-box">
+      <div class="project-card">
+        <h3>Secteurs privilégiés</h3>
+        <p>Médecine &amp; suivi des pathologies chroniques (ETP), chirurgie, hôpital de jour / ambulatoire, HAD, structures médico-sociales ou exercice libéral après expérience hospitalière.</p>
+      </div>
+      <div class="project-card">
+        <h3>Mobilité &amp; Disponibilité</h3>
+        <p>Basé à Bajamont (47) avec <strong>permis B et véhicule personnel</strong>. Mobile sur le Lot-et-Garonne (47), le Tarn-et-Garonne (82) et la Nouvelle-Aquitaine.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -2018,41 +1498,15 @@
 
 <button id="toTop" aria-label="Retour en haut" title="Retour en haut">↑</button>
 
-
-<section id="cap2027">
-  <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">🎯 </span>Cap 2027 · Fin de Cursus &amp; Prise de Poste</h2>
-  <div class="cap-box reveal">
-    <p style="font-size:.94rem;color:#e2e8f0">Repères d'avancement de ma 3<sup>e</sup> année à l'IFSI Agen-Nérac pour suivre ma disponibilité vers le diplôme d'État :</p>
-    <div class="cap-grid">
-      <div class="cap-item">
-        <span class="cap-status">En cours · S6</span>
-        <h3>Stage pré-professionnel</h3>
-        <p>Consolidation de l'autonomie clinique, de l'organisation et de la posture soignante en 3<sup>e</sup> année.</p>
-      </div>
-      <div class="cap-item">
-        <span class="cap-status">En préparation</span>
-        <h3>Travail de Fin d'Études (TFE)</h3>
-        <p>Démarche d'analyse réflexive et de recherche professionnelle en soins infirmiers.</p>
-      </div>
-      <div class="cap-item">
-        <span class="cap-status done">Objectif Juillet 2027</span>
-        <h3>Diplôme d'État Infirmier (IDE)</h3>
-        <p>Disponible pour un poste d'IDE en établissement de santé, structure médico-sociale ou libéral.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <footer>
-  <p>Titouan Rigal · Étudiant infirmier ·
+  <p>Titouan Rigal · Étudiant infirmier (IFSI Agen-Nérac) ·
     <a href="tel:+33783448270">07 83 44 82 70</a> ·
     <a href="mailto:rigal.titouan@gmail.com">rigal.titouan@gmail.com</a>
   </p>
 </footer>
 
 <script>
-
-  // ===== Confort de lecture : Taille du texte (A+) & Contraste =====
+  // ===== Confort de lecture : Taille du texte (A+) & Thème Clair/Foncé =====
   const fontSizeToggle = document.getElementById('fontSizeToggle');
   const themeToggle = document.getElementById('themeToggle');
 
@@ -2195,6 +1649,9 @@
     resetStageFiltersBtn.addEventListener('click', resetAllStageFilters);
   }
 
+  let filterTransitionTimer = null;
+  let isInitialFilterRender = true;
+
   function applyStageFilters() {
     const activeYear = yearSelect ? yearSelect.value : 'all';
     const activeType = typeSelect ? typeSelect.value : 'all';
@@ -2202,17 +1659,25 @@
     if (yearSelect) yearSelect.classList.toggle('is-filtered', activeYear !== 'all');
     if (typeSelect) typeSelect.classList.toggle('is-filtered', activeType !== 'all');
 
-    let visibleCount = 0;
+    if (filterTransitionTimer) {
+      clearTimeout(filterTransitionTimer);
+      filterTransitionTimer = null;
+    }
+
+    const matchedEntries = [];
+    const unmatchedEntries = [];
+
     stageEntries.forEach(entry => {
       const matchYear = activeYear === 'all' || entry.dataset.year === activeYear;
       const matchType = activeType === 'all' || entry.dataset.type === activeType;
-      const match = matchYear && matchType;
-      entry.classList.toggle('is-hidden', !match);
-      if (match) {
-        entry.classList.add('visible');
-        visibleCount++;
+      if (matchYear && matchType) {
+        matchedEntries.push(entry);
+      } else {
+        unmatchedEntries.push(entry);
       }
     });
+
+    const visibleCount = matchedEntries.length;
 
     if (stagesCounter) {
       stagesCounter.textContent = visibleCount === 1 ? '1 stage affiché' : `${visibleCount} stages affichés`;
@@ -2221,29 +1686,67 @@
       resetStageFiltersBtn.disabled = (activeYear === 'all' && activeType === 'all');
     }
 
-    let emptyBox = document.getElementById('stagesEmptyMsg');
-    if (visibleCount === 0) {
-      if (!emptyBox) {
-        emptyBox = document.createElement('div');
-        emptyBox.id = 'stagesEmptyMsg';
-        emptyBox.style.cssText = 'text-align:center;color:var(--muted);padding:1.8rem 1.2rem;background:var(--card);border-radius:var(--radius);border:1px dashed rgba(34,211,238,.28);display:flex;flex-direction:column;align-items:center;gap:.8rem;';
-        const msgSpan = document.createElement('span');
-        msgSpan.textContent = "Aucun stage ne correspond à cette combinaison d'année et de typologie.";
-        const quickReset = document.createElement('button');
-        quickReset.type = 'button';
-        quickReset.className = 'filter-btn';
-        quickReset.textContent = 'Voir tous les stages';
-        quickReset.addEventListener('click', resetAllStageFilters);
-        emptyBox.append(msgSpan, quickReset);
-        stagesTimeline.appendChild(emptyBox);
-      }
-      emptyBox.style.display = 'flex';
-    } else if (emptyBox) {
-      emptyBox.style.display = 'none';
-    }
+    const finalizeVisibility = () => {
+      unmatchedEntries.forEach(entry => {
+        entry.classList.remove('is-entering', 'is-leaving');
+        entry.classList.add('is-hidden');
+      });
 
-    updateTimelineSides();
-    syncToggleAllLabel();
+      matchedEntries.forEach((entry, idx) => {
+        entry.classList.remove('is-hidden', 'is-leaving', 'is-entering');
+        entry.classList.add('visible');
+        if (!isInitialFilterRender) {
+          void entry.offsetWidth;
+          entry.style.animationDelay = `${Math.min(idx * 55, 280)}ms`;
+          entry.classList.add('is-entering');
+        }
+      });
+
+      let emptyBox = document.getElementById('stagesEmptyMsg');
+      if (visibleCount === 0) {
+        if (!emptyBox) {
+          emptyBox = document.createElement('div');
+          emptyBox.id = 'stagesEmptyMsg';
+          emptyBox.style.cssText = 'text-align:center;color:var(--muted);padding:1.8rem 1.2rem;background:var(--card);border-radius:var(--radius);border:1px dashed rgba(34,211,238,.28);display:flex;flex-direction:column;align-items:center;gap:.8rem;animation:stageEnter .32s ease both;';
+          const msgSpan = document.createElement('span');
+          msgSpan.textContent = "Aucun stage ne correspond à cette combinaison d'année et de typologie.";
+          const quickReset = document.createElement('button');
+          quickReset.type = 'button';
+          quickReset.className = 'filter-btn';
+          quickReset.textContent = 'Voir tous les stages';
+          quickReset.addEventListener('click', resetAllStageFilters);
+          emptyBox.append(msgSpan, quickReset);
+          stagesTimeline.appendChild(emptyBox);
+        }
+        emptyBox.style.display = 'flex';
+      } else if (emptyBox) {
+        emptyBox.style.display = 'none';
+      }
+
+      updateTimelineSides();
+      syncToggleAllLabel();
+
+      if (stagesTimeline) stagesTimeline.classList.add('is-filtering');
+      filterTransitionTimer = setTimeout(() => {
+        matchedEntries.forEach(entry => {
+          entry.classList.remove('is-entering');
+          entry.style.animationDelay = '';
+        });
+        if (stagesTimeline) stagesTimeline.classList.remove('is-filtering');
+        isInitialFilterRender = false;
+      }, 480);
+    };
+
+    const currentlyVisibleUnmatched = unmatchedEntries.filter(e => !e.classList.contains('is-hidden'));
+    if (!isInitialFilterRender && currentlyVisibleUnmatched.length > 0) {
+      currentlyVisibleUnmatched.forEach(entry => {
+        entry.classList.remove('is-entering');
+        entry.classList.add('is-leaving');
+      });
+      filterTransitionTimer = setTimeout(finalizeVisibility, 180);
+    } else {
+      finalizeVisibility();
+    }
   }
 
   if (yearSelect) {
@@ -2295,7 +1798,11 @@
 
   const printPdfBtn = document.getElementById('printPdfBtn');
   if (printPdfBtn) {
-    printPdfBtn.addEventListener('click', () => window.print());
+    printPdfBtn.addEventListener('click', () => {
+      document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+      document.querySelectorAll('.stage-card.collapsed').forEach(c => c.classList.remove('collapsed'));
+      window.print();
+    });
   }
 
   const stageFocusObs = new IntersectionObserver(entries => {
@@ -2324,13 +1831,20 @@
     });
   }
 
-  // ===== Déclenchement des animations loisirs au clic/tap =====
+  // ===== Déclenchement des animations loisirs au clic/tap & clavier =====
   document.querySelectorAll('.quality').forEach(q => {
-    q.addEventListener('click', () => {
+    const trigger = () => {
       q.classList.remove('active-anim');
       void q.offsetWidth;
       q.classList.add('active-anim');
       setTimeout(() => q.classList.remove('active-anim'), 1800);
+    };
+    q.addEventListener('click', trigger);
+    q.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        trigger();
+      }
     });
   });
 
@@ -2393,7 +1907,7 @@
     })();
   }
 
-  // ===== Bouton Contact : ramène précisément au niveau du téléphone et de l'e-mail =====
+  // ===== Bouton Contact =====
   document.querySelectorAll('a[href="#contact"]').forEach(link => {
     link.addEventListener('click', e => {
       const target = document.getElementById('contact');
@@ -2440,41 +1954,9 @@
     });
   });
 
-  // ===== Mise en évidence par mot-clé clinique =====
-  const kwChips = [...document.querySelectorAll('.kw-chip')];
-  const kwTargets = [...document.querySelectorAll('.stage-entry, .skill-card')];
-  let activeKw = null;
 
-  kwChips.forEach(chip => {
-    chip.addEventListener('click', () => {
-      const kw = chip.dataset.kw;
-      activeKw = (activeKw === kw) ? null : kw;
-      kwChips.forEach(c => c.classList.toggle('active', c.dataset.kw === activeKw));
 
-      kwTargets.forEach(el => {
-        el.classList.remove('kw-match', 'kw-dim');
-        if (!activeKw) return;
-        const list = (el.dataset.kw || '').split(/\s+/);
-        if (list.includes(activeKw)) {
-          el.classList.add('kw-match');
-          if (el.classList.contains('stage-entry')) {
-            el.classList.remove('is-hidden');
-            el.classList.add('visible');
-            const card = el.querySelector('.stage-card');
-            if (card && card.classList.contains('collapsed')) {
-              card.classList.remove('collapsed');
-              const b = card.querySelector('.stage-toggle-btn'); if (b) b.setAttribute('aria-expanded', 'true');
-            }
-          }
-        } else {
-          el.classList.add('kw-dim');
-        }
-      });
-      updateTimelineSides();
-    });
-  });
-
-  // ===== Bouton "En savoir plus" : affiche un paragraphe sur le lieu et la prise en charge =====
+  // ===== Bouton "En savoir plus" =====
   document.querySelectorAll('.stage-card .learn-more-btn').forEach(btn => {
     btn.addEventListener('click', e => {
       e.preventDefault();
@@ -2498,7 +1980,6 @@
       }
     });
   });
-
 </script>
 </body>
 </html>
