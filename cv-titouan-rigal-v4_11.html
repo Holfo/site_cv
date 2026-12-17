@@ -1,0 +1,1985 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Titouan Rigal · Étudiant Infirmier (IFSI Agen-Nérac)</title>
+<meta name="description" content="CV dynamique de Titouan Rigal, étudiant infirmier en 3e année à l'IFSI Agen-Nérac.">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Titouan Rigal · CV Infirmier">
+<meta property="og:title" content="Titouan Rigal · Étudiant Infirmier (IFSI Agen-Nérac)">
+<meta property="og:description" content="Étudiant infirmier en 3e année à l'IFSI Agen-Nérac (promotion 2024–2027). Parcours clinique en pédiatrie, libéral, endocrinologie, psychiatrie, handicap, gériatrie et chirurgie.">
+<meta property="profile:first_name" content="Titouan">
+<meta property="profile:last_name" content="Rigal">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Titouan Rigal · Étudiant Infirmier (IFSI Agen-Nérac)">
+<meta name="twitter:description" content="CV et parcours de stages cliniques de Titouan Rigal, étudiant infirmier à l'IFSI Agen-Nérac.">
+<style>
+  :root{
+    --primary:#0e7490;
+    --primary-dark:#155e75;
+    --accent:#22d3ee;
+    --bg:#0f172a;
+    --card:#1e293b;
+    --card-hover:#24334a;
+    --text:#f1f5f9;
+    --muted:#cbd5e1;
+    --radius:16px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+
+  /* ================= NAVIGATION ================= */
+  nav{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    background:rgba(15,23,42,.85);
+    backdrop-filter:blur(12px);
+    display:flex;justify-content:space-between;align-items:center;
+    padding:.8rem 5%;
+    border-bottom:1px solid rgba(255,255,255,.06);
+  }
+  nav .logo{font-weight:700;color:var(--accent);font-size:1.1rem;text-decoration:none;letter-spacing:.3px}
+  nav ul{display:flex;gap:1.35rem;list-style:none;align-items:center}
+  nav a{color:var(--text);text-decoration:none;font-size:.93rem;transition:color .2s;position:relative}
+  nav a:hover, nav a.active{color:var(--accent)}
+  nav ul a.active{font-weight:700}
+  nav ul a.active::after{
+    content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;
+    background:var(--accent);border-radius:999px;
+  }
+  .burger{display:none;background:none;border:none;color:var(--text);font-size:1.5rem;cursor:pointer}
+
+  /* ================= HERO & SPHÈRE LOGO INFIRMIER ================= */
+  header{
+    position:relative;overflow:hidden;
+    min-height:100vh;
+    display:flex;flex-direction:column;justify-content:center;align-items:center;
+    text-align:center;padding:6rem 1.5rem 3rem;
+    background:
+      radial-gradient(ellipse at 20% 20%, rgba(14,116,144,.35), transparent 50%),
+      radial-gradient(ellipse at 80% 80%, rgba(34,211,238,.12), transparent 50%);
+  }
+  header > *:not(canvas){position:relative;z-index:1}
+  #particles{position:absolute;inset:0;z-index:0;pointer-events:none}
+
+  .avatar{
+    width:148px;height:148px;border-radius:50%;
+    position:relative;
+    display:flex;align-items:center;justify-content:center;
+    margin-bottom:1.5rem;
+    cursor:pointer;
+    box-shadow:0 0 42px rgba(34,211,238,.35), inset 0 0 24px rgba(34,211,238,.25);
+    animation:float 4s ease-in-out infinite;
+    transition:transform .3s ease, box-shadow .3s ease;
+    border:none;background:transparent;padding:0;
+  }
+  .avatar:hover{
+    box-shadow:0 0 58px rgba(34,211,238,.6), inset 0 0 28px rgba(34,211,238,.35);
+  }
+  .avatar.pulse-click::after{
+    content:"";position:absolute;inset:-6px;border-radius:50%;
+    border:2px solid var(--accent);
+    animation:sonar .75s ease-out forwards;
+    pointer-events:none;
+  }
+  @keyframes sonar{
+    0%{transform:scale(.95);opacity:.9}
+    100%{transform:scale(1.45);opacity:0}
+  }
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  .avatar svg{width:100%;height:100%;display:block;border-radius:50%}
+
+  .orbit-ring{
+    transform-origin:70px 70px;
+    animation:spin-slow 22s linear infinite;
+  }
+  .avatar:hover .orbit-ring{animation-duration:8s}
+  @keyframes spin-slow{to{transform:rotate(360deg)}}
+
+  .ecg-trace{
+    stroke-dasharray:150;
+    stroke-dashoffset:150;
+    animation:ecg-beat 2.6s ease-in-out infinite;
+  }
+  .avatar:hover .ecg-trace{animation-duration:1.3s}
+  @keyframes ecg-beat{
+    0%{stroke-dashoffset:150;opacity:.35}
+    45%{stroke-dashoffset:0;opacity:1}
+    75%{stroke-dashoffset:0;opacity:1}
+    100%{stroke-dashoffset:-150;opacity:.35}
+  }
+
+  header h1{
+    font-size:clamp(2rem,5vw,3.2rem);
+    background:linear-gradient(90deg,#fff,var(--accent),#fff);
+    background-size:200% auto;
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    animation:grad-shift 6s linear infinite;
+  }
+  @keyframes grad-shift{to{background-position:200% center}}
+  header .tagline{font-size:1.15rem;color:var(--muted);margin-top:.5rem}
+
+  .hero-summary{
+    max-width:720px;
+    margin:1.15rem auto 0;
+    padding:.95rem 1.3rem;
+    border-radius:14px;
+    background:rgba(30,41,59,.74);
+    border:1px solid rgba(34,211,238,.25);
+    color:#e2e8f0;
+    font-size:.96rem;
+    line-height:1.58;
+  }
+  .hero-summary strong{color:var(--accent)}
+
+  header .badges{margin-top:1.45rem;display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center}
+  .badge{
+    background:rgba(14,116,144,.25);border:1px solid rgba(34,211,238,.4);
+    padding:.4rem 1rem;border-radius:999px;font-size:.85rem;color:var(--accent);
+    transition:transform .2s, background .2s;
+  }
+  .badge:hover{transform:translateY(-2px);background:rgba(14,116,144,.4)}
+
+  .contact-links{margin-top:1.85rem;display:flex;gap:.9rem;flex-wrap:wrap;justify-content:center;align-items:center}
+  .contact-item{
+    display:inline-flex;align-items:center;gap:.35rem;
+    background:var(--card);border-radius:10px;
+    border:1px solid rgba(255,255,255,.08);
+    padding:.25rem .35rem .25rem .85rem;
+    transition:border-color .2s,box-shadow .2s,transform .2s;
+  }
+  .contact-item:hover{
+    border-color:var(--accent);
+    box-shadow:0 6px 20px rgba(34,211,238,.2);
+    transform:translateY(-2px);
+  }
+  .contact-item > a.contact-main{
+    background:none !important;border:none !important;box-shadow:none !important;
+    transform:none !important;padding:.35rem .45rem .35rem 0;
+    color:var(--text);text-decoration:none;font-size:.95rem;
+  }
+  .contact-item > a.contact-main:hover{color:var(--accent)}
+  .copy-btn{
+    background:rgba(34,211,238,.12);
+    color:var(--accent);
+    border:1px solid rgba(34,211,238,.32);
+    border-radius:8px;
+    padding:.32rem .62rem;
+    font-size:.76rem;font-weight:700;
+    cursor:pointer;
+    transition:all .18s ease;
+  }
+  .copy-btn:hover{background:rgba(34,211,238,.24);color:#fff}
+  .copy-btn.copied{
+    background:#10b981;border-color:#10b981;color:#06281e;
+  }
+  .pdf-btn{
+    display:inline-flex;align-items:center;gap:.4rem;
+    color:var(--text);text-decoration:none;background:var(--card);
+    padding:.62rem 1.18rem;border-radius:10px;
+    border:1px solid rgba(255,255,255,.08);
+    font-size:.95rem;font-family:inherit;cursor:pointer;
+    transition:transform .2s,border-color .2s,box-shadow .2s;
+  }
+  .pdf-btn:hover{
+    transform:translateY(-2px);border-color:var(--accent);
+    box-shadow:0 6px 20px rgba(34,211,238,.2);
+  }
+  .scroll-hint{margin-top:2.6rem;color:var(--muted);font-size:1.5rem;animation:bounce 2s infinite;text-decoration:none}
+  @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+
+  /* ================= SECTIONS ================= */
+  section, #contact{scroll-margin-top:88px}
+  section{max-width:1020px;margin:0 auto;padding:4.6rem 1.5rem}
+  .section-title{font-size:1.8rem;margin-bottom:1.9rem;display:flex;align-items:center;gap:.8rem}
+  .section-title::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--primary),transparent)}
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.visible{opacity:1;transform:none}
+
+  /* ================= TIMELINE SIMPLE (FORMATION & EXPÉRIENCE) ================= */
+  .timeline{position:relative;padding-left:2rem}
+  .timeline::before{content:"";position:absolute;left:7px;top:0;bottom:0;width:2px;background:var(--primary)}
+  .tl-item{
+    position:relative;margin-bottom:1.5rem;background:var(--card);
+    padding:1.25rem 1.5rem;border-radius:var(--radius);
+    border:1px solid rgba(255,255,255,.06);
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+    overflow:hidden;
+  }
+  .tl-item::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:0;
+    background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%), rgba(34,211,238,.12), transparent 70%);
+    transition:opacity .3s ease;
+  }
+  .tl-item:hover::before{opacity:1}
+  .tl-item:hover{
+    border-color:rgba(34,211,238,.35);
+    box-shadow:0 8px 30px rgba(14,116,144,.25);
+  }
+  .tl-item .dot-marker{
+    position:absolute;left:-2rem;top:1.6rem;width:16px;height:16px;
+    border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent);
+  }
+  .tl-item .date{color:var(--accent);font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:1px}
+  .tl-item h3{margin:.2rem 0;color:#fff}
+  .tl-item .place{color:var(--muted);font-size:.95rem;margin-bottom:.25rem}
+
+  /* ================= FRISE CHRONOLOGIQUE VERTICALE INTERACTIVE (STAGES) ================= */
+  .kw-strip{
+    display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;
+    margin-bottom:1.15rem;
+  }
+  .kw-label{
+    font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.7px;
+    color:var(--muted);margin-right:.2rem;
+  }
+  .kw-chip{
+    background:rgba(14,116,144,.22);
+    color:#bae6fd;
+    border:1px solid rgba(34,211,238,.28);
+    border-radius:999px;
+    padding:.28rem .72rem;
+    font-size:.78rem;font-weight:600;
+    cursor:pointer;transition:all .18s ease;
+  }
+  .kw-chip:hover{border-color:var(--accent);color:#fff;transform:translateY(-1px)}
+  .kw-chip.active{
+    background:var(--accent);color:#0f172a;border-color:var(--accent);font-weight:700;
+  }
+  .stage-entry.kw-dim .stage-card,
+  .skill-card.kw-dim{
+    opacity:.38;filter:saturate(.5);
+  }
+  .stage-entry.kw-match .stage-card,
+  .skill-card.kw-match{
+    border-color:var(--accent) !important;
+    box-shadow:0 0 24px rgba(34,211,238,.32);
+  }
+  .stage-takeaway{
+    display:inline-block;margin-top:.5rem;
+    font-size:.78rem;font-weight:600;color:#67e8f9;
+    background:rgba(14,116,144,.28);
+    border:1px solid rgba(34,211,238,.25);
+    border-radius:8px;padding:.2rem .62rem;
+  }
+
+  .stages-controls{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+    gap:1rem 1.25rem;
+    margin-bottom:1.85rem;
+    padding:1rem 1.25rem;
+    background:linear-gradient(135deg, rgba(30,41,59,.78), rgba(15,23,42,.86));
+    border:1px solid rgba(34,211,238,.24);
+    border-radius:var(--radius);
+    box-shadow:0 10px 28px rgba(2,6,23,.35), inset 0 1px 0 rgba(255,255,255,.06);
+    backdrop-filter:blur(12px);
+  }
+  .select-filters{
+    display:flex;flex-wrap:wrap;align-items:flex-end;gap:.9rem 1.15rem;
+    flex:1 1 auto;
+  }
+  .select-field{
+    display:flex;flex-direction:column;gap:.35rem;
+    min-width:195px;
+  }
+  .select-field label{
+    font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.85px;
+    color:#67e8f9;
+  }
+  .stage-select{
+    appearance:none;
+    -webkit-appearance:none;
+    background-color:rgba(15,23,42,.92);
+    background-image:
+      linear-gradient(180deg, rgba(14,116,144,.14), transparent),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='15' height='15' viewBox='0 0 24 24' fill='none' stroke='%2322d3ee' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat:no-repeat, no-repeat;
+    background-position:0 0, right .85rem center;
+    color:var(--text);
+    border:1px solid rgba(34,211,238,.28);
+    border-radius:12px;
+    padding:.58rem 2.4rem .58rem .9rem;
+    font-size:.88rem;font-weight:600;font-family:inherit;
+    cursor:pointer;
+    transition:border-color .22s ease, box-shadow .22s ease, background-color .22s ease;
+  }
+  .stage-select option{background:#0f172a;color:#f1f5f9;padding:.4rem}
+  .stage-select:hover{
+    border-color:var(--accent);background-color:#0b1324;
+    box-shadow:0 4px 16px rgba(34,211,238,.16);
+  }
+  .stage-select.is-filtered{
+    border-color:var(--accent);background-color:rgba(14,116,144,.22);
+    box-shadow:0 0 18px rgba(34,211,238,.25);
+  }
+
+  .stages-toolbar-meta{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+  .stages-counter{
+    font-size:.8rem;font-weight:700;color:var(--accent);
+    background:rgba(14,116,144,.28);border:1px solid rgba(34,211,238,.38);
+    padding:.34rem .78rem;border-radius:999px;
+  }
+  .reset-filters-btn{
+    background:rgba(15,23,42,.75);color:#e2e8f0;
+    border:1px solid rgba(255,255,255,.14);
+    padding:.34rem .78rem;border-radius:999px;font-size:.78rem;font-weight:600;
+    cursor:pointer;transition:all .2s ease;
+  }
+  .reset-filters-btn:hover:not(:disabled){
+    border-color:var(--accent);color:var(--accent);
+    background:rgba(14,116,144,.28);transform:translateY(-1px);
+  }
+  .reset-filters-btn:disabled{opacity:.38;cursor:default}
+  .toggle-all-btn{
+    background:rgba(14,116,144,.14);color:#bae6fd;
+    border:1px dashed rgba(34,211,238,.35);
+    padding:.34rem .78rem;border-radius:999px;
+    font-size:.78rem;font-weight:600;cursor:pointer;transition:all .2s ease;
+  }
+  .toggle-all-btn:hover{
+    border-style:solid;border-color:var(--accent);color:#fff;
+    background:rgba(14,116,144,.32);transform:translateY(-1px);
+  }
+  .filter-btn{
+    background:linear-gradient(135deg,var(--primary),var(--accent));
+    color:#0f172a;border:none;font-weight:700;
+    padding:.45rem .9rem;border-radius:10px;font-size:.82rem;cursor:pointer;
+    box-shadow:0 4px 16px rgba(34,211,238,.28);
+  }
+  @media (max-width:640px){
+    .select-field{flex:1 1 100%;min-width:0}
+    .stages-toolbar-meta{width:100%}
+  }
+
+  .stages-timeline{position:relative;padding:1rem 0 1.5rem}
+  .stages-rail{
+    position:absolute;left:50%;top:0;bottom:0;width:3px;
+    transform:translateX(-50%);
+    background:rgba(14,116,144,.3);
+    border-radius:999px;overflow:hidden;
+  }
+  .stages-progress{
+    width:100%;height:0%;
+    background:linear-gradient(180deg,var(--accent),var(--primary),var(--accent));
+    box-shadow:0 0 14px rgba(34,211,238,.7);
+    transition:height .15s linear;
+  }
+
+  @keyframes stageEnter{
+    0%{opacity:0;transform:translateY(16px) scale(.97)}
+    100%{opacity:1;transform:translateY(0) scale(1)}
+  }
+  .stage-entry{
+    position:relative;width:50%;
+    padding:0 2.5rem 2.2rem 0;
+    transition:opacity .38s cubic-bezier(.22,1,.36,1), transform .38s cubic-bezier(.22,1,.36,1);
+  }
+  .stage-entry.is-entering{
+    animation:stageEnter .42s cubic-bezier(.22,1,.36,1) both;
+  }
+  .stage-entry.is-leaving{
+    opacity:0;
+    transform:translateY(-10px) scale(.97);
+    pointer-events:none;
+  }
+  .stages-timeline.is-filtering .stages-progress{
+    box-shadow:0 0 22px rgba(34,211,238,.95);
+  }
+  .stage-entry.side-left{left:0;padding:0 2.6rem 2.2rem 0}
+  .stage-entry.side-right{left:50%;padding:0 0 2.2rem 2.6rem}
+  .stage-entry.is-hidden{display:none}
+
+  .stage-dot{
+    position:absolute;top:1.45rem;
+    width:18px;height:18px;border-radius:50%;
+    background:var(--bg);
+    border:3px solid var(--accent);
+    box-shadow:0 0 0 4px rgba(34,211,238,.15), 0 0 16px rgba(34,211,238,.6);
+    z-index:2;
+    transition:transform .25s ease, background .25s ease, box-shadow .25s ease;
+  }
+  .stage-entry.side-left .stage-dot{right:-9px}
+  .stage-entry.side-right .stage-dot{left:-9px}
+  .stage-entry:hover .stage-dot,
+  .stage-entry.in-focus .stage-dot{
+    background:var(--accent);transform:scale(1.25);
+    box-shadow:0 0 0 6px rgba(34,211,238,.22), 0 0 22px rgba(34,211,238,.9);
+  }
+
+  .stage-entry::after{
+    content:"";position:absolute;top:1.95rem;height:2px;width:1.7rem;
+    background:linear-gradient(90deg,rgba(34,211,238,.55),rgba(14,116,144,.2));
+  }
+  .stage-entry.side-left::after{right:9px}
+  .stage-entry.side-right::after{left:9px;background:linear-gradient(270deg,rgba(34,211,238,.55),rgba(14,116,144,.2))}
+
+  .stage-card{
+    position:relative;
+    background:var(--card);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:var(--radius);
+    padding:1.3rem 1.45rem;
+    overflow:hidden;
+    transition:transform .28s ease, border-color .28s ease, box-shadow .28s ease, background .28s ease;
+  }
+  .stage-card::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:0;
+    background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%), rgba(34,211,238,.14), transparent 70%);
+    transition:opacity .3s ease;
+  }
+  .stage-card:hover::before{opacity:1}
+  .stage-card:hover{
+    border-color:rgba(34,211,238,.45);
+    background:var(--card-hover);
+    box-shadow:0 12px 32px rgba(14,116,144,.28);
+  }
+
+  .stage-head{
+    display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+    margin-bottom:.45rem;
+  }
+  .stage-meta{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+  .stage-date{
+    color:var(--accent);font-size:.8rem;font-weight:700;
+    text-transform:uppercase;letter-spacing:.9px;
+    background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.3);
+    padding:.18rem .62rem;border-radius:999px;
+  }
+  .stage-tag{
+    font-size:.74rem;color:#cbd5e1;
+    background:rgba(255,255,255,.06);
+    padding:.18rem .58rem;border-radius:999px;
+  }
+  .stage-chevron{color:var(--accent);font-size:.95rem;transition:transform .3s ease;flex-shrink:0}
+  .stage-toggle-btn{
+    display:inline-flex;align-items:center;gap:.2rem;
+    background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.28);
+    color:var(--accent);border-radius:8px;padding:.2rem .5rem;
+    font-size:.75rem;font-weight:700;cursor:pointer;flex-shrink:0;
+    transition:background .2s ease, border-color .2s ease;
+  }
+  .stage-toggle-btn:hover{background:rgba(34,211,238,.22);border-color:var(--accent)}
+  .stage-card.collapsed .stage-chevron{transform:rotate(-90deg)}
+  .stage-expand-hint{font-size:.75rem;color:#bae6fd;font-weight:600;margin-right:.25rem}
+
+  .stage-card h3{color:#fff;font-size:1.08rem;margin:.2rem 0}
+  .stage-card .place{color:var(--muted);font-size:.92rem;margin-bottom:.35rem}
+
+  .place-row{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem;margin-bottom:.35rem}
+  .place-row .place{margin-bottom:0}
+  .learn-more-btn{
+    display:inline-flex;align-items:center;gap:.25rem;
+    background:rgba(14,116,144,.16);color:#67e8f9;
+    border:1px solid rgba(34,211,238,.32);
+    border-radius:999px;padding:.14rem .62rem;
+    font-size:.73rem;font-weight:700;cursor:pointer;
+    transition:all .18s ease;line-height:1.35;
+  }
+  .learn-more-btn:hover{background:rgba(34,211,238,.22);border-color:var(--accent);color:#fff;transform:translateY(-1px)}
+  .learn-more-btn[aria-expanded="true"]{background:var(--accent);border-color:var(--accent);color:#0f172a}
+  .stage-place-info{
+    margin:.45rem 0 .25rem;padding:.72rem .9rem;border-radius:10px;
+    background:rgba(15,23,42,.55);border-left:3px solid var(--accent);
+    border-top:1px solid rgba(255,255,255,.06);
+    border-right:1px solid rgba(255,255,255,.06);
+    border-bottom:1px solid rgba(255,255,255,.06);
+    color:#e2e8f0;font-size:.88rem;line-height:1.5;
+  }
+  .stage-place-info strong{color:var(--accent)}
+
+  .stage-details{
+    max-height:420px;opacity:1;overflow:hidden;
+    transition:max-height .38s ease, opacity .3s ease, margin-top .3s ease;
+    margin-top:.5rem;
+  }
+  .stage-card.collapsed .stage-details{max-height:0;opacity:0;margin-top:0}
+  .stage-details ul{list-style:none;padding-top:.55rem;border-top:1px dashed rgba(255,255,255,.1)}
+  .stage-details li{position:relative;padding-left:1.15rem;margin:.32rem 0;font-size:.93rem;color:#e2e8f0}
+  .stage-details li::before{content:"-";position:absolute;left:0;color:var(--accent);font-weight:700}
+
+  @media (max-width:780px){
+    .stages-rail{left:14px;transform:none}
+    .stage-entry,
+    .stage-entry.side-left,
+    .stage-entry.side-right{
+      width:100%;left:0;padding:0 0 1.6rem 2.6rem;
+    }
+    .stage-entry.side-left .stage-dot,
+    .stage-entry.side-right .stage-dot{left:6px;right:auto}
+    .stage-entry.side-left::after,
+    .stage-entry.side-right::after{
+      left:24px;right:auto;width:1.1rem;
+      background:linear-gradient(90deg,rgba(34,211,238,.55),rgba(14,116,144,.2));
+    }
+  }
+
+  /* ================= COMPÉTENCES INFIRMIÈRES · GRILLE 2 × 2 ================= */
+  .skills-grid{
+    display:grid;
+    grid-template-columns:repeat(2, minmax(0, 1fr));
+    gap:1.5rem;
+  }
+  .skill-card{
+    position:relative;
+    background:var(--card);
+    padding:1.6rem;
+    border-radius:var(--radius);
+    border:1px solid rgba(255,255,255,.07);
+    overflow:hidden;
+    display:flex;flex-direction:column;justify-content:flex-start;
+    transition:transform .28s ease, border-color .28s ease, box-shadow .28s ease;
+  }
+  .skill-card::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:0;
+    background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%), rgba(34,211,238,.15), transparent 70%);
+    transition:opacity .3s ease;
+  }
+  .skill-card:hover::before{opacity:1}
+  .skill-card:hover{
+    border-color:rgba(34,211,238,.45);
+    box-shadow:0 12px 30px rgba(14,116,144,.26);
+  }
+  .skill-card-head{display:flex;align-items:center;gap:.75rem;margin-bottom:1rem}
+  .skill-icon{
+    width:38px;height:38px;border-radius:10px;
+    background:rgba(34,211,238,.12);border:1px solid rgba(34,211,238,.3);
+    display:flex;align-items:center;justify-content:center;
+    font-size:1.15rem;flex-shrink:0;
+    transition:transform .25s ease, background .25s ease;
+  }
+  .skill-card:hover .skill-icon{transform:scale(1.08) rotate(-4deg);background:rgba(34,211,238,.22)}
+  .skill-card h3{color:var(--accent);font-size:1.08rem;margin:0}
+  .skill-card ul{list-style:none}
+  .skill-card li{
+    padding:.48rem .4rem .48rem 1.25rem;
+    border-bottom:1px dashed rgba(255,255,255,.07);
+    font-size:.95rem;position:relative;border-radius:6px;
+    transition:background .2s ease, padding-left .2s ease, color .2s ease;
+  }
+  .skill-card li::before{content:"•";position:absolute;left:.35rem;color:var(--accent);font-weight:700}
+  .skill-card li:hover{background:rgba(34,211,238,.08);padding-left:1.55rem;color:#fff}
+  .skill-card li:last-child{border-bottom:none}
+  @media (max-width:640px){.skills-grid{grid-template-columns:1fr}}
+
+  /* ================= CAP 2027 & PROJET PRO ================= */
+  .cap-box{
+    background:linear-gradient(135deg,rgba(14,116,144,.22),rgba(30,41,59,.85));
+    border:1px solid rgba(34,211,238,.3);
+    border-radius:var(--radius);
+    padding:1.35rem 1.5rem;
+  }
+  .cap-grid{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:.85rem;
+  }
+  .cap-item{
+    background:rgba(15,23,42,.55);
+    border:1px solid rgba(255,255,255,.07);
+    border-radius:12px;padding:.95rem 1.05rem;
+  }
+  .cap-status{
+    display:inline-block;font-size:.72rem;font-weight:700;text-transform:uppercase;
+    letter-spacing:.7px;padding:.15rem .55rem;border-radius:999px;margin-bottom:.35rem;
+    background:rgba(34,211,238,.14);color:var(--accent);border:1px solid rgba(34,211,238,.32);
+  }
+  .cap-status.done{
+    background:rgba(16,185,129,.18);color:#6ee7b7;border-color:rgba(16,185,129,.35);
+  }
+  .cap-item h3{font-size:.98rem;color:#fff;margin-bottom:.25rem}
+  .cap-item p{font-size:.86rem;color:var(--muted);line-height:1.5}
+  .cap-item .tfe-meta{margin-top:.45rem;font-size:.79rem;color:#94a3b8}
+  @media (max-width:720px){.cap-grid{grid-template-columns:1fr}}
+
+  .project-box{
+    display:grid;
+    grid-template-columns:repeat(2, minmax(0,1fr));
+    gap:1rem;
+    margin-top:1.15rem;
+  }
+  .project-card{
+    background:rgba(15,23,42,.55);
+    border:1px solid rgba(34,211,238,.22);
+    border-radius:12px;
+    padding:.95rem 1.1rem;
+  }
+  .project-card h3{font-size:.95rem;color:var(--accent);margin-bottom:.25rem}
+  .project-card p{font-size:.86rem;color:#e2e8f0;line-height:1.5}
+  @media (max-width:720px){.project-box{grid-template-columns:1fr}}
+
+  /* ================= LOISIRS & PASSIONS ANIMÉS ================= */
+  .qualities{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;}
+  .quality{
+    background:linear-gradient(135deg,rgba(14,116,144,.3),rgba(34,211,238,.1));
+    border:1px solid rgba(34,211,238,.3);
+    padding:.8rem 1.5rem;border-radius:12px;font-weight:600;
+    transition:transform .2s,box-shadow .2s;cursor:pointer;user-select:none;
+  }
+  .quality:hover, .quality.active-anim{transform:scale(1.07);box-shadow:0 0 20px rgba(34,211,238,.3)}
+  .q-emoji{display:inline-block;transition:transform .3s;animation:hobby-idle 3.2s ease-in-out infinite}
+  @keyframes hobby-idle{
+    0%,100%{transform:translateY(0) scale(1)}
+    50%{transform:translateY(-2px) scale(1.05)}
+  }
+
+  @keyframes dive-bob{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-6px) rotate(-8deg)}}
+  @keyframes bubble-rise{
+    0%{transform:translateY(0) scale(.4);opacity:0}
+    15%{opacity:.9}
+    100%{transform:translateY(-46px) scale(1);opacity:0}
+  }
+  .p-diving{position:relative;overflow:visible}
+  .p-diving:hover .q-emoji, .p-diving.active-anim .q-emoji{animation:dive-bob 1.2s ease-in-out infinite}
+  .p-diving .bubbles{position:absolute;left:12px;top:50%;width:0;height:0;pointer-events:none}
+  .p-diving .bubbles i{
+    position:absolute;width:7px;height:7px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%,#e0f7ff,#22d3ee);opacity:0;
+  }
+  .p-diving .bubbles i:nth-child(1){left:0}
+  .p-diving .bubbles i:nth-child(2){left:14px;width:5px;height:5px}
+  .p-diving .bubbles i:nth-child(3){left:26px;width:9px;height:9px}
+  .p-diving:hover .bubbles i, .p-diving.active-anim .bubbles i{animation:bubble-rise 1.6s ease-out infinite}
+  .p-diving:hover .bubbles i:nth-child(2), .p-diving.active-anim .bubbles i:nth-child(2){animation-delay:.4s}
+  .p-diving:hover .bubbles i:nth-child(3), .p-diving.active-anim .bubbles i:nth-child(3){animation-delay:.8s}
+  .p-diving:hover, .p-diving.active-anim{
+    background:linear-gradient(135deg,rgba(14,116,144,.45),rgba(34,211,238,.2)) !important;
+    border-color:#22d3ee !important;
+  }
+
+  @keyframes flash-burst{0%{opacity:0}8%{opacity:1}20%{opacity:0}100%{opacity:0}}
+  @keyframes cam-shake{
+    0%,100%{transform:translateX(0) rotate(0)}
+    25%{transform:translateX(-2px) rotate(-4deg)}
+    50%{transform:translateX(2px) rotate(4deg)}
+    75%{transform:translateX(-1px) rotate(-2deg)}
+  }
+  .p-photo{position:relative;overflow:hidden}
+  .p-photo .flash{
+    position:absolute;inset:0;
+    background:radial-gradient(circle at 20% 50%,#fff,transparent 65%);
+    opacity:0;pointer-events:none;
+  }
+  .p-photo:hover .flash, .p-photo.active-anim .flash{animation:flash-burst .9s ease-out}
+  .p-photo:hover .q-emoji, .p-photo.active-anim .q-emoji{animation:cam-shake .5s ease-in-out}
+  .p-photo:hover, .p-photo.active-anim{border-color:#fbbf24 !important}
+
+  @keyframes wrench-turn{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
+  @keyframes gear-spin{
+    0%{transform:rotate(0) scale(1);opacity:0}
+    20%{opacity:1}80%{opacity:1}
+    100%{transform:rotate(270deg) scale(1.3);opacity:0}
+  }
+  .p-meca{position:relative}
+  .p-meca:hover .q-emoji, .p-meca.active-anim .q-emoji{animation:wrench-turn 1s ease-in-out}
+  .p-meca .gear{position:absolute;right:-6px;top:-10px;font-size:1.2rem;opacity:0;pointer-events:none}
+  .p-meca:hover .gear, .p-meca.active-anim .gear{animation:gear-spin 1.4s ease-in-out}
+  .p-meca:hover, .p-meca.active-anim{border-color:#f97316 !important}
+
+  @keyframes plane-fly{
+    0%{transform:translate(-30px,6px) rotate(0deg) scale(.6);opacity:0}
+    15%{opacity:1}
+    100%{transform:translate(240px,-14px) rotate(-6deg) scale(1);opacity:0}
+  }
+  @keyframes plane-wobble{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+  .p-travel{position:relative;overflow:visible}
+  .p-travel .plane{position:absolute;left:6px;top:50%;font-size:.9rem;opacity:0;pointer-events:none}
+  .p-travel:hover .plane, .p-travel.active-anim .plane{animation:plane-fly 1.8s ease-in-out}
+  .p-travel:hover .q-emoji, .p-travel.active-anim .q-emoji{animation:plane-wobble .8s ease-in-out infinite}
+  .p-travel:hover, .p-travel.active-anim{border-color:#818cf8 !important}
+
+  @keyframes bin-float{
+    0%{transform:translateY(6px);opacity:0}
+    20%{opacity:.9}
+    100%{transform:translateY(-42px);opacity:0}
+  }
+  @keyframes cursor-blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+  @keyframes screen-glow{
+    0%,100%{text-shadow:0 0 0 transparent}
+    50%{text-shadow:0 0 12px rgba(34,211,238,.9)}
+  }
+  .p-info{position:relative;overflow:visible;font-family:'JetBrains Mono','Consolas','Courier New',monospace}
+  .p-info .binary{position:absolute;left:14px;top:50%;width:0;height:0;pointer-events:none}
+  .p-info .binary i{
+    position:absolute;font-style:normal;font-weight:700;font-size:.8rem;color:#22d3ee;
+    opacity:0;text-shadow:0 0 6px rgba(34,211,238,.6);
+  }
+  .p-info .binary i:nth-child(1){left:0}
+  .p-info .binary i:nth-child(2){left:16px}
+  .p-info .binary i:nth-child(3){left:32px}
+  .p-info .binary i:nth-child(4){left:48px}
+  .p-info .binary i:nth-child(5){left:64px}
+  .p-info .binary i:nth-child(6){left:80px}
+  .p-info:hover .binary i, .p-info.active-anim .binary i{animation:bin-float 1.5s linear infinite}
+  .p-info:hover .binary i:nth-child(2), .p-info.active-anim .binary i:nth-child(2){animation-delay:.25s}
+  .p-info:hover .binary i:nth-child(3), .p-info.active-anim .binary i:nth-child(3){animation-delay:.5s}
+  .p-info:hover .binary i:nth-child(4), .p-info.active-anim .binary i:nth-child(4){animation-delay:.75s}
+  .p-info:hover .binary i:nth-child(5), .p-info.active-anim .binary i:nth-child(5){animation-delay:1s}
+  .p-info:hover .binary i:nth-child(6), .p-info.active-anim .binary i:nth-child(6){animation-delay:1.25s}
+  .p-info .cursor{display:none;color:#22d3ee;font-weight:700;margin-left:2px}
+  .p-info:hover .cursor, .p-info.active-anim .cursor{display:inline;animation:cursor-blink 1s step-end infinite}
+  .p-info:hover .q-emoji, .p-info.active-anim .q-emoji{animation:screen-glow 1.2s ease-in-out infinite}
+  .p-info:hover, .p-info.active-anim{
+    border-color:#22d3ee !important;
+    background:linear-gradient(135deg,rgba(14,116,144,.4),rgba(34,211,238,.12)) !important;
+  }
+
+  /* ================= ÉLÉMENTS GLOBAUX & ACCESSIBILITÉ ================= */
+  #scrollProgress{
+    position:fixed;top:0;left:0;height:3px;width:0;
+    background:linear-gradient(90deg,var(--primary),var(--accent));z-index:300;
+  }
+  #toTop{
+    position:fixed;right:1.2rem;bottom:1.2rem;width:48px;height:48px;
+    border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--accent));
+    color:#fff;border:none;font-size:1.4rem;cursor:pointer;z-index:250;
+    opacity:0;pointer-events:none;transform:translateY(12px);
+    transition:opacity .3s,transform .3s;box-shadow:0 6px 24px rgba(34,211,238,.4);
+  }
+  #toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+  #toTop:hover{transform:translateY(-4px) scale(1.06)}
+
+  footer{
+    text-align:center;padding:2.5rem 1rem;color:var(--muted);
+    border-top:1px solid rgba(255,255,255,.06);font-size:.9rem;
+  }
+  footer a{color:var(--accent);text-decoration:none}
+
+  .a11y-bar{
+    display:inline-flex;align-items:center;gap:.35rem;
+    background:rgba(30,41,59,.9);
+    border:1px solid rgba(34,211,238,.35);
+    border-radius:999px;padding:.22rem .55rem;
+  }
+  .a11y-btn{
+    background:rgba(15,23,42,.8);color:#f8fafc;
+    border:1px solid rgba(255,255,255,.18);
+    border-radius:999px;padding:.22rem .58rem;
+    font-size:.78rem;font-weight:700;cursor:pointer;
+    transition:all .18s ease;
+  }
+  .a11y-btn:hover, .a11y-btn.active{background:var(--accent);color:#0f172a;border-color:var(--accent)}
+  html.large-text{font-size:115%}
+  html.light-theme{
+    --primary:#0c4a6e;
+    --primary-dark:#082f49;
+    --accent:#0369a1;
+    --bg:#eef4f8;
+    --card:#ffffff;
+    --card-hover:#f4f9fc;
+    --text:#0b1324;
+    --muted:#2b3a4a;
+  }
+  html.light-theme nav{
+    background:rgba(255,255,255,.94);
+    border-bottom:1px solid rgba(12,74,110,.16);
+    box-shadow:0 2px 12px rgba(11,19,36,.06);
+  }
+  html.light-theme nav .logo{color:#0c4a6e;font-weight:800}
+  html.light-theme nav a{color:#0b1324;font-weight:500}
+  html.light-theme nav a:hover, html.light-theme nav a.active{color:#0369a1}
+  html.light-theme .burger{color:#0b1324}
+  html.light-theme .a11y-bar{background:#eef4f8;border-color:rgba(12,74,110,.32)}
+  html.light-theme .a11y-btn{background:#ffffff;color:#0b1324;border-color:rgba(12,74,110,.25)}
+  html.light-theme .a11y-btn:hover, html.light-theme .a11y-btn.active{background:#0c4a6e;color:#ffffff;border-color:#0c4a6e}
+  html.light-theme header{
+    background:
+      radial-gradient(ellipse at 18% 18%, rgba(3,105,161,.18), transparent 55%),
+      radial-gradient(ellipse at 82% 82%, rgba(13,148,136,.15), transparent 55%),
+      linear-gradient(180deg,#e6f0f7 0%,#eef4f8 100%);
+  }
+  html.light-theme header h1{
+    background:linear-gradient(90deg,#082f49,#0c4a6e,#0369a1);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  html.light-theme .hero-summary, html.light-theme .project-card{
+    background:#ffffff;border:1.5px solid rgba(12,74,110,.26);
+    box-shadow:0 6px 20px rgba(11,19,36,.07);color:#0f172a;
+  }
+  html.light-theme .hero-summary strong, html.light-theme .project-card h3{color:#0c4a6e}
+  html.light-theme .badge{
+    background:#ffffff;border:1.5px solid rgba(12,74,110,.35);color:#082f49;font-weight:700;
+  }
+  html.light-theme .contact-item, html.light-theme .contact-links a, html.light-theme .pdf-btn{
+    background:#ffffff;border:1.5px solid rgba(12,74,110,.24);color:#0b1324;font-weight:600;
+  }
+  html.light-theme .contact-item > a.contact-main{
+    background:none !important;border:none !important;box-shadow:none !important;
+    color:#0b1324;font-weight:600;
+  }
+  html.light-theme .copy-btn{background:#e0f2fe;color:#082f49;border:1px solid rgba(12,74,110,.32)}
+  html.light-theme .section-title{color:#082f49}
+  html.light-theme .tl-item .dot-marker{background:#0369a1;box-shadow:0 0 0 3px #ffffff, 0 0 10px rgba(3,105,161,.45)}
+  html.light-theme .tl-item .date{color:#0369a1;font-weight:800}
+  html.light-theme .tl-item, html.light-theme .stage-card, html.light-theme .skill-card{
+    border:1.5px solid rgba(12,74,110,.16);box-shadow:0 6px 20px rgba(11,19,36,.07);
+  }
+  html.light-theme .tl-item h3, html.light-theme .stage-card h3{color:#082f49}
+  html.light-theme .skill-card h3{color:#0c4a6e;font-weight:800}
+  html.light-theme .stage-details li, html.light-theme .skill-card li{color:#0f172a}
+  html.light-theme .stage-date{color:#ffffff;background:#0c4a6e;border-color:#0c4a6e}
+  html.light-theme .stage-tag{color:#082f49;background:#e0f2fe;border:1px solid rgba(3,105,161,.28);font-weight:700}
+  html.light-theme .stage-toggle-btn, html.light-theme .stage-expand-hint{color:#082f49}
+  html.light-theme .stage-toggle-btn{background:#e0f2fe;border:1px solid rgba(3,105,161,.35)}
+  html.light-theme .stages-controls{background:#ffffff;border:1.5px solid rgba(12,74,110,.24)}
+  html.light-theme .select-field label{color:#082f49;font-weight:800}
+  html.light-theme .stage-select{
+    background-color:#f8fafc;color:#0b1324;border:1.5px solid rgba(12,74,110,.3);
+    background-image:
+      linear-gradient(180deg,rgba(3,105,161,.05),transparent),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='15' height='15' viewBox='0 0 24 24' fill='none' stroke='%23082f49' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  }
+  html.light-theme .stage-select option{background:#ffffff;color:#0b1324}
+  html.light-theme .stages-counter{color:#ffffff;background:#0c4a6e;border-color:#0c4a6e}
+  html.light-theme .reset-filters-btn{background:#f8fafc;color:#0b1324;border:1.5px solid rgba(12,74,110,.28)}
+  html.light-theme .toggle-all-btn{background:#e0f2fe;color:#082f49;border:1.5px dashed rgba(3,105,161,.45)}
+  html.light-theme .kw-chip{background:#ffffff;color:#082f49;border:1.5px solid rgba(12,74,110,.3)}
+  html.light-theme .kw-chip.active{background:#0c4a6e;color:#ffffff;border-color:#0c4a6e}
+  html.light-theme .stage-takeaway{color:#082f49;background:#e0f2fe;border:1px solid rgba(3,105,161,.32)}
+  html.light-theme .learn-more-btn{background:#e0f2fe;color:#082f49;border:1px solid rgba(3,105,161,.35)}
+  html.light-theme .learn-more-btn[aria-expanded="true"]{background:#0c4a6e;color:#ffffff}
+  html.light-theme .stage-place-info{background:#f0f9ff;border-left:3.5px solid #0369a1;color:#0f172a}
+  html.light-theme .stage-place-info strong{color:#082f49}
+  html.light-theme .skill-icon{background:#e0f2fe;border:1px solid rgba(3,105,161,.32)}
+  html.light-theme .quality{background:#ffffff;border:1.5px solid rgba(12,74,110,.26);color:#082f49}
+  html.light-theme .cap-box{background:#ffffff;border:1.5px solid rgba(12,74,110,.25)}
+  html.light-theme .cap-box > p{color:#0f172a !important}
+  html.light-theme .cap-item{background:#f4f9fc;border:1.5px solid rgba(12,74,110,.16)}
+  html.light-theme .cap-item h3{color:#082f49}
+  html.light-theme .cap-item p{color:#2b3a4a}
+  html.light-theme .cap-status{background:#e0f2fe;color:#082f49;border:1px solid rgba(3,105,161,.35)}
+  html.light-theme .cap-status.done{background:#d1fae5;color:#064e3b;border:1px solid rgba(5,150,105,.4)}
+  html.light-theme footer{background:#ffffff;color:#2b3a4a;border-top:1px solid rgba(12,74,110,.16)}
+  html.light-theme footer a{color:#082f49;font-weight:700}
+
+  .print-label{display:none}
+  button:focus-visible, a:focus-visible, .stage-select:focus-visible, .quality:focus-visible{
+    outline:3px solid #fde047 !important;outline-offset:2px !important;
+  }
+
+  @media (max-width:760px){
+    nav ul{
+      display:none;position:absolute;top:100%;left:0;right:0;
+      background:var(--bg);flex-direction:column;padding:1rem 5%;gap:1rem;
+      border-bottom:1px solid rgba(255,255,255,.08);align-items:flex-start;
+    }
+    nav ul.open{display:flex}
+    .burger{display:block}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *, *::before, *::after{animation:none !important;transition:none !important}
+  }
+
+  /* ================= PRINT ================= */
+  @media print{
+    @page{
+      size:A4 portrait;
+      margin:0;
+      @top-left{content:none}
+      @top-center{content:none}
+      @top-right{content:none}
+      @bottom-left{content:none}
+      @bottom-center{content:none}
+      @bottom-right{content:none}
+    }
+    *{
+      animation:none !important;transition:none !important;box-shadow:none !important;
+      -webkit-print-color-adjust:exact;print-color-adjust:exact;
+    }
+    html{
+      background:#ffffff !important;color:#0f172a !important;
+      margin:0 !important;padding:0 !important;overflow:visible !important;
+      height:auto !important;
+    }
+    body{
+      background:#ffffff !important;color:#0f172a !important;
+      font-size:9pt !important;line-height:1.36 !important;
+      margin:0 !important;padding:10mm 11mm !important;overflow:visible !important;
+      height:auto !important;
+    }
+    nav,.scroll-hint,.burger,footer,.print-only-btn,.stages-controls,.kw-strip,.copy-btn,
+    #scrollProgress,#toTop,#particles,.stage-chevron,.stage-toggle-btn,.learn-more-btn,
+    .stage-place-info,.stage-details,.stage-takeaway,.binary,.cursor,.flash,.gear,.plane,.bubbles,.skill-icon,.screen-emoji,.q-emoji{
+      display:none !important;
+    }
+    .print-label{display:inline !important}
+    .reveal{opacity:1 !important;transform:none !important}
+    .stage-entry.is-hidden{display:block !important}
+    .stage-entry.kw-dim .stage-card, .skill-card.kw-dim{opacity:1 !important;filter:none !important}
+    #stagesEmptyMsg{display:none !important}
+
+    /* En-tête lumineux et coloré */
+    header{
+      min-height:0 !important;padding:5mm 6mm !important;margin-bottom:5mm !important;
+      background:linear-gradient(135deg,#083344 0%,#0e7490 55%,#0284c7 100%) !important;
+      border-radius:3mm;text-align:left !important;
+      display:flex !important;flex-direction:row !important;align-items:center !important;gap:5mm;
+      break-inside:avoid;page-break-inside:avoid;
+    }
+    .hero-text{flex:1 1 auto;min-width:0}
+    .avatar{width:52px !important;height:52px !important;margin:0 !important;flex-shrink:0}
+    .ecg-trace{stroke-dasharray:none;stroke-dashoffset:0;opacity:1 !important}
+    header h1{font-size:16.5pt !important;line-height:1.15 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;background:none !important}
+    header .tagline{color:#bae6fd !important;font-size:8.8pt !important;margin-top:.7mm !important;font-weight:600}
+    .hero-summary{
+      background:rgba(255,255,255,.15) !important;border:none !important;
+      border-left:1.5mm solid #22d3ee !important;color:#f8fafc !important;
+      font-size:8.3pt !important;line-height:1.35 !important;
+      padding:2mm 3.4mm !important;margin:2mm 0 0 !important;max-width:100% !important;
+      border-radius:1.5mm;
+    }
+    .hero-summary strong{color:#a5f3fc !important}
+    .badges{justify-content:flex-start !important;margin-top:2mm !important;gap:1.6mm !important}
+    .badge{background:#ecfeff !important;border:.25mm solid #67e8f9 !important;color:#083344 !important;font-size:7.5pt !important;font-weight:700;padding:.5mm 2.2mm !important}
+    .contact-links{justify-content:flex-start !important;margin-top:1.8mm !important;gap:4.5mm !important}
+    .contact-item{background:none !important;border:none !important;padding:0 !important}
+    .contact-links a{color:#fff !important;font-size:8.4pt !important;font-weight:700;padding:0 !important}
+    .contact-links .contact-item:first-child > a::after{content:"  ·";margin-left:3.5mm;color:#67e8f9}
+
+    /* Sections avec titres colorés et transition fluide entre les 2 pages */
+    section{max-width:none !important;padding:0 0 4.5mm !important;margin:0 !important}
+    .section-title{
+      font-size:10.2pt !important;font-weight:800 !important;text-transform:uppercase;letter-spacing:.4px;
+      color:#0c4a6e !important;margin-bottom:2.5mm !important;padding:1mm 2.5mm !important;
+      background:linear-gradient(90deg,#e0f2fe 0%,#f0f9ff 100%) !important;
+      border-left:1.4mm solid #0284c7 !important;
+      border-bottom:.3mm solid #7dd3fc !important;
+      border-radius:1.2mm;
+      break-after:avoid;page-break-after:avoid;
+    }
+    .section-title::after{display:none !important}
+    .section-title .section-sub{color:#0369a1 !important}
+
+    /* Formation & Expérience */
+    .timeline{padding-left:0 !important}
+    .timeline::before, .tl-item .dot-marker{display:none !important}
+    .tl-item{
+      background:#f8fafc !important;
+      border:.25mm solid #bae6fd !important;
+      border-left:1.2mm solid #0284c7 !important;
+      padding:2.2mm 3.2mm !important;margin-bottom:2mm !important;border-radius:1.8mm !important;
+      break-inside:avoid;page-break-inside:avoid;
+    }
+    .tl-item .date{color:#0369a1 !important;font-size:7.6pt !important;font-weight:800;letter-spacing:.5px !important}
+    .tl-item h3{color:#082f49 !important;font-size:9.3pt !important;margin:.3mm 0 !important}
+    .tl-item .place{color:#334155 !important;font-size:8.3pt !important;line-height:1.32 !important}
+
+    /* Stages épurés : titre, lieu, semestre, durée en grille 2 colonnes colorée */
+    .stages-timeline{
+      padding:0 !important;
+      display:grid !important;
+      grid-template-columns:repeat(2, minmax(0, 1fr)) !important;
+      align-items:start !important;
+      gap:2.5mm !important;
+    }
+    .stages-rail, .stage-dot, .stage-entry::after{display:none !important}
+    .stage-entry, .stage-entry.side-left, .stage-entry.side-right{
+      width:100% !important;left:0 !important;padding:0 !important;margin:0 !important;
+      break-inside:avoid;page-break-inside:avoid;
+    }
+    .stage-card{
+      background:#ffffff !important;
+      border:.25mm solid #bae6fd !important;
+      border-top:.9mm solid #0284c7 !important;
+      padding:2.4mm 3.2mm !important;border-radius:1.8mm !important;height:auto;
+    }
+    .stage-head{margin-bottom:.7mm !important}
+    .stage-date{background:#0284c7 !important;color:#ffffff !important;border:none !important;font-size:7.4pt !important;font-weight:700;padding:.35mm 2mm !important}
+    .stage-tag{background:#e0f2fe !important;color:#0c4a6e !important;border:.2mm solid #7dd3fc !important;font-size:7.3pt !important;font-weight:700;padding:.35mm 2mm !important}
+    .stage-card h3{color:#082f49 !important;font-size:9.2pt !important;margin:.35mm 0 !important}
+    .stage-card .place{color:#0369a1 !important;font-size:8.2pt !important;font-weight:600}
+
+    /* Compétences 2x2 */
+    .skills-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;align-items:start !important;gap:2.5mm !important}
+    .skill-card{
+      background:#f8fafc !important;
+      border:.25mm solid #bae6fd !important;
+      border-top:.9mm solid #0e7490 !important;
+      padding:2.4mm 3.2mm !important;border-radius:1.8mm !important;
+      break-inside:avoid;page-break-inside:avoid;
+    }
+    .skill-card-head{margin-bottom:1mm !important}
+    .skill-card h3{color:#0c4a6e !important;font-size:9.1pt !important;font-weight:800}
+    .skill-card li{color:#1e293b !important;font-size:8.2pt !important;line-height:1.32 !important;border-bottom:none !important;padding:.35mm 0 .35mm 2.8mm !important}
+    .skill-card li::before{left:.25mm !important;color:#0284c7 !important}
+
+    /* Cap 2027 coloré et aéré */
+    .cap-box{
+      background:linear-gradient(180deg,#f0f9ff 0%,#e0f2fe 100%) !important;
+      border:.3mm solid #7dd3fc !important;
+      padding:3mm 3.6mm !important;border-radius:2mm !important;
+      break-inside:avoid;page-break-inside:avoid;
+    }
+    .cap-box > p{color:#0f172a !important;font-size:8.3pt !important;line-height:1.32 !important;margin-bottom:1.4mm !important}
+    .cap-grid{grid-template-columns:repeat(3,minmax(0,1fr)) !important;align-items:start !important;gap:2.4mm !important;margin-top:1.4mm !important}
+    .cap-item{
+      background:#ffffff !important;border:.25mm solid #bae6fd !important;
+      padding:2.3mm 2.8mm !important;border-radius:1.6mm !important;
+      display:flex;flex-direction:column;gap:.5mm;
+      break-inside:avoid;page-break-inside:avoid;
+    }
+    .cap-status{
+      align-self:flex-start;background:#0284c7 !important;color:#ffffff !important;
+      border:none !important;font-size:7pt !important;font-weight:700;padding:.3mm 1.7mm !important;margin-bottom:.3mm !important;
+    }
+    .cap-status.done{background:#0d9488 !important;color:#ffffff !important}
+    .cap-item h3{color:#082f49 !important;font-size:8.8pt !important;margin-bottom:.2mm !important}
+    .cap-item p{color:#334155 !important;font-size:8pt !important;line-height:1.3 !important}
+    .cap-item .tfe-meta{font-size:7.5pt !important;margin-top:.4mm !important;color:#0369a1 !important;font-weight:600}
+    .project-box{grid-template-columns:repeat(2,minmax(0,1fr)) !important;align-items:start !important;gap:2.4mm !important;margin-top:2.2mm !important}
+    .project-card{
+      background:#ffffff !important;border:.25mm solid #bae6fd !important;
+      border-left:1mm solid #0e7490 !important;
+      padding:2.3mm 2.8mm !important;border-radius:1.6mm !important;
+      break-inside:avoid;page-break-inside:avoid;
+    }
+    .project-card h3{color:#0c4a6e !important;font-size:8.8pt !important;margin-bottom:.35mm !important}
+    .project-card p{color:#1e293b !important;font-size:8.1pt !important;line-height:1.3 !important}
+
+    /* Loisirs */
+    .qualities{gap:2mm !important;justify-content:flex-start !important;flex-wrap:wrap !important}
+    .quality{
+      background:linear-gradient(135deg,#f0f9ff,#e0f2fe) !important;
+      border:.25mm solid #38bdf8 !important;color:#082f49 !important;font-weight:700;
+      font-size:8.2pt !important;padding:1.1mm 2.8mm !important;border-radius:1.6mm !important;
+      break-inside:avoid;page-break-inside:avoid;
+    }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="#top">⚕️ T. Rigal</a>
+  <button class="burger" id="burgerBtn" aria-label="Menu" aria-expanded="false">☰</button>
+  <ul id="navlinks">
+    <li><a href="#formation">Formation</a></li>
+    <li><a href="#stages">Stages</a></li>
+    <li><a href="#competences">Compétences</a></li>
+    <li><a href="#exp">Expérience</a></li>
+    <li><a href="#cap2027">Cap 2027</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li>
+      <div class="a11y-bar" role="group" aria-label="Options de confort de lecture">
+        <button class="a11y-btn" id="fontSizeToggle" type="button" aria-pressed="false" title="Agrandir ou réduire la taille du texte">A+ Texte</button>
+        <button class="a11y-btn" id="themeToggle" type="button" aria-pressed="false" title="Basculer entre thème foncé et thème clair">☀️ Clair</button>
+      </div>
+    </li>
+  </ul>
+</nav>
+
+<header id="top">
+  <button class="avatar" id="nurseLogo" type="button" aria-label="Logo infirmier de Titouan Rigal · cliquer pour animer le pouls" title="Cliquer pour activer l'impulsion">
+    <svg viewBox="0 0 140 140" role="img" aria-label="Emblème infirmier : croix médicale et tracé cardiaque">
+      <defs>
+        <radialGradient id="sphereGrad" cx="32%" cy="28%" r="72%">
+          <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.95"/>
+          <stop offset="45%" stop-color="#0e7490"/>
+          <stop offset="100%" stop-color="#0b3b4c"/>
+        </radialGradient>
+        <filter id="glowEcg" x="-20%" y="-20%" width="140%" height="140%">
+          <feGaussianBlur stdDeviation="1.8" result="blur"/>
+          <feMerge>
+            <feMergeNode in="blur"/>
+            <feMergeNode in="SourceGraphic"/>
+          </feMerge>
+        </filter>
+      </defs>
+      <circle cx="70" cy="70" r="68" fill="url(#sphereGrad)" stroke="rgba(255,255,255,0.28)" stroke-width="2"/>
+      <circle class="orbit-ring" cx="70" cy="70" r="59" fill="none" stroke="rgba(165,243,252,0.45)" stroke-width="1.5" stroke-dasharray="8 6"/>
+      <rect x="57" y="34" width="26" height="72" rx="7" fill="#ffffff"/>
+      <rect x="34" y="57" width="72" height="26" rx="7" fill="#ffffff"/>
+      <path d="M 22 70 L 47 70 L 54 55 L 63 86 L 72 52 L 80 77 L 86 70 L 118 70"
+            fill="none" stroke="#0f172a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+      <path class="ecg-trace" d="M 22 70 L 47 70 L 54 55 L 63 86 L 72 52 L 80 77 L 86 70 L 118 70"
+            fill="none" stroke="#22d3ee" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glowEcg)"/>
+    </svg>
+  </button>
+
+  <div class="hero-text">
+    <h1>Titouan Rigal</h1>
+    <p class="tagline">Étudiant infirmier · 3<sup>e</sup> année (S5·S6) • IFSI Agen-Nérac • Promotion 2024–2027</p>
+    <p class="hero-summary">
+      En <strong>3<sup>e</sup> année d'études infirmières</strong>, je consolide mon autonomie clinique en vue d'une <strong>prise de poste IDE en juillet 2027</strong> (ouvert au <strong>CAE</strong> et aux entretiens anticipés). Mon parcours articule soins techniques, <strong>suivi des pathologies chroniques (ETP)</strong> et <strong>relation d'aide</strong>, avec la rigueur et l'aisance numérique issues de mon bac <strong>Maths &amp; NSI</strong>.
+    </p>
+    <div class="badges">
+      <span class="badge"><span class="screen-emoji" aria-hidden="true">📍 </span>47480 Bajamont</span>
+      <span class="badge"><span class="screen-emoji" aria-hidden="true">🚗 </span>Permis B • Véhicule personnel</span>
+      <span class="badge"><span class="screen-emoji" aria-hidden="true">🩺 </span>AFGSU Niveau 2</span>
+      <span class="badge"><span class="screen-emoji" aria-hidden="true">🏅 </span>Équivalence Aide-Soignant</span>
+      <span class="badge"><span class="screen-emoji" aria-hidden="true">🇬🇧 </span>Anglais B2</span>
+      <span class="badge"><span class="screen-emoji" aria-hidden="true">🎓 </span>20 ans</span>
+    </div>
+    <div class="contact-links" id="contact">
+      <span class="contact-item">
+        <a class="contact-main" href="tel:+33783448270"><span class="screen-emoji" aria-hidden="true">📞 </span><span class="print-label">Tél. </span>07 83 44 82 70</a>
+        <button class="copy-btn" type="button" data-copy="07 83 44 82 70" aria-label="Copier le numéro de téléphone">Copier</button>
+      </span>
+      <span class="contact-item">
+        <a class="contact-main" href="mailto:rigal.titouan@gmail.com"><span class="screen-emoji" aria-hidden="true">✉️ </span>rigal.titouan@gmail.com</a>
+        <button class="copy-btn" type="button" data-copy="rigal.titouan@gmail.com" aria-label="Copier l'adresse e-mail">Copier</button>
+      </span>
+      <button type="button" id="printPdfBtn" class="print-only-btn pdf-btn">📄 Télécharger le CV PDF</button>
+    </div>
+  </div>
+  <a class="scroll-hint" href="#formation" aria-label="Défiler vers la formation">▼</a>
+</header>
+
+<section id="formation">
+  <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">🎓 </span>Formation &amp; Attestations</h2>
+  <div class="timeline">
+    <div class="tl-item reveal">
+      <span class="dot-marker" aria-hidden="true"></span>
+      <div class="date">2024 – Juillet 2027</div>
+      <h3>Diplôme d'État Infirmier (3<sup>e</sup> année en cours)</h3>
+      <div class="place">IFSI Nouvelle-Aquitaine · site Agen-Nérac • Équivalence Aide-Soignant validée (1<sup>re</sup> année)</div>
+    </div>
+    <div class="tl-item reveal">
+      <span class="dot-marker" aria-hidden="true"></span>
+      <div class="date">Cursus IFSI</div>
+      <h3>AFGSU Niveau 2 (Attestation de Formation aux Gestes et Soins d'Urgence)</h3>
+      <div class="place">Prise en charge des urgences vitales et potentielles en milieu de soins</div>
+    </div>
+    <div class="tl-item reveal">
+      <span class="dot-marker" aria-hidden="true"></span>
+      <div class="date">2024</div>
+      <h3>Bac Général · Mathématiques &amp; NSI (Numérique et Sciences Informatiques)</h3>
+      <div class="place">Lycée Jean-Baptiste de Baudre, Agen • Rigueur de calcul, traçabilité &amp; outils numériques</div>
+    </div>
+  </div>
+</section>
+
+<section id="stages">
+  <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">🏥 </span>Stages Cliniques <span class="section-sub" style="font-size:.9rem;font-weight:600;color:var(--muted)">(S1 à S6 • 8 stages)</span></h2>
+
+
+  <div class="stages-controls reveal visible" aria-label="Filtrer les stages par année et typologie">
+    <div class="select-filters">
+      <div class="select-field">
+        <label for="yearFilterSelect">Année de stage</label>
+        <select id="yearFilterSelect" class="stage-select">
+          <option value="all">Toutes les années (8)</option>
+          <option value="2027">2027 (1 stage)</option>
+          <option value="2026">2026 (2 stages)</option>
+          <option value="2025">2025 (2 stages)</option>
+          <option value="2024">2024 (3 stages)</option>
+        </select>
+      </div>
+
+      <div class="select-field">
+        <label for="typeFilterSelect">Type de stage</label>
+        <select id="typeFilterSelect" class="stage-select">
+          <option value="all">Tous les types (8)</option>
+          <option value="pediatrie">👶 Pédiatrie (1)</option>
+          <option value="liberal">🩺 Libéral (1)</option>
+          <option value="medecine">🔬 Médecine (1)</option>
+          <option value="psychiatrie">🧠 Psychiatrie (1)</option>
+          <option value="handicap">♿ Handicap (1)</option>
+          <option value="geriatrie">👴 Gériatrie (2)</option>
+          <option value="chirurgie">🦴 Chirurgie (1)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="stages-toolbar-meta">
+      <span class="stages-counter" id="stagesCounter" aria-live="polite">8 stages affichés</span>
+      <button class="reset-filters-btn" id="resetStageFilters" type="button" disabled>Réinitialiser</button>
+      <button class="toggle-all-btn" id="toggleAllStages" type="button">Tout replier</button>
+    </div>
+  </div>
+
+  <div class="stages-timeline" id="stagesTimeline">
+    <div class="stages-rail"><div class="stages-progress" id="stagesProgress"></div></div>
+
+    <article class="stage-entry side-left reveal" data-year="2027" data-type="pediatrie" data-kw="relation pansements pluri">
+      <span class="stage-dot" aria-hidden="true"></span>
+      <div class="stage-card">
+        <div class="stage-head">
+          <div class="stage-meta">
+            <span class="stage-date">2027 · S6 · 5 sem. · À venir</span>
+            <span class="stage-tag">Pédiatrie</span>
+          </div>
+          <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
+        </div>
+        <h3>Pédiatrie (Stage pré-professionnel S6)</h3>
+        <div class="place-row"><div class="place">CH Agen-Nérac (CHAN)</div><button type="button" class="learn-more-btn" aria-expanded="false">En savoir plus</button></div>
+        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Service hospitalier pédiatrique du Centre Hospitalier d'Agen-Nérac (CHAN), accueillant nourrissons, enfants et adolescents en hospitalisation.</div>
+        <div class="stage-details">
+          <ul>
+            <li>Surveillance clinique pédiatrique et consolidation de l'autonomie sur un secteur</li>
+            <li>Évaluation et prise en charge de la douleur adaptées à l'âge de l'enfant</li>
+            <li>Communication triangulaire avec l'enfant et ses parents en équipe soignante</li>
+          </ul>
+          <span class="stage-takeaway">Axes S6 : soins pédiatriques, douleur &amp; accompagnement familial</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="stage-entry side-right reveal" data-year="2026" data-type="liberal" data-kw="pansements etp pluri">
+      <span class="stage-dot" aria-hidden="true"></span>
+      <div class="stage-card">
+        <div class="stage-head">
+          <div class="stage-meta">
+            <span class="stage-date">2026 · S5 · 10 sem.</span>
+            <span class="stage-tag">Libéral</span>
+          </div>
+          <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
+        </div>
+        <h3>Cabinet infirmier libéral</h3>
+        <div class="place-row"><div class="place">Montaigu-de-Quercy (82)</div><button type="button" class="learn-more-btn" aria-expanded="false">En savoir plus</button></div>
+        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Cabinet infirmier libéral de proximité en bassin rural : suivi au long cours au cabinet et à domicile, prévention, éducation thérapeutique et lien avec les médecins traitants.</div>
+        <div class="stage-details">
+          <ul>
+            <li>Soins au cabinet et à domicile : pansements simples et complexes, injections</li>
+            <li>Organisation de tournée, autonomie progressive et relation éducative au domicile</li>
+            <li>Éducation thérapeutique, prévention et coordination avec les acteurs du soin de ville</li>
+          </ul>
+          <span class="stage-takeaway">Acquis clés : autonomie, pansements, injections &amp; coordination</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="stage-entry side-left reveal" data-year="2026" data-type="medecine" data-kw="etp pluri">
+      <span class="stage-dot" aria-hidden="true"></span>
+      <div class="stage-card">
+        <div class="stage-head">
+          <div class="stage-meta">
+            <span class="stage-date">2026 · S4 · 10 sem.</span>
+            <span class="stage-tag">Médecine</span>
+          </div>
+          <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
+        </div>
+        <h3>Endocrinologie</h3>
+        <div class="place-row"><div class="place">CH Agen-Nérac (CHAN)</div><button type="button" class="learn-more-btn" aria-expanded="false">En savoir plus</button></div>
+        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Service de médecine spécialisée en endocrinologie et maladies métaboliques (diabète, thyroïde, obésité), mêlant surveillance clinique et éducation thérapeutique du patient (ETP).</div>
+        <div class="stage-details">
+          <ul>
+            <li>Suivi de patients diabétiques, obèses et thyroïdiens avec adaptation de surveillance</li>
+            <li>Éducation thérapeutique du patient (ETP) et manipulation de stylos / pompes à insuline</li>
+            <li>Prévention des hypoglycémies, bilans glycémiques et coordination pluri-professionnelle</li>
+          </ul>
+          <span class="stage-takeaway">Acquis clés : suivi glycémique, hypoglycémies &amp; ETP</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="stage-entry side-right reveal" data-year="2025" data-type="psychiatrie" data-kw="relation pluri">
+      <span class="stage-dot" aria-hidden="true"></span>
+      <div class="stage-card">
+        <div class="stage-head">
+          <div class="stage-meta">
+            <span class="stage-date">2025 · S3 · 5 sem.</span>
+            <span class="stage-tag">Psychiatrie</span>
+          </div>
+          <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
+        </div>
+        <h3>Psychiatrie infanto-juvénile</h3>
+        <div class="place-row"><div class="place">CADS de la Candélie, Agen</div><button type="button" class="learn-more-btn" aria-expanded="false">En savoir plus</button></div>
+        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Unité d'hospitalisation temps plein de psychiatrie infanto-juvénile, centrée sur la relation thérapeutique, l'observation clinique et l'accompagnement de l'enfant et de sa famille.</div>
+        <div class="stage-details">
+          <ul>
+            <li>Accompagnement d'enfants en unité d'hospitalisation temps plein</li>
+            <li>Entretiens cliniques, relation d'aide et activités thérapeutiques adaptées</li>
+            <li>Transmissions et travail en équipe pluri-professionnelle</li>
+          </ul>
+          <span class="stage-takeaway">Acquis clés : relation d'aide &amp; approche pédiatrique</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="stage-entry side-left reveal" data-year="2025" data-type="handicap" data-kw="relation">
+      <span class="stage-dot" aria-hidden="true"></span>
+      <div class="stage-card">
+        <div class="stage-head">
+          <div class="stage-meta">
+            <span class="stage-date">2025 · S3 · 5 sem.</span>
+            <span class="stage-tag">Handicap</span>
+          </div>
+          <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
+        </div>
+        <h3>SESSAD · Foyer de la Couronne</h3>
+        <div class="place-row"><div class="place">Boé (47)</div><button type="button" class="learn-more-btn" aria-expanded="false">En savoir plus</button></div>
+        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Structure médico-sociale d'accompagnement du handicap tournée vers l'inclusion, l'autonomie et le respect du projet de vie.</div>
+        <div class="stage-details">
+          <ul>
+            <li>Accompagnement de personnes en situation de handicap dans leur projet de vie</li>
+            <li>Soins de réhabilitation, prévention et soutien à l'autonomie quotidienne</li>
+          </ul>
+          <span class="stage-takeaway">Acquis clés : accompagnement du handicap &amp; autonomie</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="stage-entry side-right reveal" data-year="2024" data-type="geriatrie" data-kw="relation pansements">
+      <span class="stage-dot" aria-hidden="true"></span>
+      <div class="stage-card">
+        <div class="stage-head">
+          <div class="stage-meta">
+            <span class="stage-date">2024 · S2 · 5 sem.</span>
+            <span class="stage-tag">Gériatrie</span>
+          </div>
+          <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
+        </div>
+        <h3>EHPAD</h3>
+        <div class="place-row"><div class="place">Port-Sainte-Marie (47)</div><button type="button" class="learn-more-btn" aria-expanded="false">En savoir plus</button></div>
+        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> EHPAD accueillant des personnes âgées en perte d'autonomie : soins d'hygiène et de confort, prévention des escarres et écoute attentive.</div>
+        <div class="stage-details">
+          <ul>
+            <li>Soins de nursing, hygiène, confort et prévention des escarres</li>
+            <li>Relation d'aide et maintien du lien social auprès des résidents</li>
+          </ul>
+          <span class="stage-takeaway">Acquis clés : nursing, confort &amp; écoute gériatrique</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="stage-entry side-left reveal" data-year="2024" data-type="chirurgie" data-kw="postop pluri">
+      <span class="stage-dot" aria-hidden="true"></span>
+      <div class="stage-card">
+        <div class="stage-head">
+          <div class="stage-meta">
+            <span class="stage-date">2024 · S2 · 5 sem.</span>
+            <span class="stage-tag">Chirurgie</span>
+          </div>
+          <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
+        </div>
+        <h3>Chirurgie orthopédique</h3>
+        <div class="place-row"><div class="place">CH Agen-Nérac (CHAN)</div><button type="button" class="learn-more-btn" aria-expanded="false">En savoir plus</button></div>
+        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Service de chirurgie orthopédique et traumatologique du CH Agen-Nérac (CHAN) : préparation opératoire, surveillance post-opératoire, antalgie et reprise de mobilité.</div>
+        <div class="stage-details">
+          <ul>
+            <li>Préparation pré-opératoire et surveillance post-opératoire (constantes, pansements, drains)</li>
+            <li>Évaluation et application des protocoles d'antalgie et aide à la mobilisation</li>
+          </ul>
+          <span class="stage-takeaway">Acquis clés : pré/post-opératoire, douleur &amp; surveillance</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="stage-entry side-right reveal" data-year="2024" data-type="geriatrie" data-kw="relation">
+      <span class="stage-dot" aria-hidden="true"></span>
+      <div class="stage-card">
+        <div class="stage-head">
+          <div class="stage-meta">
+            <span class="stage-date">2024 · S1 · 5 sem.</span>
+            <span class="stage-tag">Gériatrie</span>
+          </div>
+          <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
+        </div>
+        <h3>EHPAD · Les Remparts</h3>
+        <div class="place-row"><div class="place">Agen (47)</div><button type="button" class="learn-more-btn" aria-expanded="false">En savoir plus</button></div>
+        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> EHPAD à Agen (47), accompagnement quotidien des résidents dans le maintien des repères et les actes de la vie quotidienne.</div>
+        <div class="stage-details">
+          <ul>
+            <li>Premier contact avec les soins en gériatrie et traçabilité des observations</li>
+            <li>Accompagnement des résidents dans les actes de la vie quotidienne (AVQ)</li>
+          </ul>
+          <span class="stage-takeaway">Acquis clés : premiers soins en gériatrie &amp; vie quotidienne</span>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="competences">
+  <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">🩺 </span>Compétences Infirmières &amp; Outils</h2>
+  <div class="skills-grid">
+    <div class="skill-card reveal" data-kw="pansements etp postop">
+      <div class="skill-card-head">
+        <span class="skill-icon" aria-hidden="true">💉</span>
+        <h3>Actes techniques &amp; surveillance</h3>
+      </div>
+      <ul>
+        <li>Gestion d'un secteur de 4 à 6 patients en autonomie encadrée (stages S4–S5)</li>
+        <li>Pansements simples et complexes, injections (SC / IM / IV), pose de VVP et bilans sanguins</li>
+        <li>Surveillance glycémique, stylos / pompes à insuline, ECG et protocoles d'antalgie</li>
+        <li>Soins de nursing, prévention d'escarres et surveillance pré/post-opératoire</li>
+      </ul>
+    </div>
+    <div class="skill-card reveal" data-kw="etp relation">
+      <div class="skill-card-head">
+        <span class="skill-icon" aria-hidden="true">🤝</span>
+        <h3>Éducation &amp; relation de soin</h3>
+      </div>
+      <ul>
+        <li>Éducation thérapeutique du patient (diabète, traitements au long cours, prévention)</li>
+        <li>Relation d'aide et écoute active en psychiatrie infanto-juvénile, handicap et gériatrie</li>
+        <li>Accompagnement des familles et des proches aidants (oncologie ambulatoire, pédiatrie, libéral)</li>
+      </ul>
+    </div>
+    <div class="skill-card reveal" data-kw="pluri postop">
+      <div class="skill-card-head">
+        <span class="skill-icon" aria-hidden="true">💻</span>
+        <h3>DPI, transmissions &amp; sécurité</h3>
+      </div>
+      <ul>
+        <li>Pratique des dossiers patients informatisés (DxCare / Easily) et outils de suivi infirmier</li>
+        <li>Transmissions ciblées (DAR / SBAR) orales et écrites à l'équipe pluridisciplinaire</li>
+        <li>Application des protocoles d'hygiène, vigilances et calculs de doses (Bac Maths &amp; NSI)</li>
+      </ul>
+    </div>
+    <div class="skill-card reveal" data-kw="relation pluri">
+      <div class="skill-card-head">
+        <span class="skill-icon" aria-hidden="true">⭐</span>
+        <h3>Posture professionnelle &amp; langues</h3>
+      </div>
+      <ul>
+        <li>Ponctualité, rigueur d'exécution et sens des responsabilités</li>
+        <li>Empathie, adaptabilité et esprit d'équipe pluridisciplinaire</li>
+        <li>Anglais niveau B2 (lecture de protocoles et échanges professionnels)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="exp">
+  <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">💼 </span>Expérience Professionnelle</h2>
+  <div class="timeline">
+    <div class="tl-item reveal">
+      <span class="dot-marker" aria-hidden="true"></span>
+      <div class="date">Juil. / Août 2023 &amp; 2024</div>
+      <h3>Contrats étudiants — Manutentionnaire</h3>
+      <div class="place">Magasin Etam · Boé (47) • Rigueur logistique, gestion des flux de stock, tenue du rythme et travail d'équipe</div>
+    </div>
+  </div>
+</section>
+
+<section id="cap2027">
+  <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">🎯 </span>Cap 2027 · Mémoire (TFE) &amp; Projet Professionnel</h2>
+  <div class="cap-box reveal">
+    <p style="font-size:.94rem;color:#e2e8f0">Repères d'avancement de ma 3<sup>e</sup> année à l'IFSI Agen-Nérac et perspectives d'intégration en tant qu'IDE :</p>
+    <div class="cap-grid">
+      <div class="cap-item">
+        <span class="cap-status">En cours · S6</span>
+        <h3>Stage pré-professionnel</h3>
+        <p>Consolidation de l'autonomie clinique, de la priorisation des soins et de la posture soignante en pédiatrie.</p>
+      </div>
+      <div class="cap-item">
+        <span class="cap-status">En cours · Mémoire (TFE)</span>
+        <h3>Relation de confiance en oncologie ambulatoire</h3>
+        <p><strong>Question de départ :</strong> « En quoi le soin relationnel et la communication infirmière avec un patient atteint d'un cancer et de son proche aidant favorisent-ils l'instauration d'une relation de confiance en service de médecine ambulatoire ? »</p>
+        <p class="tfe-meta">Travail de groupe · dir. Mme Sandrine Fadda.</p>
+      </div>
+      <div class="cap-item">
+        <span class="cap-status done">Objectif Juillet 2027</span>
+        <h3>Diplôme d'État Infirmier (IDE)</h3>
+        <p>Disponible dès juillet 2027 pour une prise de poste IDE (ouvert au CAE et aux entretiens anticipés).</p>
+      </div>
+    </div>
+
+    <div class="project-box">
+      <div class="project-card">
+        <h3>Secteurs privilégiés</h3>
+        <p>Médecine &amp; suivi des pathologies chroniques (ETP), chirurgie, hôpital de jour / ambulatoire, HAD, structures médico-sociales ou exercice libéral après expérience hospitalière.</p>
+      </div>
+      <div class="project-card">
+        <h3>Mobilité &amp; Disponibilité</h3>
+        <p>Basé à Bajamont (47) avec <strong>permis B et véhicule personnel</strong>. Mobile sur le Lot-et-Garonne (47), le Tarn-et-Garonne (82) et la Nouvelle-Aquitaine.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="loisirs">
+  <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">🌊 </span>Loisirs &amp; Passions</h2>
+  <div class="qualities reveal">
+    <div class="quality p-diving" tabindex="0"><span class="q-emoji">🤿</span> Plongée sous-marine (Niveau 2)<span class="bubbles"><i></i><i></i><i></i></span></div>
+    <div class="quality p-photo" tabindex="0"><span class="q-emoji">📷</span> Photographie<span class="flash"></span></div>
+    <div class="quality p-meca" tabindex="0"><span class="q-emoji">🔧</span> Mécanique automobile<span class="gear">⚙️</span></div>
+    <div class="quality p-travel" tabindex="0"><span class="q-emoji">✈️</span> Voyages<span class="plane">✈️</span></div>
+    <div class="quality p-info" tabindex="0"><span class="q-emoji">🖥️</span> Informatique<span class="binary"><i>0</i><i>1</i><i>0</i><i>1</i><i>0</i><i>1</i></span><span class="cursor">_</span></div>
+  </div>
+</section>
+
+<button id="toTop" aria-label="Retour en haut" title="Retour en haut">↑</button>
+
+<footer>
+  <p>Titouan Rigal · Étudiant infirmier (IFSI Agen-Nérac) ·
+    <a href="tel:+33783448270">07 83 44 82 70</a> ·
+    <a href="mailto:rigal.titouan@gmail.com">rigal.titouan@gmail.com</a>
+  </p>
+</footer>
+
+<script>
+  // ===== Confort de lecture : Taille du texte (A+) & Thème Clair/Foncé =====
+  const fontSizeToggle = document.getElementById('fontSizeToggle');
+  const themeToggle = document.getElementById('themeToggle');
+
+  if (fontSizeToggle) {
+    fontSizeToggle.addEventListener('click', () => {
+      const enabled = document.documentElement.classList.toggle('large-text');
+      fontSizeToggle.classList.toggle('active', enabled);
+      fontSizeToggle.setAttribute('aria-pressed', String(enabled));
+      fontSizeToggle.textContent = enabled ? 'A- Normal' : 'A+ Texte';
+      updateScrollEffects();
+    });
+  }
+
+  if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+      const isLight = document.documentElement.classList.toggle('light-theme');
+      themeToggle.classList.toggle('active', isLight);
+      themeToggle.setAttribute('aria-pressed', String(isLight));
+      themeToggle.textContent = isLight ? '🌙 Foncé' : '☀️ Clair';
+    });
+  }
+
+  // ===== Menu mobile =====
+  const burgerBtn = document.getElementById('burgerBtn');
+  const navList = document.getElementById('navlinks');
+  burgerBtn.addEventListener('click', () => {
+    const isOpen = navList.classList.toggle('open');
+    burgerBtn.setAttribute('aria-expanded', String(isOpen));
+  });
+  navList.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navList.classList.remove('open');
+      burgerBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // ===== Impulsion interactive sur le logo infirmier =====
+  const nurseLogo = document.getElementById('nurseLogo');
+  nurseLogo.addEventListener('click', () => {
+    nurseLogo.classList.remove('pulse-click');
+    void nurseLogo.offsetWidth;
+    nurseLogo.classList.add('pulse-click');
+  });
+
+  // ===== Apparition au défilement =====
+  function revealVisibleElements() {
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    document.querySelectorAll('.reveal:not(.visible)').forEach(el => {
+      const r = el.getBoundingClientRect();
+      if (r.top < vh * 0.96 && r.bottom > 0) {
+        el.classList.add('visible');
+      }
+    });
+  }
+  if ('IntersectionObserver' in window) {
+    const revealObs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          revealObs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.05 });
+    document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+  } else {
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+  }
+  window.addEventListener('scroll', revealVisibleElements, { passive: true });
+  window.addEventListener('resize', revealVisibleElements, { passive: true });
+  requestAnimationFrame(revealVisibleElements);
+
+  // ===== Barre de progression globale + remplissage de la frise stages + retour en haut =====
+  const prog = document.createElement('div');
+  prog.id = 'scrollProgress';
+  document.body.prepend(prog);
+  const toTop = document.getElementById('toTop');
+  const stagesTimeline = document.getElementById('stagesTimeline');
+  const stagesProgress = document.getElementById('stagesProgress');
+
+  function updateScrollEffects() {
+    const h = document.documentElement;
+    const max = h.scrollHeight - h.clientHeight;
+    prog.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+    toTop.classList.toggle('show', h.scrollTop > 500);
+
+    if (stagesTimeline && stagesProgress) {
+      const rect = stagesTimeline.getBoundingClientRect();
+      const vh = window.innerHeight || document.documentElement.clientHeight;
+      const startLine = vh * 0.72;
+      const endLine = vh * 0.25;
+      const totalTravel = Math.max(1, rect.height + (startLine - endLine));
+      const traveled = startLine - rect.top;
+      const ratio = Math.min(1, Math.max(0, traveled / totalTravel));
+      stagesProgress.style.height = (ratio * 100).toFixed(1) + '%';
+    }
+  }
+  window.addEventListener('scroll', updateScrollEffects, { passive: true });
+  window.addEventListener('resize', updateScrollEffects, { passive: true });
+  updateScrollEffects();
+  toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  // ===== Lien de navigation actif =====
+  const navLinks = [...document.querySelectorAll('nav a[href^="#"]')];
+  const secObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+      }
+    });
+  }, { rootMargin: '-35% 0px -55% 0px' });
+  document.querySelectorAll('section[id]').forEach(s => secObs.observe(s));
+
+  // ===== Interactivité de la frise verticale des stages =====
+  const stageEntries = [...document.querySelectorAll('.stage-entry')];
+  const yearSelect = document.getElementById('yearFilterSelect');
+  const typeSelect = document.getElementById('typeFilterSelect');
+  const toggleAllBtn = document.getElementById('toggleAllStages');
+  const stagesCounter = document.getElementById('stagesCounter');
+  const resetStageFiltersBtn = document.getElementById('resetStageFilters');
+
+  function updateTimelineSides() {
+    let visibleIndex = 0;
+    stageEntries.forEach(entry => {
+      if (!entry.classList.contains('is-hidden')) {
+        entry.classList.toggle('side-left', visibleIndex % 2 === 0);
+        entry.classList.toggle('side-right', visibleIndex % 2 === 1);
+        visibleIndex++;
+      }
+    });
+    updateScrollEffects();
+  }
+
+  function resetAllStageFilters() {
+    if (yearSelect) yearSelect.value = 'all';
+    if (typeSelect) typeSelect.value = 'all';
+    applyStageFilters();
+  }
+
+  if (resetStageFiltersBtn) {
+    resetStageFiltersBtn.addEventListener('click', resetAllStageFilters);
+  }
+
+  let filterTransitionTimer = null;
+  let isInitialFilterRender = true;
+
+  function applyStageFilters() {
+    const activeYear = yearSelect ? yearSelect.value : 'all';
+    const activeType = typeSelect ? typeSelect.value : 'all';
+
+    if (yearSelect) yearSelect.classList.toggle('is-filtered', activeYear !== 'all');
+    if (typeSelect) typeSelect.classList.toggle('is-filtered', activeType !== 'all');
+
+    if (filterTransitionTimer) {
+      clearTimeout(filterTransitionTimer);
+      filterTransitionTimer = null;
+    }
+
+    const matchedEntries = [];
+    const unmatchedEntries = [];
+
+    stageEntries.forEach(entry => {
+      const matchYear = activeYear === 'all' || entry.dataset.year === activeYear;
+      const matchType = activeType === 'all' || entry.dataset.type === activeType;
+      if (matchYear && matchType) {
+        matchedEntries.push(entry);
+      } else {
+        unmatchedEntries.push(entry);
+      }
+    });
+
+    const visibleCount = matchedEntries.length;
+
+    if (stagesCounter) {
+      stagesCounter.textContent = visibleCount === 1 ? '1 stage affiché' : `${visibleCount} stages affichés`;
+    }
+    if (resetStageFiltersBtn) {
+      resetStageFiltersBtn.disabled = (activeYear === 'all' && activeType === 'all');
+    }
+
+    const finalizeVisibility = () => {
+      unmatchedEntries.forEach(entry => {
+        entry.classList.remove('is-entering', 'is-leaving');
+        entry.classList.add('is-hidden');
+      });
+
+      matchedEntries.forEach((entry, idx) => {
+        entry.classList.remove('is-hidden', 'is-leaving', 'is-entering');
+        entry.classList.add('visible');
+        if (!isInitialFilterRender) {
+          void entry.offsetWidth;
+          entry.style.animationDelay = `${Math.min(idx * 55, 280)}ms`;
+          entry.classList.add('is-entering');
+        }
+      });
+
+      let emptyBox = document.getElementById('stagesEmptyMsg');
+      if (visibleCount === 0) {
+        if (!emptyBox) {
+          emptyBox = document.createElement('div');
+          emptyBox.id = 'stagesEmptyMsg';
+          emptyBox.style.cssText = 'text-align:center;color:var(--muted);padding:1.8rem 1.2rem;background:var(--card);border-radius:var(--radius);border:1px dashed rgba(34,211,238,.28);display:flex;flex-direction:column;align-items:center;gap:.8rem;animation:stageEnter .32s ease both;';
+          const msgSpan = document.createElement('span');
+          msgSpan.textContent = "Aucun stage ne correspond à cette combinaison d'année et de typologie.";
+          const quickReset = document.createElement('button');
+          quickReset.type = 'button';
+          quickReset.className = 'filter-btn';
+          quickReset.textContent = 'Voir tous les stages';
+          quickReset.addEventListener('click', resetAllStageFilters);
+          emptyBox.append(msgSpan, quickReset);
+          stagesTimeline.appendChild(emptyBox);
+        }
+        emptyBox.style.display = 'flex';
+      } else if (emptyBox) {
+        emptyBox.style.display = 'none';
+      }
+
+      updateTimelineSides();
+      syncToggleAllLabel();
+
+      if (stagesTimeline) stagesTimeline.classList.add('is-filtering');
+      filterTransitionTimer = setTimeout(() => {
+        matchedEntries.forEach(entry => {
+          entry.classList.remove('is-entering');
+          entry.style.animationDelay = '';
+        });
+        if (stagesTimeline) stagesTimeline.classList.remove('is-filtering');
+        isInitialFilterRender = false;
+      }, 480);
+    };
+
+    const currentlyVisibleUnmatched = unmatchedEntries.filter(e => !e.classList.contains('is-hidden'));
+    if (!isInitialFilterRender && currentlyVisibleUnmatched.length > 0) {
+      currentlyVisibleUnmatched.forEach(entry => {
+        entry.classList.remove('is-entering');
+        entry.classList.add('is-leaving');
+      });
+      filterTransitionTimer = setTimeout(finalizeVisibility, 180);
+    } else {
+      finalizeVisibility();
+    }
+  }
+
+  if (yearSelect) {
+    yearSelect.addEventListener('change', applyStageFilters);
+    yearSelect.addEventListener('input', applyStageFilters);
+  }
+  if (typeSelect) {
+    typeSelect.addEventListener('change', applyStageFilters);
+    typeSelect.addEventListener('input', applyStageFilters);
+  }
+
+  function syncToggleAllLabel() {
+    const visibleCards = stageEntries
+      .filter(e => !e.classList.contains('is-hidden'))
+      .map(e => e.querySelector('.stage-card'));
+    const allCollapsed = visibleCards.length > 0 && visibleCards.every(c => c.classList.contains('collapsed'));
+    toggleAllBtn.textContent = allCollapsed ? 'Tout déplier' : 'Tout replier';
+  }
+
+  document.querySelectorAll('.stage-card').forEach(card => {
+    const btn = card.querySelector('.stage-toggle-btn');
+    const toggleCard = () => {
+      const isCollapsed = card.classList.toggle('collapsed');
+      if (btn) btn.setAttribute('aria-expanded', String(!isCollapsed));
+      syncToggleAllLabel();
+      setTimeout(updateScrollEffects, 360);
+    };
+    if (btn) {
+      btn.addEventListener('click', e => {
+        e.stopPropagation();
+        toggleCard();
+      });
+    }
+  });
+
+  toggleAllBtn.addEventListener('click', () => {
+    const visibleCards = stageEntries
+      .filter(e => !e.classList.contains('is-hidden'))
+      .map(e => e.querySelector('.stage-card'));
+    const shouldCollapse = !visibleCards.every(c => c.classList.contains('collapsed'));
+    visibleCards.forEach(c => {
+      c.classList.toggle('collapsed', shouldCollapse);
+      const btn = c.querySelector('.stage-toggle-btn');
+      if (btn) btn.setAttribute('aria-expanded', String(!shouldCollapse));
+    });
+    syncToggleAllLabel();
+    setTimeout(updateScrollEffects, 360);
+  });
+
+  const printPdfBtn = document.getElementById('printPdfBtn');
+  if (printPdfBtn) {
+    printPdfBtn.addEventListener('click', () => {
+      document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+      document.querySelectorAll('.stage-card.collapsed').forEach(c => c.classList.remove('collapsed'));
+      window.print();
+    });
+  }
+
+  const stageFocusObs = new IntersectionObserver(entries => {
+    entries.forEach(e => e.target.classList.toggle('in-focus', e.isIntersecting));
+  }, { rootMargin: '-40% 0px -40% 0px' });
+  stageEntries.forEach(el => stageFocusObs.observe(el));
+
+  applyStageFilters();
+
+  // ===== Effet halo curseur + tilt 3D subtil sur les cartes =====
+  if (matchMedia('(pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('.stage-card, .skill-card, .tl-item').forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const r = card.getBoundingClientRect();
+        const x = e.clientX - r.left;
+        const y = e.clientY - r.top;
+        card.style.setProperty('--mx', x + 'px');
+        card.style.setProperty('--my', y + 'px');
+        const rx = ((y / r.height) - .5) * -4;
+        const ry = ((x / r.width) - .5) * 4;
+        card.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = '';
+      });
+    });
+  }
+
+  // ===== Déclenchement des animations loisirs au clic/tap & clavier =====
+  document.querySelectorAll('.quality').forEach(q => {
+    const trigger = () => {
+      q.classList.remove('active-anim');
+      void q.offsetWidth;
+      q.classList.add('active-anim');
+      setTimeout(() => q.classList.remove('active-anim'), 1800);
+    };
+    q.addEventListener('click', trigger);
+    q.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        trigger();
+      }
+    });
+  });
+
+  // ===== Particules flottantes interactives dans le hero =====
+  const headerEl = document.querySelector('header');
+  if (headerEl && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const cvs = document.createElement('canvas');
+    cvs.id = 'particles';
+    headerEl.appendChild(cvs);
+    const ctx = cvs.getContext('2d');
+    let W, H, mouse = { x: -999, y: -999 };
+    const parts = [];
+
+    function resize() {
+      W = cvs.width = headerEl.offsetWidth;
+      H = cvs.height = headerEl.offsetHeight;
+    }
+    resize();
+    window.addEventListener('resize', resize);
+    headerEl.addEventListener('mousemove', e => {
+      const r = headerEl.getBoundingClientRect();
+      mouse.x = e.clientX - r.left;
+      mouse.y = e.clientY - r.top;
+    });
+    headerEl.addEventListener('mouseleave', () => { mouse.x = -999; mouse.y = -999; });
+
+    for (let i = 0; i < 48; i++) {
+      parts.push({
+        x: Math.random() * W, y: Math.random() * H,
+        r: Math.random() * 2.2 + .7,
+        vx: (Math.random() - .5) * .45, vy: (Math.random() - .5) * .45,
+        a: Math.random() * .5 + .2
+      });
+    }
+
+    (function anim() {
+      ctx.clearRect(0, 0, W, H);
+      for (let i = 0; i < parts.length; i++) {
+        const p = parts[i];
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < 0) p.x = W; if (p.x > W) p.x = 0;
+        if (p.y < 0) p.y = H; if (p.y > H) p.y = 0;
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(34,211,238,${p.a})`;
+        ctx.fill();
+
+        const dm = Math.hypot(p.x - mouse.x, p.y - mouse.y);
+        if (dm < 130) {
+          ctx.beginPath();
+          ctx.moveTo(p.x, p.y);
+          ctx.lineTo(mouse.x, mouse.y);
+          ctx.strokeStyle = `rgba(34,211,238,${(1 - dm / 130) * .28})`;
+          ctx.lineWidth = 1;
+          ctx.stroke();
+        }
+      }
+      requestAnimationFrame(anim);
+    })();
+  }
+
+  // ===== Bouton Contact =====
+  document.querySelectorAll('a[href="#contact"]').forEach(link => {
+    link.addEventListener('click', e => {
+      const target = document.getElementById('contact');
+      if (!target) return;
+      e.preventDefault();
+      const y = target.getBoundingClientRect().top + window.scrollY - 96;
+      window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+      target.style.transition = 'transform .3s ease, filter .3s ease';
+      target.style.transform = 'scale(1.04)';
+      target.style.filter = 'drop-shadow(0 0 14px rgba(34,211,238,.55))';
+      setTimeout(() => {
+        target.style.transform = '';
+        target.style.filter = '';
+      }, 900);
+    });
+  });
+
+  // ===== Boutons Copier (Téléphone & E-mail) =====
+  document.querySelectorAll('.copy-btn').forEach(btn => {
+    btn.addEventListener('click', async e => {
+      e.preventDefault();
+      e.stopPropagation();
+      const val = btn.dataset.copy;
+      if (!val) return;
+      try {
+        await navigator.clipboard.writeText(val);
+      } catch (_) {
+        const ta = document.createElement('textarea');
+        ta.value = val;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+      const prev = btn.textContent;
+      btn.textContent = 'Copié !';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.textContent = prev;
+        btn.classList.remove('copied');
+      }, 1600);
+    });
+  });
+
+
+
+  // ===== Bouton "En savoir plus" =====
+  document.querySelectorAll('.stage-card .learn-more-btn').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.preventDefault();
+      e.stopPropagation();
+      const card = btn.closest('.stage-card');
+      if (!card) return;
+      const infoEl = card.querySelector('.stage-place-info');
+      if (!infoEl) return;
+      const willOpen = infoEl.hidden;
+      infoEl.hidden = !willOpen;
+      btn.setAttribute('aria-expanded', String(willOpen));
+      btn.textContent = willOpen ? 'Réduire' : 'En savoir plus';
+      if (willOpen && card.classList.contains('collapsed')) {
+        card.classList.remove('collapsed');
+        const toggleBtn = card.querySelector('.stage-toggle-btn');
+        if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'true');
+        if (typeof syncToggleAllLabel === 'function') syncToggleAllLabel();
+      }
+      if (typeof updateScrollEffects === 'function') {
+        setTimeout(updateScrollEffects, 60);
+      }
+    });
+  });
+</script>
+</body>
+</html>
