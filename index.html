@@ -521,7 +521,11 @@
     transition:transform .2s,box-shadow .2s;cursor:pointer;user-select:none;
   }
   .quality:hover, .quality.active-anim{transform:scale(1.07);box-shadow:0 0 20px rgba(34,211,238,.3)}
-  .q-emoji{display:inline-block;transition:transform .3s}
+  .q-emoji{display:inline-block;transition:transform .3s;animation:hobby-idle 3.2s ease-in-out infinite}
+  @keyframes hobby-idle{
+    0%,100%{transform:translateY(0) scale(1)}
+    50%{transform:translateY(-2px) scale(1.05)}
+  }
 
   @keyframes dive-bob{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-6px) rotate(-8deg)}}
   @keyframes bubble-rise{
@@ -1165,7 +1169,6 @@
     html{
       background:#ffffff !important;
       width:210mm !important;
-      height:297mm !important;
       margin:0 !important;
       padding:0 !important;
       font-size:100% !important;
@@ -1174,9 +1177,8 @@
       background:#ffffff !important;
       color:#0f172a !important;
       width:210mm !important;
-      height:297mm !important;
-      max-height:297mm !important;
-      overflow:hidden !important;
+      min-height:auto !important;
+      overflow:visible !important;
       margin:0 !important;
       padding:7.5mm 8.5mm !important;
       font-size:8pt !important;
@@ -1668,6 +1670,8 @@
     <div class="badges">
       <span class="badge"><span class="screen-emoji" aria-hidden="true">📍 </span>47480 Bajamont</span>
       <span class="badge"><span class="screen-emoji" aria-hidden="true">🚗 </span>Permis B • Véhicule personnel</span>
+      <span class="badge"><span class="screen-emoji" aria-hidden="true">🩺 </span>AFGSU Niveau 2</span>
+      <span class="badge"><span class="screen-emoji" aria-hidden="true">🏅 </span>Équivalence Aide-Soignant</span>
       <span class="badge"><span class="screen-emoji" aria-hidden="true">🇬🇧 </span>Anglais B2</span>
       <span class="badge"><span class="screen-emoji" aria-hidden="true">🎓 </span>20 ans</span>
     </div>
@@ -1677,8 +1681,8 @@
         <button class="copy-btn" type="button" data-copy="07 83 44 82 70" aria-label="Copier le numéro de téléphone">Copier</button>
       </span>
       <span class="contact-item">
-        <a class="contact-main" href="mailto:titouan@les3voleurs.fr"><span class="screen-emoji" aria-hidden="true">✉️ </span>titouan@les3voleurs.fr</a>
-        <button class="copy-btn" type="button" data-copy="titouan@les3voleurs.fr" aria-label="Copier l'adresse e-mail">Copier</button>
+        <a class="contact-main" href="mailto:rigal.titouan@gmail.com"><span class="screen-emoji" aria-hidden="true">✉️ </span>rigal.titouan@gmail.com</a>
+        <button class="copy-btn" type="button" data-copy="rigal.titouan@gmail.com" aria-label="Copier l'adresse e-mail">Copier</button>
       </span>
       <button type="button" id="printPdfBtn" class="print-only-btn pdf-btn">📄 Télécharger le CV PDF</button>
     </div>
@@ -1687,12 +1691,17 @@
 </header>
 
 <section id="formation">
-  <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">🎓 </span>Formation</h2>
+  <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">🎓 </span>Formation &amp; Attestations</h2>
   <div class="timeline">
     <div class="tl-item reveal">
       <div class="date">2024 – 2027</div>
-      <h3>Diplôme d'État Infirmier</h3>
-      <div class="place">IFSI Nouvelle-Aquitaine · site Agen-Nérac</div>
+      <h3>Diplôme d'État Infirmier (3<sup>e</sup> année en cours)</h3>
+      <div class="place">IFSI Nouvelle-Aquitaine · site Agen-Nérac • Équivalence Aide-Soignant validée (1<sup>re</sup> année)</div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="date">Cursus IFSI</div>
+      <h3>AFGSU Niveau 2 (Attestation de Formation aux Gestes et Soins d'Urgence)</h3>
+      <div class="place">Prise en charge des urgences vitales et potentielles en milieu de soins</div>
     </div>
     <div class="tl-item reveal">
       <div class="date">2024</div>
@@ -1757,21 +1766,20 @@
       <span class="stage-dot" aria-hidden="true"></span>
       <div class="stage-card">
         <div class="stage-head">
-          <div class="stage-meta"><span class="stage-date">2027 · S6 · 5 sem.</span>
+          <div class="stage-meta"><span class="stage-date">2027 · S6 · 5 sem. · À venir</span>
             <span class="stage-tag">Pédiatrie</span></div>
           <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
         </div>
-        <h3>Pédiatrie</h3>
+        <h3>Pédiatrie (Stage programmé)</h3>
         <div class="place-row"><div class="place">CH Agen-Nérac (CHAN)</div><button type="button" class="learn-more-btn" aria-expanded="false">En savoir plus</button></div>
-        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Service hospitalier pédiatrique du Centre Hospitalier d'Agen-Nérac (CHAN), prenant en charge des nourrissons, enfants et adolescents en hospitalisation. Le soin y combine surveillance clinique adaptée à l'enfant, gestion de la douleur et accompagnement bienveillant des parents tout au long du séjour.</div>
+        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Service hospitalier pédiatrique du Centre Hospitalier d'Agen-Nérac (CHAN), accueillant des nourrissons, enfants et adolescents en hospitalisation. Objectifs ciblés : surveillance clinique pédiatrique, évaluation de la douleur et accompagnement des parents.</div>
         <div class="stage-details">
           <ul>
-            <li>Prise en charge globale d'enfants et d'adolescents hospitalisés</li>
-            <li>Soins techniques pédiatriques, surveillance clinique et gestion de la douleur</li>
-            <li>Accueil, relation d'aide et accompagnement des parents et de la famille</li>
-            <li>Collaboration en équipe pluridisciplinaire (pédiatres, puéricultrices, auxiliaires)</li>
+            <li>Objectif : consolidation des soins pédiatriques et de la surveillance clinique</li>
+            <li>Objectif : adaptation de la communication et de la gestion de la douleur à l'enfant</li>
+            <li>Objectif : accueil et soutien de l'enfant et de sa famille en équipe soignante</li>
           </ul>
-          <span class="stage-takeaway">Acquis clés : soins pédiatriques, douleur &amp; accompagnement familial</span>
+          <span class="stage-takeaway">Stage à venir (S6) : soins pédiatriques, douleur &amp; accompagnement familial</span>
         </div>
       </div>
     </article>
@@ -1789,10 +1797,10 @@
         <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Cabinet infirmier libéral de proximité à Montaigu-de-Quercy (82), au cœur d'un bassin de vie rural. La prise en charge s'inscrit dans un suivi au long cours des patients, avec une forte dimension de prévention, d'éducation thérapeutique, d'autonomie et de lien avec les médecins traitants.</div>
         <div class="stage-details">
           <ul>
-            <li>Soins en cabinet : consultations de soins, pansements et injections</li>
-            <li>Autonomie de pratique et gestion de la relation avec les patients</li>
-            <li>Éducation thérapeutique et prévention en structure libérale de proximité</li>
-            <li>Coordination avec les médecins traitants et les autres professionnels de santé</li>
+            <li>Soins en cabinet : consultations de soins, pansements simples et complexes, injections</li>
+            <li>Organisation de tournée, autonomie progressive et relation éducative au domicile</li>
+            <li>Éducation thérapeutique et prévention auprès de patients chroniques</li>
+            <li>Coordination avec les médecins traitants et les acteurs du soin de ville</li>
           </ul>
           <span class="stage-takeaway">Acquis clés : autonomie, pansements, injections &amp; coordination</span>
         </div>
@@ -1812,10 +1820,10 @@
         <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Service de médecine spécialisée en endocrinologie et maladies métaboliques au CH Agen-Nérac (CHAN), accueillant des patients atteints de diabète, de troubles thyroïdiens ou d'obésité. La prise en charge associe surveillance clinique rigoureuse, prévention des hypoglycémies et éducation thérapeutique du patient (ETP).</div>
         <div class="stage-details">
           <ul>
-            <li>Prise en charge de patients diabétiques, obèses et thyroïdiens</li>
-            <li>Participation à l'éducation thérapeutique du patient (ETP)</li>
-            <li>Gestion des hypoglycémies et suivi glycémique</li>
-            <li>Travail en équipe pluridisciplinaire</li>
+            <li>Suivi de patients diabétiques, obèses et thyroïdiens avec adaptation de surveillance</li>
+            <li>Participation à l'éducation thérapeutique du patient (ETP) et utilisation de stylos / pompes à insuline</li>
+            <li>Prévention et prise en charge des hypoglycémies, bilans glycémiques et constantes</li>
+            <li>Coordination avec médecins, diététiciens et équipe soignante</li>
           </ul>
           <span class="stage-takeaway">Acquis clés : suivi glycémique, hypoglycémies &amp; ETP</span>
         </div>
@@ -1826,18 +1834,18 @@
       <span class="stage-dot" aria-hidden="true"></span>
       <div class="stage-card">
         <div class="stage-head">
-          <div class="stage-meta"><span class="stage-date">2025 · S4 · 5 sem.</span>
+          <div class="stage-meta"><span class="stage-date">2025 · S3 · 5 sem.</span>
             <span class="stage-tag">Psychiatrie</span></div>
           <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
         </div>
         <h3>Psychiatrie infanto-juvénile</h3>
         <div class="place-row"><div class="place">CADS de la Candélie, Agen</div><button type="button" class="learn-more-btn" aria-expanded="false">En savoir plus</button></div>
-        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Service d'hospitalisation intrahospitalier de psychiatrie infanto-juvénile rattaché au CADS de la Candélie à Agen. La prise en charge s'inscrit dans un cadre hospitalier à temps complet, privilégiant la relation thérapeutique, l'observation du développement, la sécurité et l'accompagnement global de l'enfant et de sa famille en coordination pluri-professionnelle.</div>
+        <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Unité d'hospitalisation temps plein de psychiatrie infanto-juvénile rattachée au CADS de la Candélie à Agen. La prise en charge privilégie la relation thérapeutique, l'observation clinique, la sécurité et l'accompagnement de l'enfant et de sa famille en équipe pluri-professionnelle.</div>
         <div class="stage-details">
           <ul>
-            <li>Prise en charge d'enfants en service d'hospitalisation intrahospitalier</li>
-            <li>Approche relationnelle et thérapeutique adaptée au public pédiatrique</li>
-            <li>Travail en équipe soignante pluri-professionnelle</li>
+            <li>Accompagnement d'enfants en unité d'hospitalisation temps plein</li>
+            <li>Entretiens cliniques, relation d'aide et activités thérapeutiques adaptées</li>
+            <li>Transmissions et travail en équipe pluri-professionnelle</li>
           </ul>
           <span class="stage-takeaway">Acquis clés : relation d'aide &amp; approche pédiatrique</span>
         </div>
@@ -1848,7 +1856,7 @@
       <span class="stage-dot" aria-hidden="true"></span>
       <div class="stage-card">
         <div class="stage-head">
-          <div class="stage-meta"><span class="stage-date">2025 · S3 · 3 sem.</span>
+          <div class="stage-meta"><span class="stage-date">2025 · S3 · 5 sem.</span>
             <span class="stage-tag">Handicap</span></div>
           <button type="button" class="stage-toggle-btn" aria-expanded="true" aria-label="Afficher ou masquer les détails du stage"><span class="stage-expand-hint">Détails</span><span class="stage-chevron" aria-hidden="true">▾</span></button>
         </div>
@@ -1857,8 +1865,8 @@
         <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Établissement et service médico-social d'accompagnement du handicap à Boé (47), tourné vers l'inclusion et le soutien au quotidien. La prise en charge met l'accent sur l'autonomie, l'adaptation à l'environnement et le respect du rythme et du projet de chaque personne accompagnée.</div>
         <div class="stage-details">
           <ul>
-            <li>Accompagnement de personnes en situation de handicap</li>
-            <li>Soins de réhabilitation et soutien à l'autonomie</li>
+            <li>Accompagnement de personnes en situation de handicap dans leur projet de vie</li>
+            <li>Soins de réhabilitation, prévention et soutien à l'autonomie quotidienne</li>
           </ul>
           <span class="stage-takeaway">Acquis clés : accompagnement du handicap &amp; autonomie</span>
         </div>
@@ -1878,8 +1886,8 @@
         <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Établissement d'Hébergement pour Personnes Âgées Dépendantes à Port-Sainte-Marie (47), lieu de vie collectif de personnes âgées en perte d'autonomie. La prise en charge repose sur les soins d'hygiène et de confort, la préservation de l'autonomie résiduelle et une relation d'aide attentive.</div>
         <div class="stage-details">
           <ul>
-            <li>Soins de nursing, hygiène et confort</li>
-            <li>Relation d'aide auprès des résidents</li>
+            <li>Soins de nursing, hygiène, confort et prévention des escarres</li>
+            <li>Relation d'aide et maintien du lien social auprès des résidents</li>
           </ul>
           <span class="stage-takeaway">Acquis clés : nursing, confort &amp; écoute gériatrique</span>
         </div>
@@ -1899,8 +1907,8 @@
         <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Service de chirurgie orthopédique et traumatologique du CH Agen-Nérac (CHAN), accueillant des patients avant et après intervention chirurgicale ou traumatisme. La prise en charge s'articule autour de la préparation opératoire, de la surveillance post-opératoire, du contrôle de la douleur et de la reprise de la mobilité.</div>
         <div class="stage-details">
           <ul>
-            <li>Soins pré et post-opératoires</li>
-            <li>Surveillance clinique et gestion de la douleur</li>
+            <li>Préparation pré-opératoire et surveillance post-opératoire (constantes, pansements, drains)</li>
+            <li>Évaluation et application des protocoles d'antalgie et aide à la mobilisation</li>
           </ul>
           <span class="stage-takeaway">Acquis clés : pré/post-opératoire, douleur &amp; surveillance</span>
         </div>
@@ -1920,8 +1928,8 @@
         <div class="stage-place-info" hidden><strong>Lieu &amp; prise en charge :</strong> Établissement d'Hébergement pour Personnes Âgées Dépendantes à Agen (47), accompagnant des résidents vieillissants au quotidien. La prise en charge valorise le maintien des repères, l'aide aux actes de la vie quotidienne et l'écoute dans un cadre de vie durable.</div>
         <div class="stage-details">
           <ul>
-            <li>Premier contact avec les soins en gériatrie</li>
-            <li>Accompagnement des résidents dans les actes de la vie quotidienne</li>
+            <li>Premier contact avec les soins en gériatrie et traçabilité des observations</li>
+            <li>Accompagnement des résidents dans les actes de la vie quotidienne (AVQ)</li>
           </ul>
           <span class="stage-takeaway">Acquis clés : premiers soins en gériatrie &amp; vie quotidienne</span>
         </div>
@@ -1931,18 +1939,18 @@
 </section>
 
 <section id="competences">
-  <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">🩺 </span>Compétences Infirmières</h2>
+  <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">🩺 </span>Compétences Infirmières &amp; Outils</h2>
   <div class="skills-grid">
     <div class="skill-card reveal" data-kw="pansements etp postop">
       <div class="skill-card-head">
         <span class="skill-icon" aria-hidden="true">💉</span>
-        <h3>Soins techniques</h3>
+        <h3>Actes techniques &amp; surveillance</h3>
       </div>
       <ul>
-        <li>Soins de nursing et hygiène</li>
-        <li>Préparation et administration des traitements</li>
-        <li>Surveillance des constantes vitales et glycémiques</li>
-        <li>Soins pré et post-opératoires</li>
+        <li>Gestion d'un secteur de 4 à 6 patients en autonomie encadrée (stage S4–S5)</li>
+        <li>Pansements simples et complexes, injections (SC / IM / IV), pose de VVP et bilans sanguins</li>
+        <li>Surveillance glycémique, stylos / pompes à insuline, ECG et protocoles d'antalgie</li>
+        <li>Soins de nursing, prévention d'escarres et surveillance pré/post-opératoire</li>
       </ul>
     </div>
     <div class="skill-card reveal" data-kw="etp relation">
@@ -1951,55 +1959,48 @@
         <h3>Éducation &amp; relation de soin</h3>
       </div>
       <ul>
-        <li>Éducation thérapeutique du patient (ETP)</li>
-        <li>Relation d'aide et soutien psychologique</li>
-        <li>Accompagnement du patient et de l'entourage</li>
+        <li>Éducation thérapeutique du patient (diabète, traitements au long cours, prévention)</li>
+        <li>Relation d'aide et écoute active en psychiatrie infanto-juvénile, handicap et gériatrie</li>
+        <li>Accompagnement des familles et des aidants (pédiatrie, libéral, EHPAD)</li>
       </ul>
     </div>
     <div class="skill-card reveal" data-kw="pluri postop">
       <div class="skill-card-head">
-        <span class="skill-icon" aria-hidden="true">👥</span>
-        <h3>Travail en équipe</h3>
+        <span class="skill-icon" aria-hidden="true">💻</span>
+        <h3>Dossiers patients informatisés (DPI) &amp; coordination</h3>
       </div>
       <ul>
-        <li>Transmission ciblée orale et écrite</li>
-        <li>Collaboration en équipe pluridisciplinaire</li>
-        <li>Respect des protocoles et vigilance clinique</li>
+        <li>Pratique des DPI hospitaliers (DxCare / Easily) et outils de suivi infirmier en stage</li>
+        <li>Transmissions ciblées (DAR / SBAR) orales et écrites à l'équipe pluridisciplinaire</li>
+        <li>Application des protocoles d'hygiène, vigilances et calculs de doses (ex-Bac Maths &amp; NSI)</li>
       </ul>
     </div>
     <div class="skill-card reveal" data-kw="relation pluri">
       <div class="skill-card-head">
         <span class="skill-icon" aria-hidden="true">⭐</span>
-        <h3>Qualités personnelles</h3>
+        <h3>Posture professionnelle &amp; langues</h3>
       </div>
       <ul>
-        <li>Ponctuel et rigoureux</li>
-        <li>Empathique et à l'écoute</li>
-        <li>Curieux et adaptable</li>
-        <li>Esprit d'équipe</li>
-        <li>Anglais niveau B2</li>
+        <li>Ponctualité, rigueur d'exécution et sens des responsabilités</li>
+        <li>Empathie, adaptabilité et esprit d'équipe</li>
+        <li>Anglais niveau B2 (lecture de protocoles et échanges professionnels)</li>
       </ul>
     </div>
   </div>
 </section>
 
 <section id="exp">
-  <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">💼 </span>Expérience Professionnelle</h2>
+  <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">💼 </span>Expérience &amp; Certifications</h2>
   <div class="timeline">
     <div class="tl-item reveal">
       <div class="date">Juil. / Août 2023 &amp; 2024</div>
-      <h3>Contrats étudiant Manutentionnaire</h3>
-      <div class="place">Magasin Etam · Boé (47)</div>
+      <h3>Contrats étudiants — Manutentionnaire</h3>
+      <div class="place">Magasin Etam · Boé (47) • Rigueur logistique, gestion des flux de stock et travail d'équipe en rythme soutenu</div>
     </div>
     <div class="tl-item reveal">
-      <div class="date">Déc. 2020</div>
-      <h3>Stage · Mécanique automobile</h3>
-      <div class="place">Garage Nicol'Auto</div>
-    </div>
-    <div class="tl-item reveal">
-      <div class="date">Déc. 2019</div>
-      <h3>Stage · Informatique</h3>
-      <div class="place">Groupe SBSR</div>
+      <div class="date">Attestations &amp; Outils</div>
+      <h3>AFGSU Niveau 2 · Équivalence Aide-Soignant · DPI &amp; Suite Numérique</h3>
+      <div class="place">Maîtrise des dossiers patients informatisés (DxCare / Easily), tableurs et outils numériques (Bac NSI)</div>
     </div>
   </div>
 </section>
@@ -2007,7 +2008,7 @@
 <section id="loisirs">
   <h2 class="section-title reveal"><span class="screen-emoji" aria-hidden="true">🌊 </span>Loisirs &amp; Passions</h2>
   <div class="qualities reveal">
-    <div class="quality p-diving" tabindex="0"><span class="q-emoji">🤿</span> Plongée sous-marine (N 2)<span class="bubbles"><i></i><i></i><i></i></span></div>
+    <div class="quality p-diving" tabindex="0"><span class="q-emoji">🤿</span> Plongée sous-marine (Niveau 2)<span class="bubbles"><i></i><i></i><i></i></span></div>
     <div class="quality p-photo" tabindex="0"><span class="q-emoji">📷</span> Photographie<span class="flash"></span></div>
     <div class="quality p-meca" tabindex="0"><span class="q-emoji">🔧</span> Mécanique automobile<span class="gear">⚙️</span></div>
     <div class="quality p-travel" tabindex="0"><span class="q-emoji">✈️</span> Voyages<span class="plane">✈️</span></div>
@@ -2045,7 +2046,7 @@
 <footer>
   <p>Titouan Rigal · Étudiant infirmier ·
     <a href="tel:+33783448270">07 83 44 82 70</a> ·
-    <a href="mailto:titouan@les3voleurs.fr">titouan@les3voleurs.fr</a>
+    <a href="mailto:rigal.titouan@gmail.com">rigal.titouan@gmail.com</a>
   </p>
 </footer>
 
