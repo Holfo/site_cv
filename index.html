@@ -871,9 +871,7 @@
     nav ul.open{display:flex}
     .burger{display:block}
   }
-  @media (prefers-reduced-motion:reduce){
-    *, *::before, *::after{animation:none !important;transition:none !important}
-  }
+
 
   /* ================= PRINT ================= */
   @media print{
@@ -1813,7 +1811,7 @@
   applyStageFilters();
 
   // ===== Effet halo curseur + tilt 3D subtil sur les cartes =====
-  if (matchMedia('(pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  if (matchMedia('(pointer: fine)').matches) {
     document.querySelectorAll('.stage-card, .skill-card, .tl-item').forEach(card => {
       card.addEventListener('mousemove', e => {
         const r = card.getBoundingClientRect();
@@ -1850,7 +1848,8 @@
 
   // ===== Particules flottantes interactives dans le hero =====
   const headerEl = document.querySelector('header');
-  if (headerEl && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  function initParticles() {
+    if (!headerEl || document.getElementById('particles')) return;
     const cvs = document.createElement('canvas');
     cvs.id = 'particles';
     headerEl.appendChild(cvs);
@@ -1906,6 +1905,7 @@
       requestAnimationFrame(anim);
     })();
   }
+  initParticles();
 
   // ===== Bouton Contact =====
   document.querySelectorAll('a[href="#contact"]').forEach(link => {
