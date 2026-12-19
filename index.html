@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Titouan Rigal · CV Infirmier</title>
-<meta name="description" content="CV dynamique de Titouan Rigal, étudiant infirmier en 3e année à l'IFSI Agen-Nérac (promotion 2024–2027). Diplôme visé : Déc. 2027 · S1–S5 validés (S6 à venir) (IDE / CAE).">
+<meta name="description" content="CV dynamique de Titouan Rigal, étudiant infirmier en 3e année à l'IFSI Agen-Nérac (promotion 2024–2027). Diplôme visé : Déc. 2027 · S1–S5 validés (S6 à venir) (IDE).">
 <meta name="theme-color" content="#0b1220">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3CradialGradient id='g' cx='32%25' cy='28%25' r='72%25'%3E%3Cstop offset='0%25' stop-color='%2322d3ee'/%3E%3Cstop offset='50%25' stop-color='%230e7490'/%3E%3Cstop offset='100%25' stop-color='%23082f49'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='30' fill='url(%23g)'/%3E%3Crect x='26' y='15' width='12' height='34' rx='3' fill='%23fff'/%3E%3Crect x='15' y='26' width='34' height='12' rx='3' fill='%23fff'/%3E%3Cpath d='M10 32h11l3-7 4 14 4-15 4 11 3-3h15' fill='none' stroke='%230f172a' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M10 32h11l3-7 4 14 4-15 4 11 3-3h15' fill='none' stroke='%2322d3ee' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <meta property="og:type" content="profile">
@@ -1557,7 +1557,13 @@
   /* ================= IMPRESSION / EXPORT PDF (2 PAGES A4 OPTIMISÉES) ================= */
   @page {
     size: A4 portrait;
-    margin: 9mm 8.5mm 9mm 8.5mm;
+    margin: 0;
+    @top-left { content: none; }
+    @top-center { content: none; }
+    @top-right { content: none; }
+    @bottom-left { content: none; }
+    @bottom-center { content: none; }
+    @bottom-right { content: none; }
   }
 
   @media print {
@@ -1575,7 +1581,7 @@
       font-size: 8.2pt !important;
       line-height: 1.28 !important;
       margin: 0 !important;
-      padding: 0 !important;
+      padding: 9mm 8.5mm 9mm 8.5mm !important;
       width: 100% !important;
       overflow: visible !important;
       height: auto !important;
@@ -2262,7 +2268,7 @@
 <header id="top">
   <div class="availability-pill">
     <span class="status-dot" aria-hidden="true"></span>
-    Diplôme visé : Déc. 2027 · S1–S5 validés (S6 à venir) (IDE) · Ouvert au CAE &amp; entretiens anticipés
+    Diplôme visé : Déc. 2027 · S1–S5 validés (S6 à venir) (IDE) · Ouvert aux entretiens anticipés
   </div>
 
   <button class="avatar" id="nurseLogo" type="button" aria-label="Logo infirmier de Titouan Rigal · cliquer pour animer le pouls" title="Cliquer pour activer l'impulsion">
@@ -2296,7 +2302,7 @@
     <h1>Titouan Rigal</h1>
     <p class="tagline">Étudiant infirmier · 3<sup>e</sup> année (S5·S6) • IFSI Agen-Nérac • Promotion 2024–2027</p>
     <p class="hero-summary">
-      En <strong>3<sup>e</sup> année d'études infirmières</strong>, je consolide mon autonomie clinique en vue d'une <strong>prise de poste IDE en décembre 2027</strong> (ouvert au <strong>CAE</strong> et aux entretiens anticipés). Mon parcours articule soins techniques, <strong>suivi des pathologies chroniques (ETP)</strong> et <strong>relation d'aide</strong>, avec la rigueur et l'aisance numérique issues de mon bac <strong>Maths &amp; NSI</strong>.
+      En <strong>3<sup>e</sup> année d'études infirmières</strong>, je consolide mon autonomie clinique en vue d'une <strong>prise de poste IDE en décembre 2027</strong> (ouvert aux entretiens anticipés). Mon parcours articule soins techniques, <strong>suivi des pathologies chroniques (ETP)</strong> et <strong>relation d'aide</strong>, avec la rigueur et l'aisance numérique issues de mon bac <strong>Maths &amp; NSI</strong>.
     </p>
 
     <div class="kpi-strip" aria-label="Repères clés du parcours clinique">
@@ -2314,7 +2320,7 @@
       </div>
       <div class="kpi-card">
         <span class="kpi-val">Déc. 2027</span>
-        <span class="kpi-lbl">Diplôme d'État · Ouvert CAE</span>
+        <span class="kpi-lbl">Diplôme d'État · Objectif IDE</span>
       </div>
     </div>
 
@@ -2344,25 +2350,24 @@
 </header>
 
 <main id="main-content">
-        <section id="recruteur-cae" class="cae-summary reveal" aria-label="Synthèse recruteur et CAE">
+        <section id="recruteur-cae" class="cae-summary reveal" aria-label="Synthèse recruteur">
       <div class="recruiter-card" id="recruiterCard">
         <div class="recruiter-accent-bar" aria-hidden="true"></div>
 
         <div class="recruiter-top">
           <div class="recruiter-heading">
             <span class="recruiter-eyebrow"><span class="rec-dot" aria-hidden="true"></span>Espace Recruteur · Lecture rapide</span>
-            <h2 class="recruiter-title">Synthèse Recruteur · CAE &amp; Prise de poste IDE</h2>
+            <h2 class="recruiter-title">Synthèse Recruteur · Prise de poste IDE</h2>
           </div>
 
           <div class="recruiter-tabs" role="tablist" aria-label="Choisir l'angle de lecture recruteur">
             <button type="button" class="recruiter-tab is-active" role="tab" aria-selected="true" data-rec-tab="global">Vue globale</button>
-            <button type="button" class="recruiter-tab" role="tab" aria-selected="false" data-rec-tab="cae">Focus CAE</button>
             <button type="button" class="recruiter-tab" role="tab" aria-selected="false" data-rec-tab="ide">Poste IDE 2027</button>
           </div>
         </div>
 
         <p class="recruiter-pitch" id="recruiterPitch" aria-live="polite">
-          <strong>Profil opérationnel en fin de cursus :</strong> étudiant infirmier en 3<sup>e</sup> année (<strong>S1–S5 validés</strong>, 45 semaines de stages cliniques déjà réalisées et stage S6 en pédiatrie prévu en 2027). Disponible dès maintenant pour un <strong>Contrat d'Allocation d'Études (CAE)</strong> ou des entretiens anticipés en vue d'une prise de poste IDE en <strong>décembre 2027</strong>.
+          <strong>Profil opérationnel en fin de cursus :</strong> étudiant infirmier en 3<sup>e</sup> année (<strong>S1–S5 validés</strong>, 45 semaines de stages cliniques déjà réalisées et stage S6 en pédiatrie prévu en 2027). Disponible dès maintenant pour des entretiens anticipés en vue d'une prise de poste IDE en <strong>décembre 2027</strong>.
         </p>
 
         <div class="recruiter-grid">
@@ -2394,7 +2399,7 @@
         <div class="recruiter-footer">
           <span class="recruiter-note">📁 Références et portfolios de stage disponibles sur entretien.</span>
           <div class="recruiter-actions">
-            <a class="rec-btn rec-btn-primary" href="mailto:rigal.titouan@gmail.com?subject=Candidature%20%2F%20CAE%20%E2%80%94%20Titouan%20Rigal">✉️ Proposer un entretien / CAE</a>
+            <a class="rec-btn rec-btn-primary" href="mailto:rigal.titouan@gmail.com?subject=Candidature%20%E2%80%94%20Titouan%20Rigal">✉️ Proposer un entretien</a>
             <a class="rec-btn rec-btn-ghost" href="#stages">🏥 Voir les 8 stages</a>
             <a class="rec-btn rec-btn-ghost" href="#cap2027">🎯 Cap 2027</a>
           </div>
@@ -2782,7 +2787,7 @@
         <div class="cap-item is-featured">
           <span class="cap-status done">Objectif Décembre 2027</span>
           <h3>Diplôme d'État Infirmier (IDE)</h3>
-          <p>Diplôme visé : Déc. 2027 · S1–S5 validés (S6 à venir) pour une prise de poste IDE (ouvert au CAE et aux entretiens anticipés).</p>
+          <p>Diplôme visé : Déc. 2027 · S1–S5 validés (S6 à venir) pour une prise de poste IDE (ouvert aux entretiens anticipés).</p>
         </div>
       </div>
 
@@ -3449,8 +3454,7 @@
   const recruiterPitch = document.getElementById('recruiterPitch');
   const recruiterTabs = [...document.querySelectorAll('.recruiter-tab')];
   const RECRUITER_PITCHES = {
-    global: '<strong>Profil opérationnel en fin de cursus :</strong> étudiant infirmier en 3<sup>e</sup> année (<strong>S1–S5 validés</strong>, 45 semaines de stages cliniques déjà réalisées et stage S6 en pédiatrie prévu en 2027). Disponible dès maintenant pour un <strong>Contrat d\'Allocation d\'Études (CAE)</strong> ou des entretiens anticipés en vue d\'une prise de poste IDE en <strong>décembre 2027</strong>.',
-    cae: '<strong>Ouvert au Contrat d\'Allocation d\'Études (CAE) :</strong> engagement serein et durable sur le bassin <strong>Agen / CHAN (47) et Tarn-et-Garonne (82)</strong>. Parcours déjà éprouvé au CH Agen-Nérac (Endocrinologie, Chirurgie orthopédique, Pédiatrie S6), avec équivalence Aide-Soignant validée et AFGSU 2.',
+    global: '<strong>Profil opérationnel en fin de cursus :</strong> étudiant infirmier en 3<sup>e</sup> année (<strong>S1–S5 validés</strong>, 45 semaines de stages cliniques déjà réalisées et stage S6 en pédiatrie prévu en 2027). Disponible dès maintenant pour des entretiens anticipés en vue d\'une prise de poste IDE en <strong>décembre 2027</strong>.',
     ide: '<strong>Prêt pour une intégration rapide dès décembre 2027 :</strong> gestion d\'un secteur de <strong>4 à 6 patients</strong> en autonomie encadrée, appétence forte pour la <strong>médecine spécialisée, les pathologies chroniques (ETP) et la chirurgie</strong>, et aisance native sur DPI (DxCare / Easily) grâce au bac Maths &amp; NSI.'
   };
 
