@@ -1,0 +1,87 @@
+name: CI & Déploiement GitHub Pages
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    name: Vérifications, build et tests E2E
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Configurer Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'npm'
+
+      - name: Installer les dépendances
+        run: npm ci
+
+      - name: Vérifier le formatage (Prettier)
+        run: npm run format:check
+
+      - name: Valider le HTML (html-validate)
+        run: npm run lint:html
+
+      - name: Valider le CSS (Stylelint)
+        run: npm run lint:css
+
+      - name: Valider le JavaScript (ESLint)
+        run: npm run lint:js
+
+      - name: Vérifier la structure, les liens et le JSON-LD
+        run: npm run lint:site
+
+      - name: Construire le site de production (Vite)
+        run: npm run build
+
+      - name: Installer Chromium pour Playwright
+        run: npx playwright install --with-deps chromium
+
+      - name: Exécuter les tests E2E (Playwright)
+        run: npm run test:e2e
+
+      - name: Publier le rapport Playwright en cas d'échec
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: playwright-report/
+          retention-days: 7
+
+      - name: Préparer l'artefact GitHub Pages
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    name: Déployer sur GitHub Pages
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Déployer le site
+        id: deployment
+        uses: actions/deploy-pages@v4

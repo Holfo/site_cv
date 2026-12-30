@@ -1,0 +1,394 @@
+/* ================= SYNTHÈSE RECRUTEUR DYNAMIQUE ================= */
+section#recruteur-cae.cae-summary {
+  padding: 2.4rem 2rem 0.6rem;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+.recruiter-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  padding: 1.55rem 1.7rem;
+  background:
+    radial-gradient(520px circle at 10% 0%, rgba(34, 211, 238, 0.14), transparent 60%),
+    radial-gradient(420px circle at 92% 100%, rgba(16, 185, 129, 0.11), transparent 58%),
+    linear-gradient(145deg, rgba(22, 34, 54, 0.94), rgba(11, 18, 32, 0.96));
+  border: 1px solid rgba(34, 211, 238, 0.34);
+  box-shadow:
+    0 16px 38px rgba(2, 6, 23, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+.recruiter-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    320px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(34, 211, 238, 0.14),
+    transparent 70%
+  );
+  transition: opacity 0.3s ease;
+}
+.recruiter-card:hover::before {
+  opacity: 1;
+}
+.recruiter-card:hover {
+  border-color: rgba(34, 211, 238, 0.56);
+  box-shadow: 0 20px 44px rgba(14, 116, 144, 0.28);
+}
+.recruiter-accent-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary), var(--accent), var(--emerald), var(--accent));
+  background-size: 220% 100%;
+  animation: recruiterFlow 6s linear infinite;
+}
+@keyframes recruiterFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 220% 50%;
+  }
+}
+
+.recruiter-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem 1.2rem;
+  margin-bottom: 1.1rem;
+}
+.recruiter-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 0.32rem;
+}
+.recruiter-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  align-self: flex-start;
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.85px;
+  color: #6ee7b7;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.38);
+  padding: 0.2rem 0.68rem;
+  border-radius: 999px;
+}
+.recruiter-eyebrow .rec-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+  animation: livePulse 2.2s infinite;
+}
+.recruiter-title {
+  font-size: clamp(1.12rem, 2vw, 1.32rem);
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+
+/* Onglets interactifs Recruteur */
+.recruiter-tabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.32rem;
+  padding: 0.26rem;
+  border-radius: 999px;
+  background: rgba(11, 18, 32, 0.72);
+  border: 1px solid rgba(34, 211, 238, 0.24);
+}
+.recruiter-tab {
+  background: transparent;
+  color: var(--muted);
+  border: none;
+  border-radius: 999px;
+  padding: 0.36rem 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.18s ease,
+    box-shadow 0.2s ease;
+}
+.recruiter-tab:hover {
+  color: #ffffff;
+}
+.recruiter-tab.is-active {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: #06121f;
+  box-shadow: 0 4px 14px rgba(34, 211, 238, 0.3);
+}
+
+/* Message dynamique selon l'onglet */
+.recruiter-pitch {
+  position: relative;
+  padding: 0.8rem 1.05rem;
+  margin-bottom: 1.15rem;
+  border-radius: 12px;
+  background: rgba(11, 18, 32, 0.56);
+  border-left: 3px solid var(--accent);
+  color: var(--text-soft);
+  font-size: 0.94rem;
+  line-height: 1.58;
+  animation: recFadeIn 0.28s ease both;
+}
+.recruiter-pitch strong {
+  color: var(--accent);
+}
+@keyframes recFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Grille 3 colonnes lisible */
+.recruiter-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-bottom: 1.2rem;
+}
+.recruiter-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.72rem;
+  padding: 0.88rem 0.98rem;
+  border-radius: 13px;
+  background: rgba(22, 34, 54, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  transition:
+    transform 0.22s ease,
+    border-color 0.22s ease,
+    background 0.22s ease;
+}
+.recruiter-item:hover {
+  transform: translateY(-2px);
+  border-color: rgba(34, 211, 238, 0.42);
+  background: rgba(28, 43, 68, 0.85);
+}
+.recruiter-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  background: rgba(34, 211, 238, 0.12);
+  border: 1px solid rgba(34, 211, 238, 0.28);
+}
+.recruiter-item-body {
+  min-width: 0;
+}
+.recruiter-item-label {
+  display: block;
+  font-size: 0.73rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.75px;
+  color: #67e8f9;
+  margin-bottom: 0.18rem;
+}
+.recruiter-item-text {
+  font-size: 0.87rem;
+  color: var(--text-soft);
+  line-height: 1.45;
+}
+
+/* Barre d'actions fluide */
+.recruiter-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  padding-top: 0.95rem;
+  border-top: 1px dashed rgba(148, 163, 184, 0.22);
+}
+.recruiter-note {
+  font-size: 0.83rem;
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+}
+.recruiter-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+.rec-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.52rem 1rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  font-family: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+.rec-btn-primary {
+  background: linear-gradient(135deg, var(--primary), #0891b2);
+  color: #ffffff;
+  border: 1px solid rgba(34, 211, 238, 0.55);
+  box-shadow: 0 6px 18px rgba(14, 116, 144, 0.34);
+}
+.rec-btn-primary:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #0891b2, var(--accent));
+  color: #06121f;
+  box-shadow: 0 10px 24px rgba(34, 211, 238, 0.38);
+}
+.rec-btn-ghost {
+  background: rgba(14, 116, 144, 0.16);
+  color: #e0f2fe;
+  border: 1px solid rgba(34, 211, 238, 0.34);
+}
+.rec-btn-ghost:hover {
+  transform: translateY(-2px);
+  background: rgba(34, 211, 238, 0.22);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+/* Thème clair pour la Synthèse Recruteur */
+html.light-theme .recruiter-card {
+  background:
+    radial-gradient(500px circle at 10% 0%, rgba(3, 105, 161, 0.08), transparent 60%),
+    linear-gradient(145deg, #ffffff 0%, #f0f9ff 100%);
+  border: 1.5px solid rgba(12, 74, 110, 0.26);
+  box-shadow: 0 12px 28px rgba(11, 19, 36, 0.08);
+}
+html.light-theme .recruiter-eyebrow {
+  background: #d1fae5;
+  border-color: #059669;
+  color: #065f46;
+}
+html.light-theme .recruiter-title {
+  color: #082f49;
+}
+html.light-theme .recruiter-tabs {
+  background: #e2eff8;
+  border-color: rgba(12, 74, 110, 0.2);
+}
+html.light-theme .recruiter-tab {
+  color: #334155;
+}
+html.light-theme .recruiter-tab:hover {
+  color: #082f49;
+}
+html.light-theme .recruiter-tab.is-active {
+  background: #0c4a6e;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(12, 74, 110, 0.22);
+}
+html.light-theme .recruiter-pitch {
+  background: #ffffff;
+  border-left-color: #0369a1;
+  color: #0f172a;
+  box-shadow: inset 0 0 0 1px rgba(12, 74, 110, 0.1);
+}
+html.light-theme .recruiter-pitch strong {
+  color: #0c4a6e;
+}
+html.light-theme .recruiter-item {
+  background: #ffffff;
+  border-color: rgba(12, 74, 110, 0.18);
+}
+html.light-theme .recruiter-item:hover {
+  border-color: #0369a1;
+  background: #f5fafe;
+}
+html.light-theme .recruiter-icon {
+  background: #e0f2fe;
+  border-color: rgba(3, 105, 161, 0.28);
+}
+html.light-theme .recruiter-item-label {
+  color: #0c4a6e;
+}
+html.light-theme .recruiter-item-text {
+  color: #1e293b;
+}
+html.light-theme .recruiter-footer {
+  border-top-color: rgba(12, 74, 110, 0.16);
+}
+html.light-theme .rec-btn-primary {
+  background: #0c4a6e;
+  border-color: #0c4a6e;
+  color: #ffffff;
+}
+html.light-theme .rec-btn-primary:hover {
+  background: #0369a1;
+  color: #ffffff;
+}
+html.light-theme .rec-btn-ghost {
+  background: #ffffff;
+  color: #082f49;
+  border-color: rgba(12, 74, 110, 0.3);
+}
+html.light-theme .rec-btn-ghost:hover {
+  background: #e0f2fe;
+  border-color: #0369a1;
+  color: #082f49;
+}
+
+@media (max-width: 900px) {
+  .recruiter-grid {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+  }
+}
+@media (max-width: 640px) {
+  section#recruteur-cae.cae-summary {
+    padding: 1.6rem 1.2rem 0.4rem;
+  }
+  .recruiter-card {
+    padding: 1.2rem 1.15rem;
+  }
+  .recruiter-tabs {
+    width: 100%;
+    justify-content: space-between;
+    border-radius: 14px;
+  }
+  .recruiter-tab {
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 0.4rem 0.5rem;
+  }
+}
