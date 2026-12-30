@@ -3803,7 +3803,8 @@ html.light-theme .world-info-title {
   .cae-summary,
   .kw-filter-bar,
   #openWorldMapBtn,
-  #worldMapModal {
+  #worldMapModal,
+  #vcardBtn {
     display: none !important;
   }
   section,

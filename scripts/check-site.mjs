@@ -77,11 +77,29 @@ for (const match of html.matchAll(/<a\b[^>]*target=["']_blank["'][^>]*>/gi)) {
   }
 }
 
-// 7. Required local entry files
-for (const rel of ['public/theme-init.js', 'src/main.js']) {
+// 7. Required local entry & public asset files
+for (const rel of [
+  'public/theme-init.js',
+  'public/og-image.png',
+  'public/titouan-rigal.vcf',
+  'src/main.js',
+]) {
   if (!fs.existsSync(path.resolve(rel))) {
     errors.push(`Fichier requis manquant : ${rel}`);
   }
+}
+
+// 8. Canonical & OpenGraph image metadata checks
+if (!/<link[^>]+rel=["']canonical["'][^>]+href=["']https:\/\//i.test(html)) {
+  warnings.push('Balise <link rel="canonical"> absente ou invalide.');
+}
+if (!/<meta[^>]+property=["']og:image["'][^>]+content=["']https:\/\//i.test(html)) {
+  warnings.push('Meta og:image absente ou invalide.');
+}
+if (/\b50 semaines?\b/i.test(html)) {
+  warnings.push(
+    'Mention potentiellement incohérente de "50 semaines" (préférer "45 sem. validées + 5 sem. S6").'
+  );
 }
 
 if (warnings.length > 0) {

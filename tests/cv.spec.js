@@ -129,4 +129,42 @@ test.describe('CV Titouan Rigal — Tests E2E', () => {
     );
     expect(overflow).toBe(false);
   });
+
+  test('la vCard (.vcf) et les métadonnées SEO (canonical, og:image) sont présentes', async ({
+    page,
+    request,
+  }) => {
+    await page.goto('/');
+
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+      'href',
+      'https://holfo.github.io/site_cv/'
+    );
+    await expect(page.locator('meta[property="og:image"]')).toHaveAttribute(
+      'content',
+      'https://holfo.github.io/site_cv/og-image.png'
+    );
+
+    const vcardLink = page.locator('#vcardBtn');
+    await expect(vcardLink).toBeVisible();
+    await expect(vcardLink).toHaveAttribute('download', 'Titouan-Rigal-IDE.vcf');
+
+    const vcardRes = await request.get('/titouan-rigal.vcf');
+    expect(vcardRes.ok()).toBe(true);
+    const vcardBody = await vcardRes.text();
+    expect(vcardBody).toContain('BEGIN:VCARD');
+    expect(vcardBody).toContain('FN:Titouan Rigal');
+
+    const ogRes = await request.get('/og-image.png');
+    expect(ogRes.ok()).toBe(true);
+  });
+
+  test('le mode impression masque les contrôles interactifs', async ({ page }) => {
+    await page.goto('/');
+    await page.emulateMedia({ media: 'print' });
+
+    await expect(page.locator('#vcardBtn')).toBeHidden();
+    await expect(page.locator('#openWorldMapBtn')).toBeHidden();
+    await expect(page.locator('.kw-filter-bar')).toBeHidden();
+  });
 });
