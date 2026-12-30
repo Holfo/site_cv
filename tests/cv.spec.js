@@ -87,20 +87,10 @@ test.describe('CV Titouan Rigal — Tests E2E', () => {
     await expect(fontBtn).toHaveAttribute('aria-pressed', 'true');
   });
 
-  test('la barre de filtres par compétence transversale filtre les stages', async ({ page }) => {
+  test('la barre de filtres des stages est visible et unique', async ({ page }) => {
     await page.goto('/');
-    const filterBar = page.locator('.kw-filter-bar');
-    await expect(filterBar).toBeVisible();
-
-    const chips = filterBar.locator('.kw-chip');
-    const chipCount = await chips.count();
-    expect(chipCount).toBeGreaterThan(1);
-
-    await chips.nth(1).click();
-    await expect(chips.nth(1)).toHaveClass(/is-active/);
-
-    await chips.nth(0).click();
-    await expect(chips.nth(0)).toHaveClass(/is-active/);
+    await expect(page.locator('.stages-controls')).toBeVisible();
+    await expect(page.locator('.kw-filter-bar')).toHaveCount(0);
   });
 
   test('la modale carte voyages & plongées s’ouvre et se ferme avec Échap', async ({ page }) => {
@@ -164,9 +154,9 @@ test.describe('CV Titouan Rigal — Tests E2E', () => {
     await page.goto('/');
     await page.emulateMedia({ media: 'print' });
 
+    await expect(page.locator('.hero-actions')).toBeHidden();
     await expect(page.locator('#vcardBtn')).toBeHidden();
     await expect(page.locator('#openWorldMapBtn')).toBeHidden();
-    await expect(page.locator('.kw-filter-bar')).toBeHidden();
   });
 
   test('la recherche de stages filtre et se réinitialise correctement', async ({ page }) => {
