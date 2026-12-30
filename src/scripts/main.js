@@ -272,6 +272,7 @@
     menu.id = `${baseId}Menu`;
     menu.className = 'custom-select-menu';
     menu.setAttribute('role', 'listbox');
+    menu.setAttribute('tabindex', '0');
     if (labelId) menu.setAttribute('aria-labelledby', labelId);
 
     const options = [...selectEl.options];

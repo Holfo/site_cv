@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
 
 test.describe('CV Titouan Rigal — Tests E2E', () => {
   test('charge sans erreur console ni erreur JS', async ({ page }) => {
@@ -166,5 +167,70 @@ test.describe('CV Titouan Rigal — Tests E2E', () => {
     await expect(page.locator('#vcardBtn')).toBeHidden();
     await expect(page.locator('#openWorldMapBtn')).toBeHidden();
     await expect(page.locator('.kw-filter-bar')).toBeHidden();
+  });
+
+  test('la recherche de stages filtre et se réinitialise correctement', async ({ page }) => {
+    await page.goto('/');
+    const searchInput = page.locator('#stageSearchInput');
+    const resetBtn = page.locator('#resetStageFilters');
+
+    await searchInput.fill('pédiatrie');
+    await expect(resetBtn).toBeEnabled();
+
+    await resetBtn.click();
+    await expect(searchInput).toHaveValue('');
+    await expect(resetBtn).toBeDisabled();
+  });
+
+  test('le bouton tout déplier / tout replier bascule les détails de stages', async ({ page }) => {
+    await page.goto('/');
+    const toggleBtn = page.locator('#toggleAllStages');
+    const initialLabel = (await toggleBtn.textContent())?.trim();
+
+    await toggleBtn.click();
+    const afterClickLabel = (await toggleBtn.textContent())?.trim();
+    expect(afterClickLabel).not.toBe(initialLabel);
+  });
+
+  test('le lien d’évitement (skip-link) pointe vers le contenu principal', async ({ page }) => {
+    await page.goto('/');
+    const skipLink = page.locator('a.skip-link');
+    await expect(skipLink).toHaveAttribute('href', '#main-content');
+  });
+
+  test('accessibilité WCAG (axe-core) — thème sombre', async ({ page }) => {
+    await page.emulateMedia({ colorScheme: 'dark' });
+    await page.goto('/');
+    await page.evaluate(() => {
+      document.documentElement.classList.remove('light-theme');
+      localStorage.setItem('cv_theme', 'dark');
+    });
+
+    const results = await new AxeBuilder({ page })
+      .withTags(['wcag2a', 'wcag2aa', 'wcag21aa'])
+      .analyze();
+
+    const summary = results.violations.map(
+      (v) => `[${v.impact}] ${v.id} (${v.nodes.length} nœuds): ${v.help}`
+    );
+    expect(results.violations, `Violations axe-core (sombre):\n${summary.join('\n')}`).toEqual([]);
+  });
+
+  test('accessibilité WCAG (axe-core) — thème clair', async ({ page }) => {
+    await page.emulateMedia({ colorScheme: 'light' });
+    await page.goto('/');
+    await page.evaluate(() => {
+      document.documentElement.classList.add('light-theme');
+      localStorage.setItem('cv_theme', 'light');
+    });
+
+    const results = await new AxeBuilder({ page })
+      .withTags(['wcag2a', 'wcag2aa', 'wcag21aa'])
+      .analyze();
+
+    const summary = results.violations.map(
+      (v) => `[${v.impact}] ${v.id} (${v.nodes.length} nœuds): ${v.help}`
+    );
+    expect(results.violations, `Violations axe-core (clair):\n${summary.join('\n')}`).toEqual([]);
   });
 });
