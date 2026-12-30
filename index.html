@@ -209,7 +209,7 @@
           <strong>Maths &amp; NSI</strong>.
         </p>
 
-        <div class="kpi-strip" role="region" aria-label="Repères clés du parcours clinique">
+        <section class="kpi-strip" aria-label="Repères clés du parcours clinique">
           <div class="kpi-card">
             <span class="kpi-val">45 sem. + 5 sem. S6</span>
             <span class="kpi-lbl">Stages S1–S5 (45 sem.) + S6 (5 sem.)</span>
@@ -226,7 +226,7 @@
             <span class="kpi-val">Déc. 2027</span>
             <span class="kpi-lbl">Diplôme d'État · Objectif IDE</span>
           </div>
-        </div>
+        </section>
 
         <div class="badges">
           <span class="badge"
@@ -430,9 +430,8 @@
           >
         </h2>
 
-        <div
+        <section
           class="stages-controls reveal visible"
-          role="region"
           aria-label="Filtrer et rechercher les stages"
         >
           <div class="select-filters">
@@ -502,7 +501,7 @@
             </button>
             <button class="toggle-all-btn" id="toggleAllStages" type="button">Tout déplier</button>
           </div>
-        </div>
+        </section>
 
         <div class="stages-timeline" id="stagesTimeline">
           <div class="stages-rail"><div class="stages-progress" id="stagesProgress"></div></div>
@@ -1008,10 +1007,9 @@
           <span class="screen-emoji" aria-hidden="true">🌊 </span>Loisirs &amp; Passions
         </h2>
         <div class="qualities reveal">
-          <div
+          <button
+            type="button"
             class="quality p-diving"
-            tabindex="0"
-            role="button"
             aria-label="Plongée sous-marine Niveau 2 · activer l'animation"
           >
             <span class="q-emoji" aria-hidden="true">🤿</span> Plongée sous-marine (Niveau 2)<span
@@ -1019,22 +1017,20 @@
               aria-hidden="true"
               ><i></i><i></i><i></i
             ></span>
-          </div>
-          <div
+          </button>
+          <button
+            type="button"
             class="quality p-photo"
-            tabindex="0"
-            role="button"
             aria-label="Photographie · activer l'animation"
           >
             <span class="q-emoji" aria-hidden="true">📷</span> Photographie<span
               class="flash"
               aria-hidden="true"
             ></span>
-          </div>
-          <div
+          </button>
+          <button
+            type="button"
             class="quality p-meca"
-            tabindex="0"
-            role="button"
             aria-label="Mécanique automobile · activer l'animation"
           >
             <span class="q-emoji" aria-hidden="true">🔧</span> Mécanique automobile<span
@@ -1042,23 +1038,17 @@
               aria-hidden="true"
               >⚙️</span
             >
-          </div>
-          <div
-            class="quality p-travel"
-            tabindex="0"
-            role="button"
-            aria-label="Voyages · activer l'animation"
-          >
+          </button>
+          <button type="button" class="quality p-travel" aria-label="Voyages · activer l'animation">
             <span class="q-emoji" aria-hidden="true">✈️</span> Voyages<span
               class="plane"
               aria-hidden="true"
               >✈️</span
             >
-          </div>
-          <div
+          </button>
+          <button
+            type="button"
             class="quality p-info"
-            tabindex="0"
-            role="button"
             aria-label="Informatique · activer l'animation"
           >
             <span class="q-emoji" aria-hidden="true">🖥️</span> Informatique<span
@@ -1066,7 +1056,7 @@
               aria-hidden="true"
               ><i>0</i><i>1</i><i>0</i><i>1</i><i>0</i><i>1</i></span
             ><span class="cursor" aria-hidden="true">_</span>
-          </div>
+          </button>
         </div>
         <div class="hobbies-more-wrap">
           <button
@@ -1096,6 +1086,10 @@
       <p class="footer-sub">
         47480 Bajamont · Permis B &amp; véhicule personnel · Prise de poste IDE souhaitée : décembre
         2027
+      </p>
+      <p class="footer-privacy">
+        CV numérique sans traceur tiers ni cookie publicitaire · Références et portfolios de stage
+        disponibles sur entretien.
       </p>
     </footer>
 
